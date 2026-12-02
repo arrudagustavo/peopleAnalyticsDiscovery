@@ -1,0 +1,26 @@
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dados gerados e dumps
+data/out/
+*.sql
+*.dump
+*.sqlite3
+
+# Volumes e artefatos locais
+volumes/
+*.log
+node_modules/
+__pycache__/
+.venv/
+venv/
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
