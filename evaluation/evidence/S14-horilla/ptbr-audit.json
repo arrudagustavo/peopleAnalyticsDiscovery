@@ -1,0 +1,244 @@
+{
+ "/dashboard/": {
+  "status": 200,
+  "pt": 130,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/employee/employee-view/": {
+  "status": 200,
+  "pt": 97,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/employee/employee-view-new/": {
+  "status": 200,
+  "pt": 113,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/employee/organisation-chart/": {
+  "status": 200,
+  "pt": 76,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/attendance/dashboard/": {
+  "status": 200,
+  "pt": 112,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/leave/dashboard/": {
+  "status": 200,
+  "pt": 100,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/leave/request-view/": {
+  "status": 200,
+  "pt": 85,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/payroll/dashboard/": {
+  "status": 200,
+  "pt": 104,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/payroll/view-contract/": {
+  "status": 200,
+  "pt": 77,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/recruitment/dashboard/": {
+  "status": 200,
+  "pt": 98,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/recruitment/recruitment-view/": {
+  "status": 200,
+  "pt": 76,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/recruitment/candidate-view/": {
+  "status": 200,
+  "pt": 76,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/onboarding/dashboard/": {
+  "status": 200,
+  "pt": 94,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/onboarding/onboarding-view/": {
+  "status": 200,
+  "pt": 77,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/offboarding/dashboard/": {
+  "status": 200,
+  "pt": 100,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/offboarding/offboarding-pipeline/": {
+  "status": 200,
+  "pt": 77,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/pms/dashboard/": {
+  "status": 200,
+  "pt": 99,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/pms/objective-list-view/": {
+  "status": 200,
+  "pt": 76,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/report/standard/": {
+  "status": 200,
+  "pt": 187,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/configuration/holiday-view/": {
+  "status": 200,
+  "pt": 83,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/settings/mail-server-conf/": {
+  "status": 200,
+  "pt": 118,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/settings/system-preferences-view/": {
+  "status": 200,
+  "pt": 157,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ }
+}

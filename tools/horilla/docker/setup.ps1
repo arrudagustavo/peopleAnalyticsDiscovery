@@ -103,6 +103,16 @@ Measure-Step 'traducoes (.po copiados para runtime\locale)' {
         }
         Write-Host "  $rel <- $($ld.FullName.Substring($UpstreamDir.Length + 1))"
     }
+    # Catalogo proprio (spike S14). native_settings.py poe runtime\locale\custom primeiro.
+    $customLocale = Join-Path $HorillaDir 'custom\locale'
+    if (Test-Path $customLocale) {
+        foreach ($po in Get-ChildItem -LiteralPath $customLocale -Recurse -Filter '*.po') {
+            $target = Join-Path (Join-Path $dest 'custom') $po.FullName.Substring($customLocale.Length).Trim('\')
+            New-Item -ItemType Directory -Force -Path (Split-Path $target) | Out-Null
+            Copy-Item -LiteralPath $po.FullName -Destination $target
+        }
+        Write-Host '  custom <- custom\locale'
+    }
 }
 
 foreach ($sub in 'db', 'media', 'staticfiles', 'logs') { Get-RuntimeDir $sub | Out-Null }
@@ -115,6 +125,18 @@ Measure-Step 'compilemessages' {
     }
     # cwd = runtime\ (Invoke-Manage): so compila o que esta em LOCALE_PATHS, fora de upstream\.
     Invoke-Manage compilemessages
+}
+Measure-Step 'tours em pt-BR (custom\tours)' {
+    # Idempotente: so troca o texto que ainda esta igual ao ingles do upstream.
+    $toursScript = Join-Path $HorillaDir 'custom\tours\apply_tours_ptbr.py'
+    $toursJson = Join-Path $HorillaDir 'custom\tours\tours_pt_BR.json'
+    if ((Test-Path $toursScript) -and (Test-Path $toursJson)) {
+        Push-Location (Get-RuntimeDir '')
+        try {
+            & $VenvPython $toursScript $UpstreamDir $toursJson
+            if ($LASTEXITCODE -ne 0) { throw 'apply_tours_ptbr.py falhou.' }
+        } finally { Pop-Location }
+    }
 }
 
 Write-Host ''

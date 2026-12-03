@@ -4,6 +4,13 @@ Uma linha por lacuna encontrada nos cenários. Preenchido a partir da Fase 4; os
 
 | Cenário | Ferramenta | Lacuna | Classe | Tipo (configuração, low-code ou código) | Horas | Validada? | Diff em `custom/` |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| S14 | Horilla | Catálogo pt_BR com 2.201 de 9.601 mensagens sem tradução (vazias ou fuzzy), concentradas em dashboards, folha e importação | 2 | configuração (catálogo `.po` próprio, sobreposto ao do upstream) | 0,4 h para todo o spike S14, com tradução por IA; revisão humana estimada em 25 a 37 h | parcial: auditoria de 22 páginas sem texto do catálogo em inglês; revisão humana não feita | [custom/locale](../tools/horilla/custom/locale/) |
+| S14 | Horilla | Traduções erradas no catálogo do upstream (Period = "Menstruação", Allowance = "PREÇO", Check-Out = "Reservado", New = "Novidades" e outras) | 2 | configuração (mesmo catálogo) | incluído acima | parcial: 59 mensagens corrigidas; as outras ~7,4 mil não foram revisadas | [custom/locale](../tools/horilla/custom/locale/) |
+| S14 | Horilla | Os 95 tours guiados (643 passos) são gravados em inglês no banco pelas migrations, sem gettext, e têm um texto só para todos os idiomas | 2 | low-code (script idempotente que grava no banco) | incluído acima | sim, idempotente; na tela, o tour aparece em português | [custom/tours](../tools/horilla/custom/tours/) |
+| S14 | Horilla | Botões e progresso do tour ("Next", "Previous", "1 of 7") e o painel "Product Tours" fixos em inglês no JS | 3 | código (cópia do `tourController.js` com `gettext()`) | incluído acima | sim, na tela | [custom/static](../tools/horilla/custom/static/build/js/tourController.js) |
+| S14 | Horilla | "All Company" fixo no código Python, sem gettext | 3 | código (exigiria editar o upstream) | 0,5 (estimativa) | não validada, não feito | — |
+| S14 | Horilla | Datas e números formatados com `'en-US'` fixo em 70 pontos de 24 templates e arquivos JS (ex.: "Thursday, December 3, 2026" no painel) | 3 | código (exigiria editar o upstream) | 2 a 4 (estimativa) | não validada, não feito | — |
+| S14 | Horilla | Planilhas de importação com colunas e valores fixos em inglês ("Badge ID", "Full Day") | 3 | código | não estimado | não validada; as mensagens citam os nomes em inglês | — |
 
 ## Lacunas de ambiente (para subir a ferramenta)
 

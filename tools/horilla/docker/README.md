@@ -59,7 +59,7 @@ Endereços:
 | `.env.example` | Modelo das variáveis. O `.env` gerado fica fora do git. |
 | `native_settings.py` | Settings próprios (via `DJANGO_SETTINGS_MODULE`). Carregam os settings oficiais e redirecionam para `runtime/` o que o upstream fixa dentro do código: `STATIC_ROOT`, `MEDIA_ROOT` e `LOCALE_PATHS`. Também definem o SMTP do Mailpit e o modo de transação do SQLite. |
 | `_common.ps1` | Funções compartilhadas: lê o `.env`, exporta as variáveis (com `PYTHONDONTWRITEBYTECODE=1`) e roda o `manage.py` com o diretório de trabalho em `runtime/`. |
-| `setup.ps1`, `run.ps1` | Ver acima. |
+| `setup.ps1`, `run.ps1` | Ver acima. O `setup.ps1` também copia e compila o catálogo pt-BR próprio e aplica a tradução dos tours, ambos de `tools/horilla/custom/` (spike S14). |
 
 Tudo o que é gerado (banco SQLite, mídia, staticfiles, traduções compiladas, logs, PIDs, binário e base do Mailpit) fica em `tools/horilla/runtime/`, ignorado pelo git.
 
