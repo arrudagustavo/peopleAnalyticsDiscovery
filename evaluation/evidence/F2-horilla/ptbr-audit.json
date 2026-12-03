@@ -1,0 +1,331 @@
+{
+ "/dashboard/": {
+  "status": 200,
+  "pt": 114,
+  "catalog_sem_traducao": [
+   "All Dates",
+   "All open recruitments — active candidates at each stage",
+   "Approved vs pending by leave type",
+   "Attendance Daily Overview",
+   "Closed tickets excluded",
+   "Finish setup to unlock your full HR system",
+   "Hire vs Turnover",
+   "Leave Type Breakdown",
+   "Not Expired",
+   "Open Tickets by Priority",
+   "Open and past deadline, most overdue first",
+   "Overall",
+   "Recruitment Pipeline Trend",
+   "Shortlisted candidates by month, by job position",
+   "Shortlisting Timeline",
+   "Unique approved leave requests by department"
+  ],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/employee/employee-view/": {
+  "status": 200,
+  "pt": 99,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/employee/employee-view-new/": {
+  "status": 200,
+  "pt": 114,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/employee/organisation-chart/": {
+  "status": 200,
+  "pt": 76,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/attendance/dashboard/": {
+  "status": 200,
+  "pt": 100,
+  "catalog_sem_traducao": [
+   "4–6h",
+   "6–8h",
+   "8h or more",
+   "Absence Percentage",
+   "Attendance Daily Overview",
+   "Attendance Percentage",
+   "Below 4h",
+   "Employees with pending hours, by department",
+   "Frequent Absentees",
+   "Per day by department"
+  ],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "50% or more",
+   "80% or more",
+   "90% or more",
+   "Absence % by shift",
+   "Attendance % by shift",
+   "work",
+   "— Approved vs pending hours"
+  ]
+ },
+ "/leave/dashboard/": {
+  "status": 200,
+  "pt": 96,
+  "catalog_sem_traducao": [
+   "Leave Request Trends",
+   "Leave Type vs Requested Days"
+  ],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "Click a status in the legend to show or hide it —",
+   "Most common leave days —",
+   "work"
+  ]
+ },
+ "/leave/request-view/": {
+  "status": 200,
+  "pt": 84,
+  "catalog_sem_traducao": [
+   "Import Leave Requests"
+  ],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/payroll/dashboard/": {
+  "status": 200,
+  "pt": 96,
+  "catalog_sem_traducao": [
+   "Contribution Cost",
+   "Employee and employer share, paid payslips",
+   "Employees by payslip status",
+   "Payroll Run Progress",
+   "Pending requests by type",
+   "Reimbursements & Encashments",
+   "Requests by status",
+   "Selected period — status distribution"
+  ],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/payroll/view-contract/": {
+  "status": 200,
+  "pt": 77,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/recruitment/dashboard/": {
+  "status": 200,
+  "pt": 86,
+  "catalog_sem_traducao": [
+   "Active candidates per pool",
+   "Candidate By Stage Type",
+   "How candidates heard about us · solid = hired, faded = not hired · click a bar to list them",
+   "Ongoing Recruitment Candidates",
+   "Open recruitments · click a stage to show or hide it",
+   "Positions filled per recruitment",
+   "Rejected Candidates by Reason",
+   "Rejected candidates per rejection reason · click a bar to list them",
+   "Scheduled this period",
+   "Shortlist Rate by Recruitment",
+   "Shortlisted candidates by joining date",
+   "Vacancy vs Shortlisted"
+  ],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/recruitment/recruitment-view/": {
+  "status": 200,
+  "pt": 76,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/recruitment/candidate-view/": {
+  "status": 200,
+  "pt": 76,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/onboarding/dashboard/": {
+  "status": 200,
+  "pt": 91,
+  "catalog_sem_traducao": [
+   "By job position — active recruitments",
+   "Candidates in Final Stage",
+   "Managing Tasks"
+  ],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/onboarding/onboarding-view/": {
+  "status": 200,
+  "pt": 77,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/offboarding/dashboard/": {
+  "status": 200,
+  "pt": 98,
+  "catalog_sem_traducao": [
+   "Employees exiting per month",
+   "Monthly Exits"
+  ],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/offboarding/offboarding-pipeline/": {
+  "status": 200,
+  "pt": 77,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/pms/dashboard/": {
+  "status": 200,
+  "pt": 98,
+  "catalog_sem_traducao": [
+   "Active objectives"
+  ],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/pms/objective-list-view/": {
+  "status": 200,
+  "pt": 76,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/report/standard/": {
+  "status": 200,
+  "pt": 183,
+  "catalog_sem_traducao": [
+   "Schedule reports",
+   "Schedule selected",
+   "The report is emailed to each selected employee.",
+   "Weekday"
+  ],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/configuration/holiday-view/": {
+  "status": 200,
+  "pt": 83,
+  "catalog_sem_traducao": [],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/settings/mail-server-conf/": {
+  "status": 200,
+  "pt": 114,
+  "catalog_sem_traducao": [
+   "Asset Rule",
+   "Import Data",
+   "Import History",
+   "Master Data"
+  ],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ },
+ "/settings/system-preferences-view/": {
+  "status": 200,
+  "pt": 153,
+  "catalog_sem_traducao": [
+   "Asset Rule",
+   "Import Data",
+   "Import History",
+   "Master Data"
+  ],
+  "traducao_existe_nao_aplicada": [
+   "All Company"
+  ],
+  "ingles_fora_do_catalogo": [
+   "work"
+  ]
+ }
+}
