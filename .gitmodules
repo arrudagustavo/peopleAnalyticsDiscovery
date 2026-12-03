@@ -1,0 +1,25 @@
+[submodule "tools/horilla/upstream"]
+	path = tools/horilla/upstream
+	url = https://github.com/horilla-opensource/horilla.git
+	branch = 2.0
+	shallow = true
+[submodule "tools/frappe-hrms/upstream/frappe_docker"]
+	path = tools/frappe-hrms/upstream/frappe_docker
+	url = https://github.com/frappe/frappe_docker.git
+	branch = main
+	shallow = true
+[submodule "tools/frappe-hrms/upstream/frappe"]
+	path = tools/frappe-hrms/upstream/frappe
+	url = https://github.com/frappe/frappe.git
+	branch = version-16
+	shallow = true
+[submodule "tools/frappe-hrms/upstream/erpnext"]
+	path = tools/frappe-hrms/upstream/erpnext
+	url = https://github.com/frappe/erpnext.git
+	branch = version-16
+	shallow = true
+[submodule "tools/frappe-hrms/upstream/hrms"]
+	path = tools/frappe-hrms/upstream/hrms
+	url = https://github.com/frappe/hrms.git
+	branch = version-16
+	shallow = true
