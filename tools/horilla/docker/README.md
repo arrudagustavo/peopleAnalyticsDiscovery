@@ -62,6 +62,38 @@ powershell -ExecutionPolicy Bypass -File tools\horilla\docker\load-data.ps1
 
 O script para os serviços, faz backup do banco em `runtime/db/backups/`, carrega e sobe tudo de novo. A primeira carga leva cerca de 8 min. Detalhes e o que o Horilla não tem onde guardar: [data/loaders/horilla/README.md](../../../data/loaders/horilla/README.md).
 
+## Modo online (avaliação pelo time)
+
+Para o time de RH abrir o Horilla de outro computador, sem abrir porta nenhuma:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\horilla\docker\online.ps1 up
+```
+
+O script:
+
+1. baixa o `cloudflared` oficial (versão fixa, com SHA256 conferido) para `runtime/bin/`;
+2. prepara o login de avaliação (`online_user.py`):
+   - usa a pessoa fictícia que dirige a área de Pessoas, com usuário `avaliacao` e acesso de superusuário;
+   - gera a senha na primeira vez e grava em `HORILLA_EVAL_PASSWORD` no `docker/.env`;
+   - não pede troca de senha no primeiro acesso, para um colega não trocar a senha de todos;
+3. reinicia o Horilla em modo online;
+4. abre o túnel e mostra o link `https://…trycloudflare.com` quando ele já responde.
+
+O modo online liga as travas de produção que o próprio upstream já tem e confia só no `cloudflared` local como proxy:
+
+- `DEBUG=False`: sem página de erro com detalhes, com cookies `Secure` e só os hosts do túnel;
+- o IP real de quem acessa vale para o bloqueio de login (10 tentativas erradas por usuário e IP, 10 min de espera).
+
+Para compartilhar, mande o link, o usuário e a senha. A senha fica no `.env`; não a coloque no git nem em chat aberto.
+
+- **O link muda a cada `up`.** Para um endereço fixo, crie um túnel em Zero Trust > Networks > Tunnels, aponte o hostname público para `http://127.0.0.1:8001` e preencha `CLOUDFLARE_TUNNEL_TOKEN` e `HORILLA_PUBLIC_HOST` no `.env`. O `online.ps1` passa a usar esse túnel.
+- **Só funciona com este computador ligado.** O túnel e o Horilla rodam aqui.
+- **Enquanto está online, entre pelo link https.** Com os cookies `Secure`, o login por `http://127.0.0.1:8001` pode não funcionar.
+- **Para voltar ao modo local:** `online.ps1 down`. Para ver o estado e o link: `online.ps1 status`.
+- **Se alguém bagunçar os dados**, rode o `load-data.ps1` ou volte um backup de `runtime/db/backups/`. Tudo é fictício.
+- **Se o login travar** por senhas erradas: espere 10 min.
+
 ## Arquivos
 
 | Arquivo | Para que serve |
@@ -70,6 +102,7 @@ O script para os serviços, faz backup do banco em `runtime/db/backups/`, carreg
 | `native_settings.py` | Settings próprios (via `DJANGO_SETTINGS_MODULE`). Carregam os settings oficiais e redirecionam para `runtime/` o que o upstream fixa dentro do código: `STATIC_ROOT`, `MEDIA_ROOT` e `LOCALE_PATHS`. Também definem o SMTP do Mailpit e o modo de transação do SQLite. |
 | `_common.ps1` | Funções compartilhadas: lê o `.env`, exporta as variáveis (com `PYTHONDONTWRITEBYTECODE=1`) e roda o `manage.py` com o diretório de trabalho em `runtime/`. |
 | `load-data.ps1` | Carga dos dados fictícios (F3). Ver acima. |
+| `online.ps1`, `online_user.py` | Modo online por túnel da Cloudflare e login de avaliação. Ver acima. |
 | `setup.ps1`, `run.ps1` | Ver acima. O `setup.ps1` também copia e compila o catálogo pt-BR próprio e aplica a tradução dos tours, ambos de `tools/horilla/custom/` (spike S14). |
 
 Tudo o que é gerado (banco SQLite, mídia, staticfiles, traduções compiladas, logs, PIDs, binário e base do Mailpit) fica em `tools/horilla/runtime/`, ignorado pelo git.

@@ -15,6 +15,7 @@ Fase 3 (dados fictícios). O código das duas ferramentas está em `tools/<nome>
 
 - **Horilla:** roda nativo no Windows, sem Docker (Python 3.12 a 3.14, SQLite e Mailpit). Para subir, veja [tools/horilla/docker/README.md](tools/horilla/docker/README.md); o passo a passo e os problemas estão em [docs/runbook-horilla.md](docs/runbook-horilla.md).
 - **Dados fictícios:** o [gerador](data/generator/README.md) cria uma empresa fictícia com cerca de 300 pessoas, sempre igual para a mesma seed. O [carregador do Horilla](data/loaders/horilla/README.md) grava tudo pelo ORM do próprio Horilla, para os painéis terem números.
+- **Avaliação pelo time:** o `online.ps1` publica o Horilla local por um túnel da Cloudflare, com um login de avaliação (ver [tools/horilla/docker/README.md](tools/horilla/docker/README.md#modo-online-avaliação-pelo-time)).
 - **Frappe HRMS:** adiado para a F2b; o ambiente (Docker com WSL2 ou Codespaces) ainda será decidido. O carregador do Frappe entra junto, lendo o mesmo `dados.json`.
 
 Para clonar com os submodules:

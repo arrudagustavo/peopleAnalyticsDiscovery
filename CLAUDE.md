@@ -12,6 +12,7 @@ para um sistema de RH. É estudo local. A SPEC completa está em SPEC.md.
 - Não commite segredos, .env, dumps nem data/out. Se achar algo assim, pare e avise.
 - Cada ferramenta vive isolada em tools/<nome>. Não compartilhe rede, volume ou porta.
 - Portas só em 127.0.0.1: Horilla 8001, Frappe HRMS 8002.
+- Exposição externa só pelo túnel do `tools/horilla/docker/online.ps1`, exceção aprovada pelo mantenedor. Nada de abrir porta, mudar o bind ou publicar de outro jeito sem perguntar.
 - Não edite upstream/. Toda alteração vai em custom/, registrada com tipo e horas.
 - Antes de apagar histórico, force-push ou mudar visibilidade do repo, pergunte.
 

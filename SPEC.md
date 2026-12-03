@@ -10,13 +10,13 @@ A decisão entre adotar uma solução open source ou evoluir o sistema de folha 
 
 Entregável final: um relatório comparativo com a recomendação e o esforço por lacuna.
 
-Fora do escopo: dados reais, integração com sistemas corporativos, SSO corporativo, deploy fora da máquina local, folha de pagamento e qualquer decisão de compra.
+Fora do escopo: dados reais, integração com sistemas corporativos, SSO corporativo, deploy fora da máquina local (o túnel de avaliação da seção 2 é a única exceção), folha de pagamento e qualquer decisão de compra.
 
 ## 2. Premissas e guardrails
 
 - Só dados fictícios, gerados por script (Faker pt_BR, seed fixa).
 - O repositório é público para que mais pessoas possam testar. Nada interno entra: sem nomes de pessoas, dados da empresa ou do RH em arquivos, commits, issues e PRs.
-- Tudo roda local, com portas ligadas só em 127.0.0.1 e sem exposição externa. Docker e WSL2 não são pré-requisito geral: o Horilla roda nativo no Windows (Python, SQLite e Mailpit, ver [docs/runbook-horilla.md](docs/runbook-horilla.md)), e o ambiente do Frappe HRMS (Docker com WSL2 ou Codespaces) será decidido na F2b.
+- Tudo roda local, com portas ligadas só em 127.0.0.1 e sem exposição externa. Exceção decidida pelo mantenedor em 03/12/2026: para o time de RH avaliar o Horilla com os dados fictícios, o `online.ps1` publica a instância local por um túnel da Cloudflare, com o login do próprio Horilla como barreira. O servidor continua só em 127.0.0.1, e o túnel sai daqui para a Cloudflare, sem porta aberta (ver [tools/horilla/docker/README.md](tools/horilla/docker/README.md#modo-online-avaliação-pelo-time)). Docker e WSL2 não são pré-requisito geral: o Horilla roda nativo no Windows (Python, SQLite e Mailpit, ver [docs/runbook-horilla.md](docs/runbook-horilla.md)), e o ambiente do Frappe HRMS (Docker com WSL2 ou Codespaces) será decidido na F2b.
 - Nenhum segredo no git: `.env` ignorado, só `.env.example`. Senhas de admin são locais e descartáveis.
 - Cada ferramenta isolada: pasta, ambiente (venv ou compose), banco, dados e portas próprios. Nada compartilhado entre elas.
 - Personalizar só o que um cenário exige, em branch própria, registrando tipo (configuração, low-code ou código) e horas. O objetivo é medir esforço, não melhorar a ferramenta.

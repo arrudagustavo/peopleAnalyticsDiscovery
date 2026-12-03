@@ -13,43 +13,9 @@ param([Parameter(Mandatory = $true)][ValidateSet('up', 'down', 'status')][string
 Import-HorillaEnv
 
 $logs = Get-RuntimeDir 'logs'
-$pids = Get-RuntimeDir 'pids'
 $mailpitExe = Join-Path (Get-RuntimeDir 'bin\mailpit') 'mailpit.exe'
 
-function Get-ServicePid([string]$name) {
-    $f = Join-Path $pids "$name.pid"
-    if (-not (Test-Path $f)) { return $null }
-    $id = [int](Get-Content -LiteralPath $f)
-    if (Get-Process -Id $id -ErrorAction SilentlyContinue) { return $id }
-    Remove-Item -LiteralPath $f
-    return $null
-}
-
-function Start-HorillaService([string]$name, [string]$exe, [string[]]$arguments) {
-    if (Get-ServicePid $name) { Write-Host "$name ja esta rodando."; return }
-    # cmd.exe via ShellExecute: o processo nao herda os handles deste PowerShell
-    # (com Start-Process -Redirect*, quem chama o run.ps1 por um pipe ficava preso
-    # esperando os filhos). O cmd faz o redirecionamento para os logs.
-    $out = Join-Path $logs "$name.out.log"
-    $err = Join-Path $logs "$name.err.log"
-    $psi = New-Object System.Diagnostics.ProcessStartInfo
-    $psi.FileName = $env:ComSpec
-    $psi.Arguments = '/d /c ""{0}" {1} > "{2}" 2> "{3}""' -f $exe, ($arguments -join ' '), $out, $err
-    $psi.WorkingDirectory = $env:HORILLA_RUNTIME_DIR
-    $psi.UseShellExecute = $true
-    $psi.WindowStyle = [System.Diagnostics.ProcessWindowStyle]::Hidden
-    $p = [System.Diagnostics.Process]::Start($psi)
-    Set-Content -LiteralPath (Join-Path $pids "$name.pid") -Value $p.Id
-    Write-Host "$name iniciado (PID $($p.Id))."
-}
-
-function Test-Port([string]$hostPort) {
-    $h, $port = $hostPort -split ':'
-    $c = New-Object System.Net.Sockets.TcpClient
-    try { $c.ConnectAsync($h, [int]$port).Wait(1000) -and $c.Connected } catch { $false } finally { $c.Dispose() }
-}
-
-$services = @('mailpit', 'web', 'scheduler')
+$services = @('mailpit', 'web', 'scheduler', 'tunnel')
 
 switch ($Action) {
     'up' {
@@ -66,12 +32,13 @@ switch ($Action) {
         }
     }
     'down' {
+        Remove-Item -LiteralPath (Join-Path $env:HORILLA_RUNTIME_DIR 'online-url.txt') -ErrorAction SilentlyContinue
         foreach ($s in $services) {
             $id = Get-ServicePid $s
             if ($id) {
                 # /T derruba tambem o processo filho (o python.exe do venv e um lancador).
                 & taskkill /PID $id /T /F | Out-Null
-                Remove-Item -LiteralPath (Join-Path $pids "$s.pid") -ErrorAction SilentlyContinue
+                Remove-Item -LiteralPath (Join-Path (Get-RuntimeDir 'pids') "$s.pid") -ErrorAction SilentlyContinue
                 Write-Host "$s parado."
             } else { Write-Host "$s nao estava rodando." }
         }
@@ -83,6 +50,10 @@ switch ($Action) {
         }
         foreach ($hp in @($env:HORILLA_BIND, $env:MAILPIT_SMTP, $env:MAILPIT_UI)) {
             '{0,-16} {1}' -f $hp, $(if (Test-Port $hp) { 'aberta' } else { 'fechada' }) | Write-Host
+        }
+        $urlFile = Join-Path $env:HORILLA_RUNTIME_DIR 'online-url.txt'
+        if ((Get-ServicePid 'tunnel') -and (Test-Path $urlFile)) {
+            Write-Host ("online em {0}" -f (Get-Content -LiteralPath $urlFile)) -ForegroundColor Green
         }
     }
 }
