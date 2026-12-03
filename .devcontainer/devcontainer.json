@@ -1,0 +1,14 @@
+{
+  "name": "peopleAnalyticsDiscovery",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/node:1": {},
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1.0": {}
+  },
+  "forwardPorts": [8001, 8002],
+  "portsAttributes": {
+    "8001": { "label": "Horilla" },
+    "8002": { "label": "Frappe HRMS" }
+  }
+}
