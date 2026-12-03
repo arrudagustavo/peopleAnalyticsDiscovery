@@ -16,9 +16,9 @@ Fora do escopo: dados reais, integração com sistemas corporativos, SSO corpora
 
 - Só dados fictícios, gerados por script (Faker pt_BR, seed fixa).
 - O repositório é público para que mais pessoas possam testar. Nada interno entra: sem nomes de pessoas, dados da empresa ou do RH em arquivos, commits, issues e PRs.
-- Tudo roda local em Docker (Windows com WSL2). Portas ligadas só em 127.0.0.1, sem exposição externa.
+- Tudo roda local, com portas ligadas só em 127.0.0.1 e sem exposição externa. Docker e WSL2 não são pré-requisito geral: o Horilla roda nativo no Windows (Python, SQLite e Mailpit, ver [docs/runbook-horilla.md](docs/runbook-horilla.md)), e o ambiente do Frappe HRMS (Docker com WSL2 ou Codespaces) será decidido na F2b.
 - Nenhum segredo no git: `.env` ignorado, só `.env.example`. Senhas de admin são locais e descartáveis.
-- Cada ferramenta isolada: pasta, compose, rede, volumes e portas próprios. Nada compartilhado entre elas.
+- Cada ferramenta isolada: pasta, ambiente (venv ou compose), banco, dados e portas próprios. Nada compartilhado entre elas.
 - Personalizar só o que um cenário exige, em branch própria, registrando tipo (configuração, low-code ou código) e horas. O objetivo é medir esforço, não melhorar a ferramenta.
 - Antes de apagar histórico, fazer force-push, mudar a visibilidade do repo, usar algo que pareça dado real ou instalar serviço fora do escopo, parar e perguntar.
 
@@ -35,7 +35,7 @@ Os dados abaixo vieram do README oficial do Frappe HRMS e de páginas de terceir
 | Subir local | `docker compose up` sobe sem `.env` (variáveis de dev no próprio compose); `.env.dist` só é exigido em produção. O compose publica a 8000 em todas as interfaces, então a F2 usa compose próprio | `hrms/docker` sobe em localhost:8000, mas usa `bench:latest` e `get-app` sem versão, então não respeita a fixação. Na F2: frappe_docker com imagem própria (`apps.json`) |
 | Módulos citados | Recrutamento, onboarding, offboarding, presença, férias, folha e performance, confirmados como apps Django | Onboarding, promoções, transferências, entrevista de saída, férias e presença, avaliações, folha e aprovações multinível. Recrutamento (Job Opening, Job Applicant, Interview) e organograma existem no código, confirmados |
 | API | DRF com JWT em `/api/` e `/api/v1/`, cobrindo employee, recruitment, onboarding, offboarding, pms, payroll e outros; cobertura de S05 e S07 na F4 | REST do framework em `/api/resource/<doctype>`, cobrindo qualquer doctype de RH; autenticação por token (api_key:api_secret), OAuth ou sessão |
-| Português do Brasil | `pt-br` habilitado, cerca de 91% traduzido; tela na F2 | `pt_BR.po` nos três apps: HRMS cerca de 98%, ERPNext 87% e frappe 73%; tela na F2 |
+| Português do Brasil | `pt-br` disponível, cerca de 91% traduzido; na tela (F2), a maior parte fica em português depois de habilitar o idioma em Configurações; os gráficos dos dashboards e o tour inicial ficam em inglês ([runbook](docs/runbook-horilla.md#pt-br-na-tela)) | `pt_BR.po` nos três apps: HRMS cerca de 98%, ERPNext 87% e frappe 73%; tela na F2 |
 
 Pontos de atenção:
 
@@ -55,10 +55,10 @@ peopleAnalyticsDiscovery/
 ├── tools/
 │   ├── horilla/
 │   │   ├── upstream/         # submodule: horilla-opensource/horilla (tag fixada)
-│   │   ├── docker/           # compose.yml, .env.example, scripts de subida
+│   │   ├── docker/           # setup.ps1, run.ps1, .env.example (roda nativo, sem Docker)
 │   │   └── custom/           # nossas alterações (app Django ou patches)
 │   └── frappe-hrms/
-│       ├── upstream/         # submodules: frappe_docker, hrms, erpnext (versões alinhadas)
+│       ├── upstream/         # 4 submodules: frappe_docker, frappe, erpnext, hrms (versões alinhadas)
 │       ├── docker/           # compose.yml, .env.example, scripts de subida
 │       └── custom/           # app Frappe próprio, sem tocar no core
 ├── data/
@@ -80,13 +80,16 @@ No Frappe HRMS, personalizar significa criar um app próprio em `custom/` (docty
 
 ## 5. Fases e portões
 
-Sete fases e dois portões de decisão, com a segurança correndo em paralelo aos cenários. O G1 (depois da F2) confirma que as duas ferramentas rodam e aceitam dados. O G2 (depois da F4) confirma a cobertura de fábrica e decide quem recebe spikes de personalização: se uma ferramenta reprovar em S12 ou S13 no G2, ela sai dos spikes.
+Sete fases e dois portões de decisão, com a segurança correndo em paralelo aos cenários. A F2 foi dividida: a F2 sobe só o Horilla, e a F2b (Frappe HRMS) fica adiada até a escolha do ambiente. O G1 (depois da F2 e da F2b) confirma que as duas ferramentas rodam e aceitam dados.
+
+Regra de justiça: o Frappe HRMS entra mais tarde, mas passa pelos mesmos cenários (S01 a S14), com o mesmo tempo limite por cenário, a mesma escala de cobertura e o mesmo registro de horas em `evaluation/`. O tempo gasto para subir cada ferramenta conta em "Custo de operar" para as duas. Nenhum resultado do Horilla é comparado antes de o Frappe HRMS passar pelo mesmo cenário. O G2 (depois da F4) confirma a cobertura de fábrica e decide quem recebe spikes de personalização: se uma ferramenta reprovar em S12 ou S13 no G2, ela sai dos spikes.
 
 | Fase | Quem | Entregável | Critério de aceite |
 | --- | --- | --- | --- |
-| F0 Preparação | Mantenedor | Repositório vazio, token com acesso só a este repositório, Docker Desktop com WSL2 e o `CLAUDE.md` no lugar | `docker run hello-world` roda e o Claude Code consegue clonar e dar push no repositório |
+| F0 Preparação | Mantenedor | Repositório vazio, token com acesso só a este repositório, Python 3.12 a 3.14 e o `CLAUDE.md` no lugar | O Claude Code consegue clonar e dar push no repositório. Docker com WSL2 só se a F2b escolher esse caminho |
 | F1 Esqueleto e versões | Claude Code | Estrutura de pastas, submodules fixados, licenças e SHAs registrados, fatos da seção 3 confirmados | Clone limpo reproduz a estrutura e `docs/versions.md` está preenchido |
-| F2 Ambientes no ar | Claude Code | Horilla e Frappe HRMS sobem isolados, cada um com um comando e com Mailpit | Login nas duas, portas 8001 e 8002 só em 127.0.0.1 e tempo de setup registrado |
+| F2 Horilla no ar | Claude Code | Horilla nativo no Windows (venv, SQLite, sem Redis), com Mailpit, `setup.ps1` e `run.ps1` | Login no Horilla, porta 8001 só em 127.0.0.1, e-mail de teste no Mailpit, tempo de setup e problemas em `docs/runbook-horilla.md` |
+| F2b Frappe HRMS no ar (adiada) | Claude Code | Frappe HRMS isolado, com as versões de `docs/versions.md`, um comando para subir e Mailpit; ambiente (Docker com WSL2 ou Codespaces) decidido no início da fase | Login, porta 8002 só em 127.0.0.1, telemetria desligada e tempo de setup registrado |
 | F3 Dados fictícios | Claude Code | Gerador, carga nas duas e casos de borda | Mesmos dados lógicos nas duas e a mesma seed gera o mesmo conjunto |
 | F4 Cenários de fábrica | Claude Code, validado pelo mantenedor | S01 a S14 executados sem customizar | `result.md` de cada cenário com classe de cobertura e evidência |
 | F5 Spikes de personalização | Claude Code | Menor adaptação possível para cada lacuna de prioridade alta, em `custom/` | Horas e diff de cada lacuna em `evaluation/gaps.md` |
@@ -189,7 +192,7 @@ O mantenedor decide e aprova; o Claude Code executa uma fase por vez e deixa tud
 
 Perguntas em aberto:
 
-- Docker Desktop com WSL2 já está instalado na máquina do mantenedor?
+- Qual ambiente o Frappe HRMS vai usar na F2b: Docker com WSL2 na máquina do mantenedor ou Codespaces?
 - ~~Qual versão do Frappe, ERPNext e HRMS será fixada?~~ Respondida na Fase 1: linha 16 (frappe `v16.62.2`, erpnext `v16.62.0`, hrms `v16.60.2`), ver [docs/versions.md](docs/versions.md).
 - Quem do RH valida os cenários e quando?
 
