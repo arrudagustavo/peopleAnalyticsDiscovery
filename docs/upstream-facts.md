@@ -1,0 +1,42 @@
+# Fatos da seção 3 do SPEC, conferidos no código
+
+Fase 1, 03/12/2026. Cada item marcado "confirmar" na seção 3 do [SPEC](../SPEC.md) foi verificado no código dos submodules, nas tags de [versions.md](versions.md). Os links apontam para o arquivo no commit fixado. Nenhum container foi iniciado: o que só dá para ver com a instância rodando fica como **pendente F2**.
+
+Vereditos: **confirmado** (o código bate com o SPEC), **ajustado** (o SPEC estava incompleto ou um pouco diferente), **pendente F2**.
+
+## Horilla 2.4.0
+
+| Item | Veredito | O que o código mostra |
+| --- | --- | --- |
+| Licença | Confirmado | LGPL-2.1, no arquivo [LICENSE](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/LICENSE). |
+| Stack | Confirmado | Django `~=5.2.17` e gunicorn 23 em [requirements.txt#L28](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/requirements.txt#L28); imagem `python:3.12-slim` no [Dockerfile#L2](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/Dockerfile#L2); `postgres:16-alpine` e `redis:7-alpine` no [docker-compose.yml#L80](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/docker-compose.yml#L80). O compose tem ainda um serviço `scheduler` (jobs em segundo plano) e um `nginx` no perfil `production`. |
+| Dependências | Confirmado | Nada além do próprio app, Postgres e Redis. |
+| Subir local | Ajustado | O compose de desenvolvimento sobe **sem** `.env`: as variáveis de dev já vêm no próprio arquivo, com segredos fracos de propósito. O `.env.dist` só é obrigatório no compose de produção (`docker-compose.prod.yml`). Atenção para a F2: o compose publica [`8000:8000`](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/docker-compose.yml#L12) em todas as interfaces, e o nginx publica `80:80`. Vamos precisar de um compose próprio em `tools/horilla/docker/` ligado em `127.0.0.1:8001`. |
+| Módulos | Confirmado | Apps Django `recruitment`, `onboarding`, `offboarding`, `attendance`, `leave`, `payroll` e `pms` (performance) na raiz. Também há `asset`, `helpdesk`, `project`, `horilla_audit`, `horilla_ldap`, `biometric` e `geofencing`. |
+| API | Confirmado | App `horilla_api` em Django REST Framework, montado em `/api/` e `/api/v1/` ([apps.py#L35](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/horilla_api/apps.py#L35)). A autenticação é JWT (simplejwt) com escopo por empresa e todas as rotas exigem login ([settings/base.py#L110](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/horilla/settings/base.py#L110)); o token de acesso vale 60 minutos e o de refresh, 30 dias. Há rotas para auth, employee, recruitment, onboarding, offboarding, pms, payroll, leave, attendance e outras, além de Swagger em `/api/docs/`. Se a API cobre os campos de S05 e S07, só a Fase 4 dirá. |
+| Português do Brasil | Confirmado, tela pendente F2 | `pt-br` está em `LANGUAGES` ([settings/base.py#L381](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/horilla/settings/base.py#L381)). O arquivo `horilla/locale/pt_BR/LC_MESSAGES/django.po` tem cerca de 91% das mensagens traduzidas (8.587 de 9.421). |
+
+## Frappe HRMS v16.60.2 (com frappe v16.62.2 e ERPNext v16.62.0)
+
+| Item | Veredito | O que o código mostra |
+| --- | --- | --- |
+| Licença | Confirmado | HRMS e ERPNext em GPL-3.0 (`license.txt`); o frappe em MIT. Ver [versions.md](versions.md). |
+| Stack e banco | Confirmado | Frappe Framework em Python (o v16 pede Python 3.14) e JavaScript. O Vue 3 aparece no app do colaborador (`frontend/` do HRMS) e como dependência do frappe; o restante do sistema usa a interface padrão do Frappe. O banco padrão é **MariaDB**: `mariadb:10.8` no [hrms/docker](https://github.com/frappe/hrms/blob/81ab63c79fcbc8e0129dd24b9d25c75d9302bafd/docker/docker-compose.yml#L4) e `mariadb:11.8` no override do frappe_docker. O frappe_docker também traz um override de Postgres, mas o caminho padrão e o mais testado é MariaDB. Redis entra como cache e fila. |
+| Dependência do ERPNext | Confirmado | Está no código, não só nos relatos da comunidade: `required_apps = ["frappe/erpnext"]` em [hooks.py#L7](https://github.com/frappe/hrms/blob/81ab63c79fcbc8e0129dd24b9d25c75d9302bafd/hrms/hooks.py#L7), e `erpnext >=16.50.0,<17.0.0` em [pyproject.toml#L82](https://github.com/frappe/hrms/blob/81ab63c79fcbc8e0129dd24b9d25c75d9302bafd/pyproject.toml#L82). |
+| Subir local | Ajustado | O `hrms/docker` sobe em `localhost:8000`, como diz o SPEC, mas **não serve para versão fixada**: usa `frappe/bench:latest`, roda `bench get-app erpnext` e `bench get-app hrms` sem versão ([init.sh#L27](https://github.com/frappe/hrms/blob/81ab63c79fcbc8e0129dd24b9d25c75d9302bafd/docker/init.sh#L27)), deixa a senha do MariaDB em `123` e liga o `developer_mode`. Pelo bench, o README cita `hrms.local:8080` (o SPEC dizia `hrms.localhost:8080`). Na F2 o caminho é o frappe_docker com imagem própria (`apps.json` com as três tags), publicado em `127.0.0.1:8002`. A imagem pronta do frappe_docker v4.3.1 é `frappe/erpnext:v16.61.0`, sem HRMS. |
+| Recrutamento | Confirmado | Existe, embora o README não cite: doctypes `Job Opening`, `Job Applicant`, `Job Offer`, `Interview`, `Interview Round`, `Interview Feedback` e `Staffing Plan` em `hrms/hr/doctype/`. |
+| Organograma | Confirmado | Página `organizational_chart` em `hrms/hr/page/organizational_chart/`. |
+| Outros módulos citados | Confirmado | Doctypes `Employee Onboarding`, `Employee Separation`, `Exit Interview`, `Employee Promotion`, `Employee Transfer` e `Appraisal Cycle`. |
+| API | Confirmado | A REST do framework expõe todo doctype em `/api/resource/<doctype>` (GET, POST, PUT e DELETE, [api/v1.py#L147](https://github.com/frappe/frappe/blob/5cd95b920cbf849abe4064a8f83b882d2f9f4ff2/frappe/api/v1.py#L147)), e existe também uma `/api/v2`. A autenticação aceita `Authorization: token <api_key>:<api_secret>` ([auth.py#L707](https://github.com/frappe/frappe/blob/5cd95b920cbf849abe4064a8f83b882d2f9f4ff2/frappe/auth.py#L707)), OAuth bearer e sessão. Os doctypes de RH entram como qualquer outro doctype, respeitando as permissões do usuário do token. |
+| Português do Brasil | Confirmado, tela pendente F2 | Há arquivos `pt_BR.po` nos três apps, com cobertura desigual: HRMS cerca de 98% (2.133 de 2.172), ERPNext cerca de 87% (10.485 de 12.092) e frappe cerca de 73% (5.823 de 8.021). Como o frappe é o que desenha menus, listas e formulários, é provável que parte da tela apareça em inglês. Confirmar na F2. |
+
+## Como os números foram obtidos
+
+- **Tradução**: um script local contou, em cada `.po`, as entradas com `msgid` não vazio e quantas têm `msgstr` preenchido. Entradas marcadas como `fuzzy` contam como traduzidas, então os percentuais são aproximados.
+- **Versões e licenças**: `git ls-remote` nos repositórios oficiais, a API do GitHub (`/license` e `/compare/<tag>...<branch>`) e a leitura dos arquivos nos submodules.
+
+## Pendente para a Fase 2
+
+- Ver o idioma pt-BR funcionando na tela das duas ferramentas e medir o que fica em inglês.
+- Confirmar que as três versões do Frappe sobem juntas numa imagem própria.
+- Confirmar que as duas ferramentas ficam acessíveis só em `127.0.0.1` (8001 e 8002) e medir o tempo de setup.

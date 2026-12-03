@@ -11,7 +11,24 @@ Discovery para comparar duas ferramentas open source de RH, o **Horilla** e o **
 
 ## Estado atual
 
-Fase 0 (preparação). As duas ferramentas ainda não estão no repositório. Cada uma entrará isolada em `tools/<nome>/`, com um comando para subir localmente. Quando isso existir, as instruções de execução ficam aqui.
+Fase 1 (esqueleto e versões). O código das duas ferramentas está em `tools/<nome>/upstream/`, como submodules fixados em tags. Versões, SHAs e licenças estão em [docs/versions.md](docs/versions.md), e os fatos conferidos no código em [docs/upstream-facts.md](docs/upstream-facts.md). Ainda não há comando para subir as ferramentas; isso chega na Fase 2.
+
+Para clonar com os submodules:
+
+```bash
+git clone --recurse-submodules <url-deste-repositorio>
+```
+
+Num clone que já existe: `git submodule update --init --recursive`.
+
+## Estrutura
+
+- `tools/horilla/` e `tools/frappe-hrms/`: `upstream/` (submodules, nunca editados), `docker/` (como subir) e `custom/` (toda personalização).
+- `data/generator/`: gerador de dados fictícios; a saída em `data/out/` fica fora do git.
+- `scenarios/S01-…` a `S14-…`: um por cenário, com `README.md`, `run.md` e `result.md`.
+- `evaluation/`: matriz de decisão, lacunas e evidências.
+- `security/`: revisão de segurança de cada ferramenta.
+- `docs/`: versões, decisões e o relatório final.
 
 ## O que este repositório não é
 

@@ -24,18 +24,18 @@ Fora do escopo: dados reais, integração com sistemas corporativos, SSO corpora
 
 ## 3. As duas ferramentas
 
-Os dados abaixo vêm do README oficial do Frappe HRMS e de páginas de terceiros sobre o Horilla, levantados em 02/12/2026. Itens marcados "confirmar" são verificados na Fase 1, no código e na instância rodando.
+Os dados abaixo vieram do README oficial do Frappe HRMS e de páginas de terceiros sobre o Horilla, levantados em 02/12/2026. Os itens que estavam marcados "confirmar" foram verificados no código na Fase 1 (03/12/2026). A evidência de cada um, com link para o arquivo na tag fixada, está em [docs/upstream-facts.md](docs/upstream-facts.md), e as versões em [docs/versions.md](docs/versions.md). O que depende da instância rodando fica para a Fase 2.
 
 | Item | Horilla | Frappe HRMS |
 | --- | --- | --- |
-| Repositório | horilla-opensource/horilla (branch 2.0) | [frappe/hrms](https://github.com/frappe/hrms) |
-| Licença | LGPL-2.1 segundo a [página de deploy do Railway](https://railway.com/deploy/horilla-hr-software); confirmar no arquivo LICENSE | GPL-3.0, conforme o [README oficial](https://github.com/frappe/hrms) |
-| Stack | Django 5.2, Python 3.12, Gunicorn, PostgreSQL e Redis, conforme o [template do Railway](https://railway.com/deploy/horilla--horilla-hrms) | Frappe Framework (Python e JavaScript) com interface em Vue; banco a confirmar no compose |
-| Dependências | Nenhuma além do próprio app | Exige ERPNext: o README manda rodar `bench get-app erpnext` antes, e [relatos da comunidade](https://discuss.frappe.io/t/can-i-install-hrms-app-only-with-frappe-and-my-own-custom-app-without-installing-erpnext/130069) dizem que o HRMS não instala sem ele |
-| Subir local | `docker compose up -d` na branch 2.0, depois copiar `.env.dist` para `.env` (SECRET_KEY, ALLOWED_HOSTS, DATABASE_URL, REDIS_URL) | `docker-compose up` em `hrms/docker`, acesso em localhost:8000; ou bench, acesso em hrms.localhost:8080. Apps extras no frappe_docker exigem imagem própria |
-| Módulos citados | Recrutamento, onboarding, presença, férias, folha, performance | Onboarding, promoções, transferências, entrevista de saída, férias e presença, avaliações (metas, KRAs, ciclos), folha, aprovações multinível. Recrutamento e organograma não aparecem no README: confirmar |
-| API | Confirmar o que existe e como autentica | REST nativa do framework; confirmar cobertura dos doctypes de RH |
-| Português do Brasil | Confirmar | Confirmar: o README não lista idiomas (tradução via Crowdin) |
+| Repositório | horilla-opensource/horilla, tag `2.4.0` (branch 2.0) | [frappe/hrms](https://github.com/frappe/hrms) `v16.60.2`, com frappe `v16.62.2` e erpnext `v16.62.0` |
+| Licença | LGPL-2.1, confirmada no arquivo LICENSE | GPL-3.0, confirmada no license.txt (ERPNext também GPL-3.0; frappe MIT) |
+| Stack | Django 5.2, Python 3.12, Gunicorn, PostgreSQL 16 e Redis 7, confirmados no código | Frappe Framework (Python 3.14 e JavaScript), Vue 3 no app do colaborador; banco MariaDB (confirmado nos composes), Redis |
+| Dependências | Nenhuma além do próprio app | Exige ERPNext, confirmado no código: `required_apps = ["frappe/erpnext"]` no `hooks.py` |
+| Subir local | `docker compose up` sobe sem `.env` (variáveis de dev no próprio compose); `.env.dist` só é exigido em produção. O compose publica a 8000 em todas as interfaces, então a F2 usa compose próprio | `hrms/docker` sobe em localhost:8000, mas usa `bench:latest` e `get-app` sem versão, então não respeita a fixação. Na F2: frappe_docker com imagem própria (`apps.json`) |
+| Módulos citados | Recrutamento, onboarding, offboarding, presença, férias, folha e performance, confirmados como apps Django | Onboarding, promoções, transferências, entrevista de saída, férias e presença, avaliações, folha e aprovações multinível. Recrutamento (Job Opening, Job Applicant, Interview) e organograma existem no código, confirmados |
+| API | DRF com JWT em `/api/` e `/api/v1/`, cobrindo employee, recruitment, onboarding, offboarding, pms, payroll e outros; cobertura de S05 e S07 na F4 | REST do framework em `/api/resource/<doctype>`, cobrindo qualquer doctype de RH; autenticação por token (api_key:api_secret), OAuth ou sessão |
+| Português do Brasil | `pt-br` habilitado, cerca de 91% traduzido; tela na F2 | `pt_BR.po` nos três apps: HRMS cerca de 98%, ERPNext 87% e frappe 73%; tela na F2 |
 
 Pontos de atenção:
 
@@ -190,7 +190,7 @@ O mantenedor decide e aprova; o Claude Code executa uma fase por vez e deixa tud
 Perguntas em aberto:
 
 - Docker Desktop com WSL2 já está instalado na máquina do mantenedor?
-- Qual versão do Frappe, ERPNext e HRMS será fixada (a mais recente estável na Fase 1)?
+- ~~Qual versão do Frappe, ERPNext e HRMS será fixada?~~ Respondida na Fase 1: linha 16 (frappe `v16.62.2`, erpnext `v16.62.0`, hrms `v16.60.2`), ver [docs/versions.md](docs/versions.md).
 - Quem do RH valida os cenários e quando?
 
 ## 12. Definição de pronto
