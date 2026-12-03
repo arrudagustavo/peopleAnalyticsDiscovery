@@ -24,3 +24,6 @@ venv/
 Thumbs.db
 .idea/
 .vscode/
+
+# Ambiente nativo das ferramentas (banco, mídia, staticfiles, traduções compiladas, logs, binários)
+tools/*/runtime/
