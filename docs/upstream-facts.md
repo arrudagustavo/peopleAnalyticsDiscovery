@@ -37,6 +37,44 @@ Vereditos: **confirmado** (o código bate com o SPEC), **ajustado** (o SPEC esta
 
 ## Pendente para a Fase 2
 
-- Ver o idioma pt-BR funcionando na tela das duas ferramentas e medir o que fica em inglês.
-- Confirmar que as três versões do Frappe sobem juntas numa imagem própria.
-- Confirmar que as duas ferramentas ficam acessíveis só em `127.0.0.1` (8001 e 8002) e medir o tempo de setup.
+- ~~Ver o idioma pt-BR funcionando na tela das duas ferramentas e medir o que fica em inglês.~~ Feito para o Horilla na F2; o resultado está em [runbook-horilla.md](runbook-horilla.md#pt-br-na-tela). Para o Frappe, fica para a F2b.
+- Confirmar que as três versões do Frappe sobem juntas numa imagem própria (F2b, adiada).
+- ~~Confirmar que o Horilla fica acessível só em `127.0.0.1:8001` e medir o tempo de setup.~~ Feito na F2 ([runbook-horilla.md](runbook-horilla.md)). O Frappe em `127.0.0.1:8002` fica para a F2b.
+
+## Fatos adicionais conferidos na Fase 2 (03/12/2026)
+
+### Horilla 2.4.0
+
+| Item | O que o código mostra |
+| --- | --- |
+| SQLite e Redis opcional | Aceita os dois. Sem `DATABASE_URL`, usa `DB_ENGINE` e `DB_NAME`, e o padrão é SQLite ([settings/base.py#L235](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/horilla/settings/base.py#L235)). O `.env.dist` diz que o Redis é "optional for runserver/SQLite" ([.env.dist#L70](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/.env.dist#L70)); sem `REDIS_URL` o cache fica em memória. Para SQLite o upstream liga WAL e `busy_timeout`, mas isso não basta para o `run_scheduler` (ver o runbook). |
+| Fuso padrão | `Asia/Kolkata` ([settings/base.py#L372](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/horilla/settings/base.py#L372)), ajustável pela variável `TIME_ZONE`. Aqui usamos `America/Sao_Paulo`. |
+| Onde lê o `.env` | Só em `upstream/.env` (`env.read_env(BASE_DIR/.env, overwrite=False)`, [settings/base.py#L29](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/horilla/settings/base.py#L29)), e o ambiente do processo tem prioridade. Por isso os scripts exportam as variáveis em vez de criar esse arquivo. |
+| Caminhos fixos | `STATIC_ROOT`, `MEDIA_ROOT` e `LOCALE_PATHS` ficam dentro do código e não aceitam variável ([settings/base.py#L290](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/horilla/settings/base.py#L290)). O upstream também não traz os `.mo` compilados. Sem editar o upstream, a saída foi um módulo de settings próprio. |
+| E-mail | O backend `base.backends.ConfiguredEmailBackend` usa primeiro o servidor cadastrado na tela (Configurações > Servidor de e-mail). Sem cadastro, usa os `EMAIL_*` dos settings do Django ([base/backends.py#L100](https://github.com/horilla-opensource/horilla/blob/6c15617b8297b7a6775daa6c29aefcc48b1eb29f/base/backends.py#L100)). Todo envio fica registrado no `EmailLog`. |
+
+### Frappe v16.62.2: telemetria "pulse"
+
+Fonte principal: [frappe/utils/telemetry/pulse/client.py](https://github.com/frappe/frappe/blob/5cd95b920cbf849abe4064a8f83b882d2f9f4ff2/frappe/utils/telemetry/pulse/client.py).
+
+- **Vem habilitado por padrão?** Na prática, não numa instalação própria. O `is_enabled()` ([client.py#L10](https://github.com/frappe/frappe/blob/5cd95b920cbf849abe4064a8f83b882d2f9f4ff2/frappe/utils/telemetry/pulse/client.py#L10)) exige três coisas:
+  - um `pulse_api_key` no `site_config.json` ou no `common_site_config.json`;
+  - `developer_mode` desligado;
+  - a opção "Allow Sending Usage Data" marcada em System Settings.
+
+  Essa opção **vem marcada por padrão** (`enable_telemetry`, default `1`, [system_settings.json#L594](https://github.com/frappe/frappe/blob/5cd95b920cbf849abe4064a8f83b882d2f9f4ff2/frappe/core/doctype/system_settings/system_settings.json#L594)). Já o `pulse_api_key` não é definido por frappe, erpnext, hrms nem frappe_docker: no frappe ele só é lido, e a busca de código do GitHub não achou a chave nos outros três repositórios (essa busca cobre só a branch padrão de cada um). Sem a chave, o pulse fica desligado. Ele é pensado para sites do Frappe Cloud, onde a chave existe. A opção `pulse_force_enabled` liga o pulse mesmo com System Settings desmarcado, desde que a chave exista.
+- **Para onde envia?** Para `https://pulse.m.frappe.cloud` (`DEFAULT_PULSE_HOST`, [utils.py#L7](https://github.com/frappe/frappe/blob/5cd95b920cbf849abe4064a8f83b882d2f9f4ff2/frappe/utils/telemetry/pulse/utils.py#L7)), ou para o host em `pulse_host`, se configurado:
+  - eventos em lote em `/api/method/pulse.api.bulk_ingest`, por um job agendado ([hooks.py#L299](https://github.com/frappe/frappe/blob/5cd95b920cbf849abe4064a8f83b882d2f9f4ff2/frappe/hooks.py#L299));
+  - `identify` e `alias` direto.
+
+  Cada evento leva nome, app, site, usuário anonimizado com hash salgado por site, o time do Frappe Cloud (`fc_team`) e propriedades. No navegador, o desk carrega `pulse_client.js` desse mesmo host. Atenção: o envio da fila só depende da chave, não do consentimento. Eventos enfileirados enquanto a telemetria estava ligada são enviados mesmo depois do opt-out ([client.py#L143](https://github.com/frappe/frappe/blob/5cd95b920cbf849abe4064a8f83b882d2f9f4ff2/frappe/utils/telemetry/pulse/client.py#L143)).
+- **Como desligar?** Qualquer um destes basta:
+  - não definir `pulse_api_key` (é o estado padrão de um site próprio);
+  - desmarcar "Allow Sending Usage Data" em System Settings, ou "Share usage data" no setup wizard, caixa que só aparece se houver pulse ou Sentry;
+  - ligar `developer_mode`.
+
+  Na F2b vamos conferir no `site_config.json` que não há `pulse_api_key` e desmarcar a opção em System Settings. A mesma opção também controla o Sentry, que só envia se houver `FRAPPE_SENTRY_DSN` no ambiente ([boot.py#L664](https://github.com/frappe/frappe/blob/5cd95b920cbf849abe4064a8f83b882d2f9f4ff2/frappe/boot.py#L664)).
+
+### Frappe HRMS v16.60.2: localização
+
+- Os `regional_overrides` do HRMS só cobrem a **Índia**: três funções de isenção de HRA e de imposto com alívio marginal ([hooks.py#L312](https://github.com/frappe/hrms/blob/81ab63c79fcbc8e0129dd24b9d25c75d9302bafd/hrms/hooks.py#L312)). Em `hrms/regional/` há ainda uma pasta `united_arab_emirates` com um `setup.py`, que não é override. Não há nada para o Brasil (CLT, 13º, férias, feriados), o que pesa em S14.

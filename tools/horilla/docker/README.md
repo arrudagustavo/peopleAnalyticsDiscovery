@@ -1,10 +1,74 @@
-# Horilla: docker
+# Horilla: como subir (nativo no Windows, sem Docker)
 
-Pendente (Fase 2). Aqui entram o `compose.yml` próprio, o `.env.example` e os scripts de subida do Horilla.
+A pasta mantém o nome `docker/` do SPEC, mas aqui o Horilla roda direto no Windows: Python num venv, SQLite, sem Redis, com um Mailpit local para os e-mails. Nada é escrito em `upstream/`. Passo a passo, tempos e problemas estão em [docs/runbook-horilla.md](../../../docs/runbook-horilla.md).
 
-Regras para a Fase 2:
+## Pré-requisitos
 
-- Porta publicada só em `127.0.0.1:8001`. O `docker-compose.yml` do upstream publica `8000:8000` em todas as interfaces e o nginx em `80:80`, então não usamos o compose dele direto.
-- Rede, volumes e nome de projeto próprios, sem nada compartilhado com o Frappe HRMS.
-- Mailpit local para os e-mails de teste.
-- Só `.env.example` no git; o `.env` fica fora.
+- Python 3.12, 3.13 ou 3.14. O `setup.ps1` procura pelo launcher `py` e depois pelo `python`.
+- GNU gettext (`msgfmt`) para compilar as traduções: `winget install mlocati.GetText` e depois um terminal novo.
+- Internet no primeiro setup, para o pip e para baixar o Mailpit.
+
+## Comandos
+
+Rode a partir da raiz do repositório:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\horilla\docker\setup.ps1
+```
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\horilla\docker\run.ps1 up
+```
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\horilla\docker\run.ps1 status
+```
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\horilla\docker\run.ps1 down
+```
+
+- `setup.ps1` é idempotente. Ele:
+  - cria o venv em `tools/horilla/.venv` e instala os requirements (com o pip atualizado antes);
+  - cria `docker/.env` a partir do `.env.example`, gerando `SECRET_KEY` e `DB_INIT_PASSWORD`;
+  - baixa o Mailpit oficial, conferindo o SHA256;
+  - roda `migrate`, `collectstatic` e `compilemessages`.
+
+  Use `-SkipInstall` para pular o pip.
+- `run.ps1 up` sobe três processos separados: o Mailpit, o servidor web (`runserver` em `127.0.0.1:8001`) e o agendador (`manage.py run_scheduler`). Os logs ficam em `runtime/logs/` e os PIDs em `runtime/pids/`.
+- `run.ps1 down` derruba os três, junto com os processos filhos.
+
+Endereços:
+
+| Serviço | Endereço |
+| --- | --- |
+| Horilla | http://127.0.0.1:8001/ |
+| Mailpit (interface) | http://127.0.0.1:8025/ |
+| Mailpit (SMTP) | 127.0.0.1:1025 |
+
+## Primeiro acesso
+
+1. Na tela de login, clique em **Initialize Database** e informe o `DB_INIT_PASSWORD` do `docker/.env`.
+2. Crie o administrador com dados fictícios e a empresa fictícia. Departamento e cargo podem ser pulados.
+3. Para usar a interface em português: Configurações > System Preferences > Languages, adicione **Português (Brasil)** e salve. O seletor de idioma (ícone de globo) só aparece com dois ou mais idiomas habilitados.
+
+## Arquivos
+
+| Arquivo | Para que serve |
+| --- | --- |
+| `.env.example` | Modelo das variáveis. O `.env` gerado fica fora do git. |
+| `native_settings.py` | Settings próprios (via `DJANGO_SETTINGS_MODULE`). Carregam os settings oficiais e redirecionam para `runtime/` o que o upstream fixa dentro do código: `STATIC_ROOT`, `MEDIA_ROOT` e `LOCALE_PATHS`. Também definem o SMTP do Mailpit e o modo de transação do SQLite. |
+| `_common.ps1` | Funções compartilhadas: lê o `.env`, exporta as variáveis (com `PYTHONDONTWRITEBYTECODE=1`) e roda o `manage.py` com o diretório de trabalho em `runtime/`. |
+| `setup.ps1`, `run.ps1` | Ver acima. |
+
+Tudo o que é gerado (banco SQLite, mídia, staticfiles, traduções compiladas, logs, PIDs, binário e base do Mailpit) fica em `tools/horilla/runtime/`, ignorado pelo git.
+
+## Como o Horilla lê a configuração
+
+- O Horilla só lê `upstream/.env`, e o ambiente do processo tem prioridade sobre esse arquivo. Por isso os scripts exportam as variáveis de `docker/.env` em vez de criar `upstream/.env`.
+- Banco: sem `DATABASE_URL`, valem `DB_ENGINE` e `DB_NAME` (SQLite em `runtime/db/`). Com `REDIS_URL` vazio, o cache fica em memória.
+- E-mail: o Horilla usa primeiro o servidor cadastrado em Configurações > Servidor de e-mail. Sem cadastro, usa `EMAIL_HOST`/`EMAIL_PORT` dos settings, que aqui apontam para o Mailpit.
+
+## Recomeçar do zero
+
+Pare tudo com `run.ps1 down` e apague `tools/horilla/runtime/db/` (o banco é fictício e descartável). Depois rode `setup.ps1 -SkipInstall` e faça de novo o primeiro acesso.

@@ -1,6 +1,6 @@
 # Frappe HRMS: docker
 
-Pendente (Fase 2). Aqui entram o `compose.yml` próprio, o `.env.example`, o `apps.json` e os scripts de subida do Frappe HRMS.
+Pendente (F2b, adiada; o ambiente, Docker com WSL2 ou Codespaces, ainda será decidido). Aqui entram o `compose.yml` próprio, o `.env.example`, o `apps.json` e os scripts de subida do Frappe HRMS.
 
 Regras para a Fase 2:
 

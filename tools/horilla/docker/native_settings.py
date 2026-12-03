@@ -1,0 +1,43 @@
+"""Settings do Horilla para rodar nativo no Windows sem escrever em upstream/.
+
+Carrega os settings oficiais (horilla.settings) e só redireciona o que o
+upstream fixa em BASE_DIR e não aceita por variável de ambiente: STATIC_ROOT,
+MEDIA_ROOT e LOCALE_PATHS. Também define o SMTP de fallback (Mailpit).
+
+Ativado por DJANGO_SETTINGS_MODULE=native_settings, com esta pasta no
+PYTHONPATH. Os scripts setup.ps1 e run.ps1 fazem isso.
+"""
+
+import os
+from pathlib import Path
+
+from horilla.settings import *  # noqa: F401,F403
+
+_runtime = Path(os.environ["HORILLA_RUNTIME_DIR"]).resolve()
+
+# No upstream: STATIC_ROOT = BASE_DIR / "staticfiles", MEDIA_ROOT = BASE_DIR / "media/"
+STATIC_ROOT = _runtime / "staticfiles"
+MEDIA_ROOT = str(_runtime / "media") + os.sep
+
+# No upstream: LOCALE_PATHS = [BASE_DIR / "horilla" / "locale"], e o compilemessages
+# gravaria os .mo ao lado dos .po. Aqui os .po são copiados para runtime/locale/<app>
+# pelo setup.ps1 e compilados lá. Uma entrada por pasta de locale do upstream.
+_locale_root = _runtime / "locale"
+LOCALE_PATHS = sorted(str(p) for p in _locale_root.iterdir() if p.is_dir()) if _locale_root.is_dir() else []
+
+# SQLite com o web e o run_scheduler ao mesmo tempo: com o modo padrão (DEFERRED),
+# uma transação que lê e depois escreve recebe "database is locked" na hora, sem
+# esperar o timeout, e o run_scheduler morre (visto no primeiro boot, docs/runbook-horilla.md).
+# IMMEDIATE pega o lock de escrita no início da transação, e aí o timeout vale.
+if DATABASES["default"]["ENGINE"].endswith("sqlite3"):
+    DATABASES["default"].setdefault("OPTIONS", {})["transaction_mode"] = "IMMEDIATE"
+
+# SMTP de fallback, usado enquanto não houver um servidor de e-mail cadastrado
+# na tela de configurações do Horilla (DynamicEmailConfiguration).
+EMAIL_HOST = os.environ.get("EMAIL_HOST", "127.0.0.1")
+EMAIL_PORT = int(os.environ.get("EMAIL_PORT", "1025"))
+EMAIL_HOST_USER = os.environ.get("EMAIL_HOST_USER", "")
+EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD", "")
+EMAIL_USE_TLS = False
+EMAIL_USE_SSL = False
+DEFAULT_FROM_EMAIL = os.environ.get("DEFAULT_FROM_EMAIL", "horilla@example.test")
