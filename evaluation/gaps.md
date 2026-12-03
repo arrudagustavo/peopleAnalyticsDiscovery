@@ -11,6 +11,7 @@ Uma linha por lacuna encontrada nos cenários. Preenchido a partir da Fase 4; os
 | S14 | Horilla | "All Company" fixo no código Python, sem gettext | 3 | código (exigiria editar o upstream) | 0,5 (estimativa) | não validada, não feito | — |
 | S14 | Horilla | Datas e números formatados com `'en-US'` fixo em 70 pontos de 24 templates e arquivos JS (ex.: "Thursday, December 3, 2026" no painel) | 3 | código (exigiria editar o upstream) | 2 a 4 (estimativa) | não validada, não feito | — |
 | S14 | Horilla | Planilhas de importação com colunas e valores fixos em inglês ("Badge ID", "Full Day") | 3 | código | não estimado | não validada; as mensagens citam os nomes em inglês | — |
+| S14 | Horilla | Idioma padrão fixo em inglês (`LANGUAGE_CODE = "en-us"` no código) e o idioma do navegador é ignorado de propósito: sem escolher no seletor, todo mundo começa em inglês, inclusive no login | 1 | configuração (`LANGUAGE_CODE` no settings próprio) | 0,1 | sim, login e telas em pt-BR sem escolher idioma | [native_settings.py](../tools/horilla/docker/native_settings.py) |
 
 ## Achados da carga de dados (F3)
 
@@ -27,6 +28,7 @@ Não são lacunas de cenário: entram em "Custo de operar" (seção 8 do SPEC). 
 | F2 | Horilla | `STATIC_ROOT`, `MEDIA_ROOT` e `LOCALE_PATHS` fixos dentro do código, sem variável de ambiente; o upstream não traz os `.mo` | 1 | configuração (módulo de settings próprio) | 0,3 (estimativa) | sim | [native_settings.py](../tools/horilla/docker/native_settings.py), `setup.ps1` |
 | F2 | Horilla | `run_scheduler` com SQLite morre com `database is locked` quando vários jobs rodam juntos | 1 | configuração (`transaction_mode = IMMEDIATE`) | 0,3 (estimativa) | sim, mais de 15 min sem erro; vigiar na F3 | [native_settings.py](../tools/horilla/docker/native_settings.py) |
 | F2 | Horilla | Seletor de idioma escondido até a empresa habilitar dois ou mais idiomas | 1 | configuração (tela) | 0,1 | sim | Configurações > System Preferences > Languages |
+| F3 | Horilla | Publicar para o time avaliar: o upstream já traz as travas de produção (`DEBUG=False` liga cookies Secure, proxy HTTPS e checagem de segredos), mas no Windows não há servidor de produção (gunicorn não roda), e atrás de proxy o bloqueio de login só enxerga o IP real com `HORILLA_TRUSTED_PROXIES` | 1 | configuração (túnel da Cloudflare, `runserver` com `DEBUG=False`, proxy confiável e login de avaliação) | 1,5 (estimativa) | sim: login, painéis, CSRF e erro sem detalhes testados pelo link | [online.ps1](../tools/horilla/docker/online.ps1), [_common.ps1](../tools/horilla/docker/_common.ps1) |
 
 As horas são estimativas do tempo gasto nesta sessão, que não teve cronômetro por item.
 

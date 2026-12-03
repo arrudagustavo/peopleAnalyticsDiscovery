@@ -40,6 +40,11 @@ _custom_static = Path(__file__).resolve().parent.parent / "custom" / "static"
 if _custom_static.is_dir():
     STATICFILES_DIRS = [_custom_static, *STATICFILES_DIRS]
 
+# Spike S14: idioma padrão. O upstream fixa LANGUAGE_CODE = "en-us" e, de propósito,
+# ignora o Accept-Language do navegador (horilla_middlewares.DefaultLanguageMiddleware):
+# sem o cookie do seletor de idioma, todo mundo começa em inglês, inclusive no login.
+LANGUAGE_CODE = os.environ.get("HORILLA_LANGUAGE_CODE", "pt-br")
+
 # SQLite com o web e o run_scheduler ao mesmo tempo: com o modo padrão (DEFERRED),
 # uma transação que lê e depois escreve recebe "database is locked" na hora, sem
 # esperar o timeout, e o run_scheduler morre (visto no primeiro boot, docs/runbook-horilla.md).
