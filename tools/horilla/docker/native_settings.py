@@ -25,6 +25,21 @@ MEDIA_ROOT = str(_runtime / "media") + os.sep
 _locale_root = _runtime / "locale"
 LOCALE_PATHS = sorted(str(p) for p in _locale_root.iterdir() if p.is_dir()) if _locale_root.is_dir() else []
 
+# Spike S14 (tradução pt-BR): o catálogo próprio de tools/horilla/custom/locale é
+# copiado para runtime/locale/custom e vem primeiro. No Django, a primeira pasta de
+# LOCALE_PATHS ganha, e só as mensagens presentes nela sobrepõem as do upstream.
+_custom_locale = _locale_root / "custom"
+if str(_custom_locale) in LOCALE_PATHS:
+    LOCALE_PATHS.remove(str(_custom_locale))
+    LOCALE_PATHS.insert(0, str(_custom_locale))
+
+# Spike S14: estáticos de tools/horilla/custom/static sobrepõem os do upstream com o
+# mesmo caminho (hoje só build/js/tourController.js). Override de template não serve:
+# horilla/decorators.py reescreve TEMPLATES[0]["DIRS"] ao ser importado.
+_custom_static = Path(__file__).resolve().parent.parent / "custom" / "static"
+if _custom_static.is_dir():
+    STATICFILES_DIRS = [_custom_static, *STATICFILES_DIRS]
+
 # SQLite com o web e o run_scheduler ao mesmo tempo: com o modo padrão (DEFERRED),
 # uma transação que lê e depois escreve recebe "database is locked" na hora, sem
 # esperar o timeout, e o run_scheduler morre (visto no primeiro boot, docs/runbook-horilla.md).

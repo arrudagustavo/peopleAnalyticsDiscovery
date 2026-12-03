@@ -1,0 +1,113 @@
+# Catálogo pt-BR próprio do peopleAnalyticsDiscovery (spike S14), sobreposto ao do Horilla 2.4.0.
+# Gerado; só traz mensagens que faltavam, estavam fuzzy ou estavam erradas no upstream.
+# Tradução feita com apoio de IA e revisão por amostragem: veja scenarios/S14-*/result.md.
+msgid ""
+msgstr ""
+"Project-Id-Version: horilla-custom-pt-br\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "B"
+msgstr "B"
+
+msgid "BlockStatement"
+msgstr "BlockStatement"
+
+msgid "Done"
+msgstr "Concluir"
+
+msgid "E"
+msgstr "E"
+
+msgid "Expected "
+msgstr "Expected "
+
+msgid "Feedback"
+msgstr "Feedback"
+
+msgid "I"
+msgstr "I"
+
+msgid "Invalid generatedCharacter found"
+msgstr "Invalid generatedCharacter found"
+
+msgid "Invalid nameIndex found"
+msgstr "Invalid nameIndex found"
+
+msgid "Invalid sourceCharacter found"
+msgstr "Invalid sourceCharacter found"
+
+msgid "Invalid sourceIndex found"
+msgstr "Invalid sourceIndex found"
+
+msgid "Invalid sourceLine found"
+msgstr "Invalid sourceLine found"
+
+msgid "Key Result"
+msgstr "Resultado-chave"
+
+msgid "Next"
+msgstr "Próximo"
+
+msgid "No tours available for this page."
+msgstr "Nenhum tour disponível para esta página."
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Product Tours"
+msgstr "Tours do produto"
+
+msgid "Program"
+msgstr "Program"
+
+msgid "Project: "
+msgstr "Project: "
+
+msgid "TypeRoots version has changed; provide new program"
+msgstr "TypeRoots version has changed; provide new program"
+
+msgid "Unsupported Error Format: Entries after nameIndex"
+msgstr "Unsupported Error Format: Entries after nameIndex"
+
+msgid "Unsupported Format: No entries after sourceIndex"
+msgstr "Unsupported Format: No entries after sourceIndex"
+
+msgid "Unsupported Format: No entries after sourceLine"
+msgstr "Unsupported Format: No entries after sourceLine"
+
+msgid "X"
+msgstr "X"
+
+msgid "collectAutoImports"
+msgstr "collectAutoImports"
+
+msgid "continuePreviousIncompleteResponse"
+msgstr "continuePreviousIncompleteResponse"
+
+msgid "getCompletionsAtPosition: getCompletionEntriesFromSymbols: "
+msgstr "getCompletionsAtPosition: getCompletionEntriesFromSymbols: "
+
+msgid "getIndentationAtPosition: computeIndentation  : "
+msgstr "getIndentationAtPosition: computeIndentation  : "
+
+msgid "getIndentationAtPosition: getCurrentSourceFile: "
+msgstr "getIndentationAtPosition: getCurrentSourceFile: "
+
+msgid "placeOpenBraceOnNewLineForControlBlocks"
+msgstr "placeOpenBraceOnNewLineForControlBlocks"
+
+msgid "placeOpenBraceOnNewLineForFunctions"
+msgstr "placeOpenBraceOnNewLineForFunctions"
+
+msgid "watchDirectory"
+msgstr "watchDirectory"
+
+msgid "watchFile"
+msgstr "watchFile"
+
+msgid "{{current}} of {{total}}"
+msgstr "{{current}} de {{total}}"

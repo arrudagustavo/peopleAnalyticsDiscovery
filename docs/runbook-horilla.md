@@ -46,6 +46,7 @@ Fora dessas contas: a instalação do gettext pelo mantenedor e o tempo de diagn
 | 9 | Erros de JavaScript no console da tela de inicialização: `gettext is not defined` (`static/index/index.js`) e `Accordion is not defined` | Nenhum efeito visível no fluxo de inicialização | Registrado; é do upstream |
 | 10 | Avisos do upstream: `collectstatic` com arquivos estáticos duplicados (`pipeline/pipeline.js`, `recruitment/candidate.js`) e `RuntimeWarning` de acesso ao banco durante a inicialização | Só ruído | Registrado |
 | 11 | No Windows o servidor é o `runserver` do Django, com `DEBUG=True`, porque o gunicorn não roda no Windows | Serve para o estudo local, não para produção | Registrado para a revisão de segurança (F6) |
+| 12 | Rodar o Python do venv com `-I` (modo isolado) ignora as variáveis `PYTHON*`, inclusive `PYTHONDONTWRITEBYTECODE` | Num script que importa o Horilla, grava `__pycache__` dentro de `upstream/` (aconteceu no spike S14: 222 `.pyc`, apagados em seguida) | Não usar `-I` com o Python do venv em scripts que importam o Horilla. Conferir com `git -C tools/horilla/upstream status --short --ignored` |
 
 ## pt-BR na tela
 
@@ -61,6 +62,8 @@ Depois de habilitar Português (Brasil), a interface muda pelo seletor (ícone d
 - **Escopo da empresa:** "All Company" aparece em inglês em todas as páginas, embora o catálogo tenha a tradução. O texto não passa pela tradução.
 
 **Traduções questionáveis** (para S14): "Checked In Today" está traduzido como "Data da entrada" no catálogo, o que é errado; "Leave" virou "Licença" e "Onboarding" virou "Integração". O formato de data dos campos segue `dd/mm/aaaa`.
+
+**Depois do spike S14 (03/12/2026):** um catálogo próprio em `tools/horilla/custom/` completou as mensagens que faltavam e corrigiu as erradas, e os tours foram traduzidos no banco. A auditoria das mesmas 22 páginas não acha mais nenhum texto do catálogo em inglês. Ficam em inglês "All Company", as datas por extenso e os nomes de coluna das planilhas de importação, que são fixos no código. Detalhes em [S14 run.md](../scenarios/S14-localizacao-brasil/run.md) e [result.md](../scenarios/S14-localizacao-brasil/result.md). O texto abaixo descreve o estado de fábrica.
 
 **Lacunas para S14:** a tradução da tela é de cerca de 91% no catálogo e alta nas páginas de cadastro. Nos dashboards e nas partes em JavaScript, completar a tradução exige editar os `.po` (fora de `upstream/`, o que é possível porque já compilamos uma cópia em `runtime/locale`) ou contribuir no upstream, então é classe 2 a 3. CLT, PJ, 13º e feriados ainda não foram avaliados; isso é da F4.
 
