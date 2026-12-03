@@ -6956,3 +6956,13 @@ msgstr "{} não disponível no status do projeto"
 
 msgid "—"
 msgstr "—"
+
+# Achadas na F3, com dados no painel de recrutamento: o upstream traduziu "vacancy" (vaga) como férias.
+msgid "Total Vacancies"
+msgstr "Total de vagas"
+
+msgid "Vacancy"
+msgstr "Vagas"
+
+msgid "Vacancy must be greater than zero if the recruitment is publishing."
+msgstr "O número de vagas deve ser maior que zero para publicar o recrutamento."
