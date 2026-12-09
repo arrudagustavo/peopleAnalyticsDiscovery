@@ -10,7 +10,7 @@ A decisão entre adotar uma solução open source ou evoluir o sistema de folha 
 
 Entregável final: um relatório comparativo com a recomendação e o esforço por lacuna.
 
-Fora do escopo: dados reais, integração com sistemas corporativos, SSO corporativo, deploy fora da máquina local (o túnel de avaliação da seção 2 é a única exceção), folha de pagamento e qualquer decisão de compra.
+Fora do escopo: dados reais, integração com sistemas corporativos, SSO corporativo, deploy fora da máquina local (o túnel de avaliação da seção 2 é a única exceção), folha de pagamento e qualquer decisão de compra. A folha do Horilla recebeu dados fictícios a pedido do mantenedor, só para o time do RH ver o módulo preenchido na avaliação; ela não entra na matriz nem na comparação.
 
 ## 2. Premissas e guardrails
 

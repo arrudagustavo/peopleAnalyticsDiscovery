@@ -6,6 +6,7 @@ Script Python com Faker pt_BR e seed fixa que gera um único conjunto lógico pa
 - E-mails em `@example.test`, CPF ausente ou inválido de propósito, salários em faixas inventadas, áreas com nomes genéricos.
 - Datas relativas à data de referência (`--hoje`, padrão: o dia da execução). A mesma seed com a mesma `--hoje` gera o mesmo arquivo, byte a byte.
 - A saída vai para `data/out/dados.json`, que está no `.gitignore`.
+- A seção `folha` usa um gerador aleatório próprio, derivado da seed, para não mudar as outras seções. Suas tabelas (INSS, IRRF, valores de benefícios) são aproximadas e fictícias, só para teste, sem valor legal.
 
 ## Como rodar
 
@@ -34,6 +35,7 @@ Para o Horilla, `tools\horilla\docker\load-data.ps1` gera o arquivo (se faltar) 
 | `onboarding`, `offboarding` | Tarefas de quem entrou nos últimos 60 dias; desligamentos concluídos e em andamento, com entrevista de saída e checklist de 4 tarefas (uma por etapa) |
 | `periodo_avaliacao`, `objetivos`, `feedbacks` | Semestre atual, objetivos com resultados-chave e feedbacks do gestor |
 | `ativos`, `chamados`, `anuncios` | Notebooks, monitores, celulares e outros itens alocados; chamados de RH; avisos internos |
+| `folha` | Regras e eventos da folha dos 6 meses fechados antes de `--hoje`: moeda, proventos (vale-refeição, gratificação de função, auxílio home office, auxílio-transporte do estágio, PLR), descontos (INSS progressivo, IRRF com isenção até R$ 5 mil e dedução por dependente, vale-transporte, plano de saúde), encargos (FGTS e INSS patronal), 15 empréstimos e adiantamentos, 40 reembolsos, 10 diferenças e devoluções, 6 pedidos de abono pecuniário e as rodadas de cada mês. Os valores dos holerites não vêm daqui: saem do cálculo de cada ferramenta. CLT tem holerite completo, estágio recebe bolsa sem INSS, IRRF nem FGTS, PJ fica fora da folha |
 | `casos_de_borda` | O que foi plantado de propósito (abaixo) |
 
 ## Casos de borda plantados

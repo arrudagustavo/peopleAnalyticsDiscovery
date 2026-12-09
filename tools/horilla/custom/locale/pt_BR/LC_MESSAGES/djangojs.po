@@ -111,3 +111,64 @@ msgstr "watchFile"
 
 msgid "{{current}} of {{total}}"
 msgstr "{{current}} de {{total}}"
+
+# Mensagens que faltavam no catálogo do upstream (extraídas do código com makemessages em 09/12/2026)
+
+msgid "Rejection reason"
+msgstr "Motivo da rejeição"
+
+msgid "A rejection reason is required."
+msgstr "O motivo da rejeição é obrigatório."
+
+msgid "Do you really want to reject all the selected requests?"
+msgstr "Deseja mesmo rejeitar todas as solicitações selecionadas?"
+
+msgid "Do you really want to reset the password for all selected employees? Their current password will stop working immediately."
+msgstr "Deseja mesmo redefinir a senha de todos os funcionários selecionados? A senha atual deles deixa de funcionar na hora."
+
+msgid "Do you really want to send an invitation email to all selected employees?"
+msgstr "Deseja mesmo enviar um e-mail de convite para todos os funcionários selecionados?"
+
+# Revisão das traduções do upstream: sentido errado, termo de RH fora do glossário, inglês sobrando ou português de Portugal (09/12/2026)
+
+msgid "Confirm Stage Change"
+msgstr "Confirmar mudança de etapa"
+
+msgid "The candidate is being moved from %(from)s to the %(to)s stage. Do you want to proceed?"
+msgstr "O candidato está sendo movido da etapa %(from)s para a etapa %(to)s. Você quer prosseguir?"
+
+msgid "Cannot Change Stage"
+msgstr "Não é possível alterar a etapa"
+
+msgid "Review Ongoing"
+msgstr "Revisão em andamento"
+
+msgid "Leave count"
+msgstr "Número de licenças"
+
+msgid "Do you wish to create a Leave Report?"
+msgstr "Deseja criar um relatório de licenças?"
+
+msgid "Do you want to reject the selected leave requests?"
+msgstr "Deseja rejeitar as solicitações de licença selecionadas?"
+
+msgid "Do you want to send the payslip by mail?"
+msgstr "Deseja enviar o holerite por e-mail?"
+
+msgid "Stage sequence updated"
+msgstr "Sequência de etapa atualizada"
+
+msgid "Pipeline"
+msgstr "Fluxo"
+
+msgid "Recruitment pipeline management"
+msgstr "Gerenciamento do fluxo de recrutamento"
+
+msgid "Pipeline filter option"
+msgstr "Opção de filtro do fluxo"
+
+msgid "Total vacancy is %(vacancy)s."
+msgstr "O total de vagas é %(vacancy)s."
+
+msgid "Are you sure to change the candidate from %(from)s stage to %(to)s stage"
+msgstr "Tem certeza de que deseja alterar o candidato da etapa %(from)s para a etapa %(to)s"

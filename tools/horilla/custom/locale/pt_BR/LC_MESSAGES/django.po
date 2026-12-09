@@ -6966,3 +6966,4282 @@ msgstr "Vagas"
 
 msgid "Vacancy must be greater than zero if the recruitment is publishing."
 msgstr "O número de vagas deve ser maior que zero para publicar o recrutamento."
+
+# Mensagens que faltavam no catálogo do upstream (extraídas do código com makemessages em 09/12/2026)
+
+msgid "My Assets"
+msgstr "Meus ativos"
+
+msgid "No attendances selected."
+msgstr "Nenhuma presença selecionada."
+
+msgid "You don't have permission to validate this attendance."
+msgstr "Você não tem permissão para validar esta presença."
+
+msgid "You don't have permission to approve this overtime."
+msgstr "Você não tem permissão para aprovar esta hora extra."
+
+msgid "How Many People This Position Is Planned To Have. Recruitments For It Can Only Open As Many Vacancies As Are Still Free. 0 Means No Limit."
+msgstr "Quantas pessoas este cargo deve ter. Os recrutamentos dele só podem abrir as vagas que ainda estão livres. 0 significa sem limite."
+
+msgid "Check your username and password, then try again."
+msgstr "Confira o usuário e a senha e tente de novo."
+
+msgid "Invalid time format."
+msgstr "Formato de hora inválido."
+
+msgid "No employees selected."
+msgstr "Nenhum funcionário selecionado."
+
+msgid "Probation End Date"
+msgstr "Fim do período de experiência"
+
+msgid "Please select the date of joining"
+msgstr "Selecione a data de admissão"
+
+msgid "This request can no longer be edited"
+msgstr "Esta solicitação não pode mais ser editada"
+
+msgid "Cancel Request"
+msgstr "Cancelar solicitação"
+
+msgid "This request can no longer be cancelled"
+msgstr "Esta solicitação não pode mais ser cancelada"
+
+msgid "More details"
+msgstr "Mais detalhes"
+
+msgid "Notice Period Start"
+msgstr "Início do aviso prévio"
+
+msgid "Notice Period End"
+msgstr "Fim do aviso prévio"
+
+msgid "Notice period start"
+msgstr "Início do aviso prévio"
+
+msgid "Cancellation Reason"
+msgstr "Motivo do cancelamento"
+
+msgid "Offboarding Title"
+msgstr "Título do desligamento"
+
+msgid "Basic Information"
+msgstr "Informações básicas"
+
+msgid "Title, description, managers and status."
+msgstr "Título, descrição, gestores e status."
+
+msgid "Drag the stages to reorder them, rename them, change their type or remove the ones you do not need. Changes are saved with the offboarding."
+msgstr "Arraste as etapas para reordenar, renomeie, mude o tipo ou remova as que não precisar. As mudanças são salvas com o desligamento."
+
+msgid "Choose the stages employees move through for this offboarding. You can always add, rename or reorder stages later from the pipeline."
+msgstr "Escolha as etapas pelas quais os funcionários passam neste desligamento. Você pode adicionar, renomear ou reordenar etapas depois, pelo fluxo."
+
+msgid "This stage has employees or tasks. Move or remove them before deleting it."
+msgstr "Esta etapa tem funcionários ou tarefas. Mova ou remova antes de excluí-la."
+
+#, python-format
+msgid "Stage names can be at most %(max)s characters."
+msgstr "O nome da etapa pode ter no máximo %(max)s caracteres."
+
+msgid "A stage that still has employees or tasks cannot be deleted. Move or remove them first."
+msgstr "Uma etapa que ainda tem funcionários ou tarefas não pode ser excluída. Mova ou remova antes."
+
+msgid "Resignation request not found."
+msgstr "Pedido de demissão não encontrado."
+
+msgid "Only a request in 'Requested' status can be cancelled."
+msgstr "Só um pedido com status 'Solicitado' pode ser cancelado."
+
+msgid "A cancellation request is already pending for this resignation."
+msgstr "Já existe um pedido de cancelamento pendente para este pedido de demissão."
+
+msgid "A cancellation can only be requested for an approved resignation."
+msgstr "Só é possível pedir o cancelamento de um pedido de demissão aprovado."
+
+msgid "This resignation request has no pending cancellation request."
+msgstr "Este pedido de demissão não tem pedido de cancelamento pendente."
+
+msgid "Reject Reason"
+msgstr "Motivo da rejeição"
+
+msgid "A cancelled resignation letter cannot be modified."
+msgstr "Uma carta de pedido de demissão cancelada não pode ser alterada."
+
+msgid "A resignation letter for this employee is already in 'Requested', 'Approved' or 'Cancellation Requested' status."
+msgstr "Já existe uma carta de pedido de demissão deste funcionário com status 'Solicitado', 'Aprovado' ou 'Cancelamento solicitado'."
+
+msgid "Do you really want to reject this cancellation request?"
+msgstr "Deseja mesmo rejeitar este pedido de cancelamento?"
+
+msgid "'s resignation letter"
+msgstr " - carta de pedido de demissão"
+
+msgid "No comments have been added for this resignation letter"
+msgstr "Nenhum comentário foi adicionado a esta carta de pedido de demissão"
+
+msgid "Please provide a reason for rejecting the request"
+msgstr "Informe um motivo para rejeitar a solicitação"
+
+#, python-format
+msgid "%(name)s's resignation letter is %(status)s and cannot be approved or rejected here."
+msgstr "A carta de pedido de demissão de %(name)s está %(status)s e não pode ser aprovada ou rejeitada aqui."
+
+msgid "You can only cancel your own resignation request."
+msgstr "Você só pode cancelar o seu próprio pedido de demissão."
+
+#, python-format
+msgid "You can't cancel a %(status)s resignation request."
+msgstr "Não é possível cancelar um pedido de demissão %(status)s."
+
+msgid "Resignation request cancelled"
+msgstr "Pedido de demissão cancelado"
+
+msgid "Resignation cancellation requested"
+msgstr "Cancelamento do pedido de demissão solicitado"
+
+#, python-format
+msgid "%(employee)s has requested to cancel an approved resignation."
+msgstr "%(employee)s pediu para cancelar um pedido de demissão aprovado."
+
+msgid "You cannot decide on the cancellation of your own resignation."
+msgstr "Você não pode decidir sobre o cancelamento do seu próprio pedido de demissão."
+
+#, python-format
+msgid "Resignation cancellation approved. %(name)s was removed from offboarding."
+msgstr "Cancelamento do pedido de demissão aprovado. %(name)s foi retirado(a) do desligamento."
+
+msgid "Resignation cancellation rejected"
+msgstr "Cancelamento do pedido de demissão rejeitado"
+
+msgid "Your resignation cancellation request has been approved."
+msgstr "Seu pedido de cancelamento do pedido de demissão foi aprovado."
+
+msgid "Your resignation cancellation request has been rejected."
+msgstr "Seu pedido de cancelamento do pedido de demissão foi rejeitado."
+
+msgid "Your resignation letter has received a comment."
+msgstr "Sua carta de pedido de demissão recebeu um comentário."
+
+#, python-format
+msgid "%(employee)s's resignation letter has received a comment."
+msgstr "A carta de pedido de demissão de %(employee)s recebeu um comentário."
+
+msgid "Invalid date"
+msgstr "Data inválida"
+
+msgid "Probation end date cannot be before the date of joining"
+msgstr "O fim do período de experiência não pode ser antes da data de admissão"
+
+msgid "Pay Date"
+msgstr "Data de pagamento"
+
+msgid "Arrears & Recovery"
+msgstr "Retroativos e reposições"
+
+msgid "Applied In"
+msgstr "Aplicado em"
+
+#, python-format
+msgid "%(count)s Entries Updated."
+msgstr "%(count)s lançamentos atualizados."
+
+#, python-format
+msgid "%(count)s More Could Not Be Changed."
+msgstr "Outros %(count)s não puderam ser alterados."
+
+msgid "No Records Selected"
+msgstr "Nenhum registro selecionado"
+
+msgid "Entry Confirmed."
+msgstr "Lançamento confirmado."
+
+msgid "Entry Saved As A Draft."
+msgstr "Lançamento salvo como rascunho."
+
+msgid "Entry Updated."
+msgstr "Lançamento atualizado."
+
+#, python-format
+msgid "%(title)s Is Already %(status)s."
+msgstr "%(title)s já está %(status)s."
+
+#, python-format
+msgid "%(title)s Confirmed."
+msgstr "%(title)s confirmado."
+
+#, python-format
+msgid "%(title)s Is Back To Draft."
+msgstr "%(title)s voltou para rascunho."
+
+msgid "That Is Not A Status."
+msgstr "Esse status não existe."
+
+msgid "Entry Deleted."
+msgstr "Lançamento excluído."
+
+msgid "No IDs Provided For Deletion."
+msgstr "Nenhum ID informado para excluir."
+
+msgid "Not Applied"
+msgstr "Não aplicado"
+
+msgid "Follows Standard"
+msgstr "Segue o padrão"
+
+msgid "Taxable / Pre-Tax"
+msgstr "Tributável / antes de impostos"
+
+msgid "Confirmed By"
+msgstr "Confirmado por"
+
+msgid "Confirmed On"
+msgstr "Confirmado em"
+
+msgid "It Is Already On A Payslip, So This Cannot Go Back To Draft."
+msgstr "Já está em um holerite, então não pode voltar para rascunho."
+
+#, python-format
+msgid "A Payslip Already Exists For %(month)s, So It Cannot Take This."
+msgstr "Já existe um holerite de %(month)s, então ele não pode receber este lançamento."
+
+msgid "Confirmed Makes The Pay Lines; Draft Takes Them Away, Unless A Payslip Carries Them."
+msgstr "Confirmar cria as linhas de pagamento; voltar para rascunho remove as linhas, a menos que um holerite já as tenha."
+
+msgid "Taxable (Arrears Only)"
+msgstr "Tributável (só retroativos)"
+
+msgid "Changes The Selected Arrears Entries; Recovery Entries Are Left As They Are. Drafts Only."
+msgstr "Altera os retroativos selecionados; as reposições ficam como estão. Só rascunhos."
+
+msgid "Pre-Tax (Recovery Only)"
+msgstr "Antes de impostos (só reposições)"
+
+msgid "Changes The Selected Recovery Entries; Arrears Entries Are Left As They Are. Drafts Only."
+msgstr "Altera as reposições selecionadas; os retroativos ficam como estão. Só rascunhos."
+
+msgid "Drafts Only. For A Month That Has No Payslip For The Employee."
+msgstr "Só rascunhos. Para um mês em que o funcionário ainda não tem holerite."
+
+msgid "Choose Something To Change."
+msgstr "Escolha o que alterar."
+
+#, python-format
+msgid "Recoveries Due This Period Come To %(due)s, More Than The Monthly Pay Of %(pay)s, So Only Part Could Be Taken (%(titles)s). Send Them Back To Draft In Arrears & Recovery And Spread Them Over More Months."
+msgstr "As reposições deste período somam %(due)s, mais que o pagamento mensal de %(pay)s, então só parte pôde ser descontada (%(titles)s). Volte-as para rascunho em Retroativos e reposições e distribua por mais meses."
+
+#, python-format
+msgid "%(amount)s Could Not Be Deducted: The Deductions Came To More Than The Pay."
+msgstr "%(amount)s não puderam ser descontados: as deduções passaram do valor a pagar."
+
+msgid "Upload An Excel (.xlsx) Or CSV File."
+msgstr "Envie um arquivo Excel (.xlsx) ou CSV."
+
+msgid "That File Could Not Be Read As A Sheet."
+msgstr "Não foi possível ler esse arquivo como planilha."
+
+msgid "The Sheet Has No Rows."
+msgstr "A planilha não tem linhas."
+
+#, python-format
+msgid "The Sheet Has %(count)s Rows; Import At Most %(max)s At A Time."
+msgstr "A planilha tem %(count)s linhas; importe no máximo %(max)s por vez."
+
+#, python-format
+msgid "The Sheet Is Missing These Columns: %(columns)s."
+msgstr "Faltam estas colunas na planilha: %(columns)s."
+
+msgid "Badge ID Is Missing."
+msgstr "Falta o ID do crachá."
+
+msgid "No Employee Has This Badge ID."
+msgstr "Nenhum funcionário tem este ID do crachá."
+
+msgid "More Than One Employee Has This Badge ID."
+msgstr "Mais de um funcionário tem este ID do crachá."
+
+msgid "This Employee Is Not Active."
+msgstr "Este funcionário não está ativo."
+
+msgid "Type Must Be Arrears Or Recovery."
+msgstr "O tipo deve ser Retroativo ou Reposição."
+
+msgid "Title Is Missing."
+msgstr "Falta o título."
+
+msgid "Title Is Longer Than 100 Characters."
+msgstr "O título tem mais de 100 caracteres."
+
+msgid "Amount Is Missing."
+msgstr "Falta o valor."
+
+msgid "Amount Must Be A Number More Than Zero."
+msgstr "O valor deve ser um número maior que zero."
+
+msgid "Pay Date Is Missing."
+msgstr "Falta a data de pagamento."
+
+msgid "Pay Date Must Be A Date, As YYYY-MM-DD."
+msgstr "A data de pagamento deve ser uma data no formato AAAA-MM-DD."
+
+msgid "Taxable / Pre-Tax Must Be Yes, No Or Empty."
+msgstr "Tributável / antes de impostos deve ser Sim, Não ou vazio."
+
+msgid "This Row Is Repeated Earlier In The Sheet."
+msgstr "Esta linha já aparece antes na planilha."
+
+msgid "This Entry Already Exists."
+msgstr "Este lançamento já existe."
+
+msgid "Arrears"
+msgstr "Retroativo"
+
+msgid "Recovery"
+msgstr "Reposição"
+
+msgid "The Payslip For This Month Carries It."
+msgstr "O holerite deste mês já inclui este lançamento."
+
+msgid "The Amount Must Be More Than Zero."
+msgstr "O valor deve ser maior que zero."
+
+msgid "Only A Draft Can Be Confirmed."
+msgstr "Só um rascunho pode ser confirmado."
+
+msgid "It Is Already On A Payslip, So It Cannot Be Deleted."
+msgstr "Já está em um holerite, então não pode ser excluído."
+
+msgid "Move A Confirmed Entry Back To Draft Before Deleting It."
+msgstr "Volte o lançamento confirmado para rascunho antes de excluí-lo."
+
+msgid "It Is Confirmed, So Its Details Are Locked. Send It Back To Draft First."
+msgstr "Está confirmado, então os detalhes estão travados. Volte para rascunho antes."
+
+msgid "In Review"
+msgstr "Em revisão"
+
+msgid "A paid run cannot be changed directly. Undo the payment first (mark it approved)."
+msgstr "Uma rodada de pagamento paga não pode ser alterada diretamente. Desfaça o pagamento antes (marque como aprovada)."
+
+msgid "Back pay owed to an employee, paid in a chosen month."
+msgstr "Valor devido a um funcionário referente a períodos anteriores, pago no mês escolhido."
+
+msgid "Created when an arrears entry is confirmed. Not taxable by default; each entry can say otherwise, and so can an employee's own exception."
+msgstr "Criado quando um retroativo é confirmado. Não é tributável por padrão; cada lançamento pode definir o contrário, assim como uma exceção do próprio funcionário."
+
+msgid "Excess pay taken back from an employee, in instalments."
+msgstr "Valor pago a mais que é descontado do funcionário, em parcelas."
+
+msgid "One deduction per instalment date. Pre-tax by default, since recovering an overpayment reduces the income that was taxed."
+msgstr "Uma dedução por data de parcela. Antes de impostos por padrão, já que repor um pagamento a mais reduz a renda que foi tributada."
+
+msgid "Open The Payslip"
+msgstr "Abrir o holerite"
+
+msgid "Waiting For The Next Pay Run"
+msgstr "Aguardando a próxima rodada de pagamento"
+
+msgid "Draft: Not In Any Payslip"
+msgstr "Rascunho: fora de qualquer holerite"
+
+msgid "Type & Status"
+msgstr "Tipo e status"
+
+msgid "It Is On A Payslip, So Its Status Is Locked."
+msgstr "Está em um holerite, então o status está travado."
+
+msgid "Change The Status? Confirming Creates The Pay Lines; Going Back To Draft Removes Them."
+msgstr "Mudar o status? Confirmar cria as linhas de pagamento; voltar para rascunho remove as linhas."
+
+msgid "Arrears Owed To An Employee, And Excess Pay To Take Back. An Entry Reaches A Payslip Only Once It Is Approved."
+msgstr "Retroativos devidos a um funcionário e valores pagos a mais a descontar. Um lançamento só entra no holerite depois de aprovado."
+
+msgid "Back To Inputs"
+msgstr "Voltar aos lançamentos"
+
+msgid "Change Status"
+msgstr "Mudar status"
+
+msgid "Undo the payment? The payslips go back to confirmed."
+msgstr "Desfazer o pagamento? Os holerites voltam para confirmados."
+
+msgid "Mark As"
+msgstr "Marcar como"
+
+#, python-format
+msgid "%(n)s not yet paid"
+msgid_plural "%(n)s not yet paid"
+msgstr[0] "%(n)s ainda não pago"
+msgstr[1] "%(n)s ainda não pagos"
+
+msgid "Net paid"
+msgstr "Líquido pago"
+
+#, python-format
+msgid "Generate %(n)s Payslip"
+msgid_plural "Generate %(n)s Payslips"
+msgstr[0] "Gerar %(n)s holerite"
+msgstr[1] "Gerar %(n)s holerites"
+
+msgid "Problems With This Employee"
+msgstr "Problemas com este funcionário"
+
+msgid "Problems"
+msgstr "Problemas"
+
+msgid "Delete This Entry?"
+msgstr "Excluir este lançamento?"
+
+msgid "Import Arrears & Recovery"
+msgstr "Importar retroativos e reposições"
+
+msgid "With Problems"
+msgstr "Com problemas"
+
+msgid "Rows With Problems Are Left Out. Download Them, Correct Them And Import Them Again."
+msgstr "As linhas com problemas ficam de fora. Baixe essas linhas, corrija e importe de novo."
+
+msgid "Result"
+msgstr "Resultado"
+
+#, python-format
+msgid "%(hidden_rows)s More Rows Are Not Shown, But Are Checked And Imported The Same."
+msgstr "Mais %(hidden_rows)s linhas não aparecem, mas são conferidas e importadas do mesmo jeito."
+
+msgid "Upload Another File"
+msgstr "Enviar outro arquivo"
+
+msgid "Download Problems"
+msgstr "Baixar problemas"
+
+#, python-format
+msgid "Import %(n)s Entry As A Draft"
+msgid_plural "Import %(n)s Entries As Drafts"
+msgstr[0] "Importar %(n)s lançamento como rascunho"
+msgstr[1] "Importar %(n)s lançamentos como rascunhos"
+
+msgid "Sheet Columns"
+msgstr "Colunas da planilha"
+
+msgid "The Employee's Badge ID"
+msgstr "O ID do crachá do funcionário"
+
+msgid "Arrears Or Recovery"
+msgstr "Retroativo ou reposição"
+
+msgid "Title, Amount"
+msgstr "Título, valor"
+
+msgid "A Name For It, And An Amount Above Zero"
+msgstr "Um nome e um valor acima de zero"
+
+msgid "As YYYY-MM-DD, For A Month Without A Payslip Yet"
+msgstr "No formato AAAA-MM-DD, para um mês ainda sem holerite"
+
+msgid "Yes, No, Or Empty For The Standard Setting"
+msgstr "Sim, Não ou vazio para usar a configuração padrão"
+
+msgid "Each Row Is Saved As A Draft, And Reaches A Payslip Only Once Confirmed"
+msgstr "Cada linha é salva como rascunho e só entra no holerite depois de confirmada"
+
+msgid "Fill In The Template And Upload It Here"
+msgstr "Preencha o modelo e envie aqui"
+
+msgid "Choose A File To Import."
+msgstr "Escolha um arquivo para importar."
+
+msgid "That Import Has Expired. Upload The File Again."
+msgstr "Essa importação expirou. Envie o arquivo de novo."
+
+#, python-format
+msgid "%(n)d Entry Saved As A Draft."
+msgid_plural "%(n)d Entries Saved As Drafts."
+msgstr[0] "%(n)d lançamento salvo como rascunho."
+msgstr[1] "%(n)d lançamentos salvos como rascunhos."
+
+#, python-format
+msgid "%(n)d Row(s) With Problems Were Left Out."
+msgstr "%(n)d linha(s) com problemas ficaram de fora."
+
+#, python-format
+msgid "Row %(row)s: %(reason)s"
+msgstr "Linha %(row)s: %(reason)s"
+
+msgid "There Are No Failed Rows To Download."
+msgstr "Não há linhas com falha para baixar."
+
+msgid "Title, dates and managers."
+msgstr "Título, datas e gestores."
+
+msgid "The Vacancy Lines Could Not Be Read. Please Review Them."
+msgstr "Não foi possível ler as linhas de vagas. Revise-as."
+
+msgid "A Job Position Can Only Be On One Line."
+msgstr "Um cargo só pode aparecer em uma linha."
+
+msgid "Choose A Job Position For Every Line."
+msgstr "Escolha um cargo em todas as linhas."
+
+#, python-format
+msgid "Vacancy For %(position)s Must Be A Whole Number Of Zero Or More."
+msgstr "O número de vagas de %(position)s deve ser um número inteiro, zero ou maior."
+
+msgid "Add At Least One Job Position."
+msgstr "Adicione pelo menos um cargo."
+
+#, python-format
+msgid "Vacancy (%(vacancy)s) For %(position)s Is More Than The %(available)s Still Free. Headcount Less The People Already In It And The Vacancies Already Open."
+msgstr "As vagas (%(vacancy)s) de %(position)s passam das %(available)s ainda livres: o quadro previsto menos as pessoas que já estão no cargo e as vagas já abertas."
+
+#, python-format
+msgid "Vacancy (%(vacancy)s) Is More Than The %(available)s Still Free For %(positions)s. Headcount Less The People Already In It And The Vacancies Already Open."
+msgstr "As vagas (%(vacancy)s) passam das %(available)s ainda livres para %(positions)s: o quadro previsto menos as pessoas que já estão no cargo e as vagas já abertas."
+
+msgid "Empty Means Not Specified: No Number Of Places Was Set For This Position."
+msgstr "Vazio significa não definido: este cargo não tem número de vagas previsto."
+
+msgid "Recruitment Vacancy"
+msgstr "Vaga do recrutamento"
+
+msgid "Recruitment Vacancies"
+msgstr "Vagas do recrutamento"
+
+#, python-format
+msgid "%(selected)s Of %(total)s Places Filled"
+msgstr "%(selected)s de %(total)s vagas preenchidas"
+
+msgid "Over Selected"
+msgstr "Acima do previsto"
+
+msgid "Filled"
+msgstr "Preenchidas"
+
+msgid "Vacancy Not Specified"
+msgstr "Vagas não definidas"
+
+msgid "Vacancy Details"
+msgstr "Detalhes das vagas"
+
+#, python-format
+msgid "%(n)s Over Selected"
+msgid_plural "%(n)s Over Selected"
+msgstr[0] "%(n)s acima do previsto"
+msgstr[1] "%(n)s acima do previsto"
+
+msgid "All Places Filled"
+msgstr "Todas as vagas preenchidas"
+
+#, python-format
+msgid "%(left)s Place Left"
+msgid_plural "%(left)s Places Left"
+msgstr[0] "Falta %(left)s vaga"
+msgstr[1] "Faltam %(left)s vagas"
+
+msgid "Positions Filled"
+msgstr "Cargos preenchidos"
+
+msgid "Places Left"
+msgstr "Vagas restantes"
+
+#, python-format
+msgid "%(n)s Over"
+msgstr "%(n)s a mais"
+
+msgid "In Position"
+msgstr "No cargo"
+
+msgid "Already Open"
+msgstr "Já abertas"
+
+msgid "Free"
+msgstr "Livres"
+
+msgid "Places to fill in each job position."
+msgstr "Vagas a preencher em cada cargo."
+
+msgid "Add One Line For Each Job Position With The Number Of People To Hire. A Position With A Headcount Cannot Go Over Its Free Places."
+msgstr "Adicione uma linha para cada cargo, com o número de pessoas a contratar. Um cargo com quadro previsto não pode passar das vagas livres."
+
+msgid "Total Vacancy"
+msgstr "Total de vagas"
+
+msgid "Total Applied"
+msgstr "Total de candidaturas"
+
+msgid "Add Line"
+msgstr "Adicionar linha"
+
+msgid "No Headcount Set: No Limit"
+msgstr "Sem quadro previsto: sem limite"
+
+msgid "No Job Position Added. Use Add Line."
+msgstr "Nenhum cargo adicionado. Use Adicionar linha."
+
+msgid "Remove Line"
+msgstr "Remover linha"
+
+msgid "The First Line Cannot Be Removed"
+msgstr "A primeira linha não pode ser removida"
+
+msgid "Moved to position"
+msgstr "Movido para a posição"
+
+msgid "Reorder stage"
+msgstr "Reordenar etapa"
+
+msgid "Use the up and down arrow keys, or drag."
+msgstr "Use as setas para cima e para baixo, ou arraste."
+
+msgid "Add At Least One Vacancy."
+msgstr "Adicione pelo menos uma vaga."
+
+# Frases do app custom/ptbr_ajustes (histórico de atividades) e "Yes" com inicial maiúscula
+
+#, python-format
+msgid "record of %(model)s created"
+msgstr "registro de %(model)s criado"
+
+#, python-format
+msgid "record of %(model)s deleted"
+msgstr "registro de %(model)s excluído"
+
+#, python-format
+msgid "record of %(model)s updated"
+msgstr "registro de %(model)s atualizado"
+
+msgid "Yes"
+msgstr "Sim"
+
+msgid "Select option"
+msgstr "Selecione uma opção"
+
+# Revisão das traduções do upstream: sentido errado, termo de RH fora do glossário, inglês sobrando ou português de Portugal (09/12/2026)
+
+msgid "Company"
+msgstr "Empresa"
+
+msgid "Asset category updated successfully"
+msgstr "Categoria de ativos atualizada com sucesso"
+
+msgid "Asset category created successfully"
+msgstr "Categoria de ativos criada com sucesso"
+
+msgid "Asset created successfully"
+msgstr "Ativo criado com sucesso"
+
+msgid "Duplicate"
+msgstr "Duplicar"
+
+msgid "Assign Condition Images"
+msgstr "Imagens da condição na atribuição"
+
+msgid "Return Condition Images"
+msgstr "Imagens da condição na devolução"
+
+msgid "Asset Request / Request Date"
+msgstr "Solicitação de ativo / Data da solicitação"
+
+msgid "Asset Request Date"
+msgstr "Data da solicitação do ativo"
+
+msgid "Asset Allocated Date"
+msgstr "Data da alocação do ativo"
+
+msgid "Asset Document"
+msgstr "Documento do ativo"
+
+msgid "Do you want to delete this asset?"
+msgstr "Você deseja excluir este ativo?"
+
+msgid "Upload"
+msgstr "Enviar"
+
+msgid "Asset Return Form"
+msgstr "Formulário de devolução de ativo"
+
+msgid "Add Fine"
+msgstr "Adicionar multa"
+
+msgid "Assign asset before adding a report"
+msgstr "Atribua o ativo antes de adicionar um relatório"
+
+msgid "Reset"
+msgstr "Redefinir"
+
+msgid "Asset Fine"
+msgstr "Multa do ativo"
+
+msgid "Selected Assets"
+msgstr "Ativos selecionados"
+
+msgid "No Asset Categories or Assets have been created."
+msgstr "Nenhuma categoria de ativos ou ativo foi criada."
+
+msgid "Excel columns"
+msgstr "Colunas do Excel"
+
+msgid "Return"
+msgstr "Devolver"
+
+msgid "Requested Employee"
+msgstr "Funcionário solicitante"
+
+msgid "Requested to return"
+msgstr "Devolução solicitada"
+
+msgid "There is no asset allocation has been created."
+msgstr "Nenhuma alocação de ativos foi criada."
+
+msgid "You cannot delete this asset."
+msgstr "Você não pode excluir este ativo."
+
+msgid "Asset Updated"
+msgstr "Ativo atualizado"
+
+msgid "Asset category deleted."
+msgstr "Categoria de ativos excluída."
+
+msgid "Assets are located within this category."
+msgstr "Há ativos nesta categoria."
+
+msgid "Asset request created!"
+msgstr "Solicitação de ativo criada!"
+
+msgid "Your asset request has been approved!"
+msgstr "Sua solicitação de ativo foi aprovada!"
+
+msgid "Asset Return Successful!."
+msgstr "Ativo devolvido com sucesso!."
+
+msgid "asset"
+msgstr "ativo"
+
+msgid "assets in use"
+msgstr "ativos em uso"
+
+msgid "In Date"
+msgstr "Data de entrada"
+
+msgid "Check Out Date"
+msgstr "Data de saída"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Bulk-Requests"
+msgstr "Solicitações em massa"
+
+msgid "Approve OT"
+msgstr "Aprovar hora extra"
+
+msgid "Minus Days"
+msgstr "Dias a menos"
+
+msgid "Auto Validate Till"
+msgstr "Validar automaticamente até"
+
+msgid "Break Point Condition"
+msgstr "Condição de ponto de interrupção"
+
+msgid "Applicable on clock-in"
+msgstr "Aplicável na entrada"
+
+msgid "Applicable on clock-out"
+msgstr "Aplicável na saída"
+
+msgid "Default Grace Time"
+msgstr "Tempo de tolerância padrão"
+
+msgid "Grace time updated successfully."
+msgstr "Tempo de tolerância atualizado com sucesso."
+
+msgid "Grace time created successfully."
+msgstr "Tempo de tolerância criado com sucesso."
+
+msgid "On Time"
+msgstr "Pontual"
+
+msgid "Clock In"
+msgstr "Entrada"
+
+msgid "Clock Out"
+msgstr "Saída"
+
+msgid "Minimum Hour to Approve Overtime"
+msgstr "Hora mínima para aprovar horas extras"
+
+msgid "Create Bulk"
+msgstr "Criar em massa"
+
+msgid "Invalid time, excepted MM:SS"
+msgstr "Hora inválida, esperado MM:SS"
+
+msgid "Invalid format,  excepted MM:SS"
+msgstr "Formato inválido, esperado MM:SS"
+
+msgid "Update Request"
+msgstr "Atualizar solicitação"
+
+msgid "Check-Out Date"
+msgstr "Data de check-out"
+
+msgid "Attendance Validate"
+msgstr "Validação de presença"
+
+msgid "Allowed Clock-In"
+msgstr "Check-in permitido"
+
+msgid "Allowed Clock-Out"
+msgstr "Check-out permitido"
+
+msgid "There is already a default grace time that exists."
+msgstr "Já existe um tempo de tolerância padrão."
+
+msgid "There is already an existing grace time with this allowed time."
+msgstr "Já existe um tempo de tolerância com este tempo permitido."
+
+msgid "Paid Leave"
+msgstr "Licença remunerada"
+
+msgid "Unpaid Leave"
+msgstr "Licença não remunerada"
+
+msgid "Count as Leave / Holiday"
+msgstr "Contar como licença / feriado"
+
+msgid "Add to batch"
+msgstr "Adicionar ao lote"
+
+msgid "---Choose Shift---"
+msgstr "---Escolher turno---"
+
+msgid "In From"
+msgstr "Entrada de"
+
+msgid "Out From"
+msgstr "Saída de"
+
+msgid "Attendance Till"
+msgstr "Presença até"
+
+msgid "In Till"
+msgstr "Entrada até"
+
+msgid "Out Till"
+msgstr "Saída até"
+
+msgid "Pending Hour Less Than or Equal"
+msgstr "Hora pendente menor ou igual a"
+
+msgid "OT Less Than or Equal"
+msgstr "OT menor ou igual a"
+
+msgid "Search in : Shift"
+msgstr "Pesquisar em: Turno"
+
+msgid "This does not satisfy the minimum OT requirement!"
+msgstr "Isso não satisfaz o requisito mínimo de hora extra!"
+
+msgid "OT Attendances"
+msgstr "Presenças com hora extra"
+
+msgid "Atwork"
+msgstr "No trabalho"
+
+#, python-format
+msgid "The attendances for this employee in %(month_name)s has not been validated."
+msgstr "As presenças deste funcionário em %(month_name)s não foram validadas."
+
+msgid "Monthly"
+msgstr "Mensalmente"
+
+msgid "Date range"
+msgstr "Período"
+
+msgid "Department Overtime Chart"
+msgstr "Gráfico de horas extras por departamento"
+
+msgid "No overtime records pending validation."
+msgstr "Nenhum registro de hora extra pendente de validação."
+
+msgid "Penalty"
+msgstr "Penalidade"
+
+msgid "In-Date"
+msgstr "Data de entrada"
+
+msgid "Out-Date"
+msgstr "Data de saída"
+
+msgid "Leave conflict — click to regularize"
+msgstr "Conflito de licença — clique para regularizar"
+
+msgid "Leave Conflict (click to regularize)"
+msgstr "Conflito de licença (clique para regularizar)"
+
+msgid "attendance overlaps approved leave"
+msgstr "a presença se sobrepõe a uma licença aprovada"
+
+msgid "No paid leave records."
+msgstr "Nenhum registro de licença remunerada."
+
+msgid "No unpaid leave records."
+msgstr "Nenhum registro de licença não remunerada."
+
+msgid "Summary"
+msgstr "Resumo"
+
+msgid "Range"
+msgstr "Intervalo"
+
+msgid "Carry Forward Days"
+msgstr "Dias de saldo transportado"
+
+msgid "Penalty amount will affect payslip on the date"
+msgstr "O valor da penalidade afetará o holerite na data"
+
+msgid "By default minus leave will cut/deduct from available leaves"
+msgstr "Por padrão, o desconto de licença será deduzido das licenças disponíveis"
+
+msgid "By enabling 'Deduct from carry forward' leave will cut/deduct from carry forward days"
+msgstr "Ao habilitar 'Deduzir do saldo transportado', a licença será deduzida dos dias de saldo transportado"
+
+msgid "Check In/Check Out"
+msgstr "Check-in/Check-out"
+
+msgid "Time Runner"
+msgstr "Cronômetro de trabalho"
+
+msgid "By enabling this feature user's will be able to see their current day worked hours in live on the navbar (inside the check in button)."
+msgstr "Ao habilitar este recurso, o usuário poderá ver suas horas trabalhadas no dia atual, ao vivo, na barra de navegação (dentro do botão de check-in)."
+
+msgid "By enabling this, you track the late comes and early outs of employees in their attendance."
+msgstr "Ao habilitar isto, você acompanha os atrasos e as saídas antecipadas dos funcionários em sua presença."
+
+msgid "Nil"
+msgstr "Nulo"
+
+msgid "Penalty/Fine added"
+msgstr "Penalidade/multa adicionada"
+
+msgid "Paid Leave Days"
+msgstr "Dias de licença remunerada"
+
+msgid "Unpaid Leave Days"
+msgstr "Dias de licença não remunerada"
+
+msgid "Leave / Holiday"
+msgstr "Licença / Feriado"
+
+msgid "{employee} hour account deleted."
+msgstr "Conta de horas de {employee} excluída."
+
+msgid "Late-in early-out deleted"
+msgstr "Registro de atraso/saída antecipada excluído"
+
+msgid "Late-in early-out does not exists.."
+msgstr "O registro de atraso/saída antecipada não existe.."
+
+msgid "You cannot delete this Late-in early-out"
+msgstr "Você não pode excluir este registro de atraso/saída antecipada"
+
+msgid "Grace time deleted successfully."
+msgstr "Tempo de tolerância excluído com sucesso."
+
+msgid "Gracetime activated successfully."
+msgstr "Tempo de tolerância ativado com sucesso."
+
+msgid "Gracetime deactivated successfully."
+msgstr "Tempo de tolerância desativado com sucesso."
+
+msgid "Time Runner has been {} successfully."
+msgstr "O cronômetro de trabalho foi {} com sucesso."
+
+msgid "Tracking late come early out {} successfully"
+msgstr "Acompanhamento de atrasos e saídas antecipadas {} com sucesso"
+
+msgid "Check In/Check Out has been successfully {}."
+msgstr "Check-in / Check-out {} com sucesso."
+
+msgid "You have been mentioned in an announcement."
+msgstr "Você foi mencionado em um anúncio."
+
+msgid "Hq"
+msgstr "Sede"
+
+msgid "Requested Shift"
+msgstr "Turno solicitado"
+
+msgid "Manager"
+msgstr "Gestor"
+
+msgid "Employee Shift Schedule has been created successfully!"
+msgstr "A escala de turno do funcionário foi criada com sucesso!"
+
+msgid "Automatic Check Out Time"
+msgstr "Horário de check-out automático"
+
+msgid "Job Roles"
+msgstr "Funções"
+
+msgid "Subject"
+msgstr "Assunto"
+
+msgid "Shift 1"
+msgstr "Turno 1"
+
+msgid "Shift 2"
+msgstr "Turno 2"
+
+msgid "Next Switch"
+msgstr "Próxima troca"
+
+msgid "Rotating Shift Assigns"
+msgstr "Atribuições de turno rotativo"
+
+msgid "Rotating Shift Assign Update"
+msgstr "Atualização de atribuição de turno rotativo"
+
+msgid "Previous/Current Shift"
+msgstr "Turno anterior/atual"
+
+msgid "Requested Till"
+msgstr "Solicitado até"
+
+msgid "Create Shift Request"
+msgstr "Criar solicitação de turno"
+
+msgid "Work Type Request"
+msgstr "Solicitação de tipo de trabalho"
+
+msgid "Set day-wise timings for each shift."
+msgstr "Defina os horários diários de cada turno."
+
+msgid "Rotate every weekend"
+msgstr "Rotacionar a cada fim de semana"
+
+msgid "Rotate every"
+msgstr "Rotacionar a cada"
+
+msgid "Automatic punch out time is required when automatic punch out is enabled."
+msgstr "O horário de saída automática é obrigatório quando a saída automática está ativada."
+
+msgid "Terminated"
+msgstr "Desligado"
+
+msgid "Semi-Monthly"
+msgstr "Quinzenal"
+
+msgid "Hourly"
+msgstr "Por hora"
+
+msgid "First Half"
+msgstr "Primeiro período"
+
+msgid "Second Half"
+msgstr "Segundo período"
+
+msgid "Invalid time, excepted HH:MM"
+msgstr "Hora inválida, esperado HH:MM"
+
+msgid "Invalid format,  excepted HH:MM"
+msgstr "Formato inválido, esperado HH:MM"
+
+msgid "Rotate After Day"
+msgstr "Rotacionar Após o Dia"
+
+msgid "Rotate Every Weekend"
+msgstr "Rotacionar a Cada Fim de Semana"
+
+msgid "Rotate Every Month"
+msgstr "Rotacionar a Cada Mês"
+
+msgid "Rotating Work Type Assigns"
+msgstr "Atribuições de tipo de trabalho rotativo"
+
+msgid "Employee Shift Day"
+msgstr "Dia de turno do funcionário"
+
+msgid "Employee Shift Days"
+msgstr "Dias de turno do funcionário"
+
+msgid "Employee Shifts"
+msgstr "Turnos de Funcionários"
+
+msgid "Enable this to trigger automatic check out."
+msgstr "Habilite isto para acionar o check-out automático."
+
+msgid "Time at which the horilla will automatically check out the employee attendance if they forget."
+msgstr "Horário em que o Horilla fará o check-out automático da presença do funcionário, caso ele esqueça."
+
+msgid "Employee Shift Schedule"
+msgstr "Escala de turno do funcionário"
+
+msgid "Employee Shift Schedules"
+msgstr "Escalas de turno dos funcionários"
+
+msgid "Requested till field is required."
+msgstr "O campo 'Solicitado até' é obrigatório."
+
+msgid "Requesting Shift"
+msgstr "Solicitando turno"
+
+msgid "An approved shift request already exists during this time period."
+msgstr "Já existe uma solicitação de turno aprovada durante este período de tempo."
+
+msgid "Email Host Username"
+msgstr "Usuário do host de e-mail"
+
+msgid "By enabling this the display name will take from who triggered the mail"
+msgstr "Ao habilitar, o nome de exibição será o de quem acionou o envio do e-mail"
+
+msgid "Email Configuration"
+msgstr "Configuração de e-mail"
+
+msgid "Leave Requested Days"
+msgstr "Dias de licença solicitados"
+
+msgid "Please enter a valid numeric value for the condition value when the condition field is Leave Requested Days."
+msgstr "Por favor insira um valor numérico válido para o valor da condição quando o campo de condição é Dias de licença solicitados."
+
+msgid "Please enter a valid numeric value for the starting value when the condition field is Leave Requested Days."
+msgstr "Por favor insira um valor numérico válido para o valor de início quando o campo de condição é Dias de licença solicitados."
+
+msgid "Please enter a valid numeric value for the ending value when the condition field is Leave Requested Days."
+msgstr "Por favor insira um valor numérico válido para o valor final quando o campo de condição é Dias de licença solicitados."
+
+msgid "Leave type"
+msgstr "Tipo de licença"
+
+msgid "If a leave type is chosen for a penalty, minus leaves are required."
+msgstr "Se for escolhido um tipo de licença para uma penalidade, o desconto de licenças é obrigatório."
+
+msgid "Either minus leaves or a penalty amount is required"
+msgstr "É necessário informar o desconto de licenças ou um valor de penalidade"
+
+msgid "Badge ID Prefix"
+msgstr "Prefixo do ID do crachá"
+
+msgid "Street address"
+msgstr "Endereço (rua)"
+
+msgid "Backup DB"
+msgstr "Backup do banco de dados"
+
+msgid "Backup Media"
+msgstr "Backup de mídia"
+
+msgid "Connect LinkedIn for job posting"
+msgstr "Conecte o LinkedIn para publicação de vagas"
+
+msgid "Activate LinkedIn integration for job posting"
+msgstr "Ative a integração do LinkedIn para publicação de vagas"
+
+msgid "Meta Token"
+msgstr "Token Meta"
+
+msgid "Meta Business ID"
+msgstr "ID comercial Meta"
+
+msgid "Meta Phone Number"
+msgstr "Número de telefone Meta"
+
+msgid "Meta Phone Number ID"
+msgstr "ID do número de telefone Meta"
+
+msgid "on"
+msgstr "em"
+
+msgid "Announcement Expire"
+msgstr "Expiração do anúncio"
+
+msgid "Login block"
+msgstr "Bloqueio de login"
+
+msgid "History Tag Update"
+msgstr "Atualizar tag de histórico"
+
+msgid "Create History Tag"
+msgstr "Criar tag de histórico"
+
+#, python-format
+msgid "Editing members of \"%(name)s\". Unchecking an employee removes them from this role, and unchecking a company removes that assignment."
+msgstr "Editando membros de «%(name)s». Desmarcar um funcionário o remove desta função, e desmarcar uma empresa remove essa atribuição."
+
+msgid "Enter the OTP send to your email: "
+msgstr "Digite o OTP enviado para o seu e-mail: "
+
+msgid "Encashment Settings"
+msgstr "Configurações de conversão em dinheiro"
+
+msgid "This mail is assigned as primary mail.Replace primary mail to delete"
+msgstr "Este e-mail está definido como principal. Substitua o e-mail principal para excluir"
+
+msgid "Submit"
+msgstr "Enviar"
+
+msgid "View Leave Request"
+msgstr "Ver Solicitação de Licença"
+
+msgid "Add more shifts.."
+msgstr "Adicione mais turnos.."
+
+msgid "Select All Shifts"
+msgstr "Selecionar todos os turnos"
+
+msgid "Unselect All Shifts"
+msgstr "Desmarcar todos os turnos"
+
+msgid "Export Shifts"
+msgstr "Exportar turnos"
+
+msgid "Rotate every last day of month"
+msgstr "Rotacionar no último dia de todo mês"
+
+msgid "Do you want to archive this rotating shift assign?"
+msgstr "Você quer arquivar esta atribuição de turno rotativo?"
+
+msgid "Do you Want to un-archive this rotating shift assign?"
+msgstr "Deseja desarquivar esta atribuição de turno rotativo?"
+
+msgid "Add more shift.."
+msgstr "Adicionar mais turnos.."
+
+msgid "st day of month"
+msgstr "º dia do mês"
+
+msgid "nd day of month"
+msgstr "º dia do mês"
+
+msgid "rd day of month"
+msgstr "º dia do mês"
+
+msgid "th day of month"
+msgstr "º dia do mês"
+
+msgid "Do you want to un-archive this rotating shift assign?"
+msgstr "Você deseja desarquivar esta atribuição de turno rotativo?"
+
+msgid "There are no rotating shift assigned to this employee."
+msgstr "Não há nenhum turno rotativo atribuído a este funcionário."
+
+msgid "Selected Shifts"
+msgstr "Turnos selecionados"
+
+msgid "No Employees Assigned to Rotating Shifts."
+msgstr "Nenhum funcionário atribuído a turnos rotativos."
+
+msgid "Import Rotating Shift"
+msgstr "Importar turno rotativo"
+
+msgid "Are you sure you want to delete this rotating shift?"
+msgstr "Tem certeza que deseja excluir este turno rotativo?"
+
+msgid "Unselect All Worktypes"
+msgstr "Desmarcar todos os tipos de trabalho"
+
+msgid "Year, Month, Day (e.g., 2023-12-30)"
+msgstr "Ano, Mês, Dia (por exemplo, 2023-12-30)"
+
+msgid "Year, Month, Day (e.g., 2023/12/30)"
+msgstr "Ano, Mês, Dia (por exemplo, 2023/12/30)"
+
+msgid "Abbreviated Month Name, Day, Year (e.g., Jan. 1, 2023)"
+msgstr "Nome do Mês Abreviado, Dia, Ano (ex: jan. 1, 2023)"
+
+msgid "Schedules"
+msgstr "Horários"
+
+msgid "There is no employee shifts at this moment."
+msgstr "Neste momento, não há turnos de funcionários."
+
+msgid "Create Ticket Type"
+msgstr "Criar Tipo de Chamado"
+
+msgid "Update Ticket Type"
+msgstr "Atualizar Tipo de Chamado"
+
+msgid "Ticket Type"
+msgstr "Tipo de Chamado"
+
+msgid "Are you sure you want to delete this ticket type?"
+msgstr "Tem certeza de que deseja excluir este tipo de chamado?"
+
+msgid "Based On Weekday"
+msgstr "Com base no dia da semana"
+
+msgid "Export Rotating Shift Assigns"
+msgstr "Exportar atribuições de turno rotativo"
+
+msgid "Export Rotating Work Type Assigns"
+msgstr "Exportar atribuições de tipo de trabalho rotativo"
+
+msgid "Test email"
+msgstr "E-mail de teste"
+
+msgid "Do you want to delete this mail server configuration?"
+msgstr "Você deseja excluir esta configuração do servidor de e-mail?"
+
+msgid "Are you sure you want to delete this shift request?"
+msgstr "Tem certeza de que deseja excluir esta solicitação de turno?"
+
+msgid "Are you available for this shift reallocation?"
+msgstr "Você está disponível para esta realocação de turno?"
+
+msgid "Are you not available for this shift reallocation?"
+msgstr "Você não está disponível para esta realocação de turno?"
+
+msgid "Export Shift Requests"
+msgstr "Exportar solicitações de turno"
+
+msgid "Reallocate Shift."
+msgstr "Realocar turno."
+
+msgid "Selected Holidays"
+msgstr "Feriados selecionados"
+
+msgid "Previous/ Current Shift"
+msgstr "Turno anterior / atual"
+
+msgid "There are currently no shift requests to consider."
+msgstr "Atualmente, não há nenhuma solicitação de turno para considerar."
+
+msgid " Are you sure you want to delete this shift request?"
+msgstr " Tem certeza de que deseja excluir este pedido de turno?"
+
+msgid "'s worktype request"
+msgstr "do pedido de tipo de trabalho"
+
+msgid "There are no work type requests to display."
+msgstr "Não há solicitações de tipo de trabalho para exibir."
+
+msgid "tuesday"
+msgstr "terça-feira"
+
+msgid "RECRUITMENT"
+msgstr "RECRUTAMENTO"
+
+msgid "ONBOARDING"
+msgstr "INTEGRAÇÃO"
+
+msgid "PAYROLL"
+msgstr "FOLHA DE PAGAMENTO"
+
+msgid "ATTENDANCE"
+msgstr "PRESENÇA"
+
+msgid "LEAVE"
+msgstr "LICENÇA"
+
+msgid "ASSET"
+msgstr "ATIVO"
+
+msgid "Your asset request approved!."
+msgstr "Sua solicitação de ativo foi aprovada!"
+
+msgid "You are chosen as onboarding task manager"
+msgstr "Você foi escolhido como gerente de tarefas de integração"
+
+msgid "You got an OKR!."
+msgstr "Você recebeu um OKR!"
+
+msgid "Is condition based"
+msgstr "Baseado em condição"
+
+msgid "Deduct leave from basic pay"
+msgstr "Deduzir a licença do salário-base"
+
+msgid "Filing status"
+msgstr "Status de declaração"
+
+msgid "DASHBOARD"
+msgstr "PAINEL"
+
+msgid "SHIFT REQUESTS"
+msgstr "SOLICITAÇÕES DE TURNO"
+
+msgid "WORK TYPE REQUESTS"
+msgstr "SOLICITAÇÕES DE TIPO DE TRABALHO"
+
+msgid "Single"
+msgstr "Solteiro"
+
+msgid "Request description"
+msgstr "Descrição da solicitação"
+
+msgid "Is validate request"
+msgstr "É solicitação de validação"
+
+msgid "Is validate request approved"
+msgstr "É solicitação de validação aprovada"
+
+msgid "Stage managers"
+msgstr "Gestores de etapa"
+
+msgid "Stage type"
+msgstr "Tipo de etapa"
+
+msgid "End till"
+msgstr "Término até"
+
+msgid "Reporting manager"
+msgstr "Gestor direto"
+
+msgid "Rotating shift"
+msgstr "Turno rotativo"
+
+msgid "Start date till"
+msgstr "Data de início até"
+
+msgid "End date till"
+msgstr "Data final até"
+
+msgid "Attendance clock in"
+msgstr "Check-in da presença"
+
+msgid "Attendance clock out"
+msgstr "Check-out da presença"
+
+msgid "Clock in date"
+msgstr "Data de entrada"
+
+msgid "In from"
+msgstr "Entrada de"
+
+msgid "Out from"
+msgstr "Saída de"
+
+msgid "In till"
+msgstr "Entrada até"
+
+msgid "Review cycle"
+msgstr "Ciclo de avaliação"
+
+msgid "Asset list"
+msgstr "Lista de ativos"
+
+msgid "Asset category name"
+msgstr "Nome da categoria de ativos"
+
+msgid "Asset category description"
+msgstr "Descrição da categoria de ativos"
+
+msgid "Asset name"
+msgstr "Nome do ativo"
+
+msgid "Asset category"
+msgstr "Categoria de ativos"
+
+msgid "Asset status"
+msgstr "Status do ativo"
+
+msgid "Onboarding Portal S…"
+msgstr "Portal de integração S…"
+
+msgid "Rotating work type assign"
+msgstr "Atribuição de tipo de trabalho rotativo"
+
+msgid "Employee shift schedule"
+msgstr "Escala de turno do funcionário"
+
+msgid "Start date breakdown"
+msgstr "Detalhamento da data de início"
+
+msgid "End date breakdown"
+msgstr "Detalhamento da data final"
+
+msgid "pipeline"
+msgstr "pipeline"
+
+msgid "recruitment-survey-question-template-view"
+msgstr "ver-modelo-de-pergunta-de-pesquisa-de-recrutamento"
+
+msgid "candidate-view"
+msgstr "ver-candidato"
+
+msgid "recruitment-view"
+msgstr "ver-recrutamento"
+
+msgid "stage-view"
+msgstr "ver-etapa"
+
+msgid "view-onboarding-dashboard"
+msgstr "ver-painel-de-integração"
+
+msgid "onboarding-view"
+msgstr "ver-integração"
+
+msgid "candidates-view"
+msgstr "ver-candidatos"
+
+msgid "employee-profile"
+msgstr "perfil-do-funcionário"
+
+msgid "employee-view"
+msgstr "ver-funcionário"
+
+msgid "shift-request-view"
+msgstr "ver-solicitação-de-turno"
+
+msgid "work-type-request-view"
+msgstr "ver-solicitação-de-tipo-de-trabalho"
+
+msgid "rotating-shift-assign"
+msgstr "atribuição-de-turno-rotativo"
+
+msgid "rotating-work-type-assign"
+msgstr "atribuição-de-tipo-de-trabalho-rotativo"
+
+msgid "view-payroll-dashboard"
+msgstr "ver-painel-da-folha"
+
+msgid "view-allowance"
+msgstr "ver-benefício"
+
+msgid "view-deduction"
+msgstr "ver-dedução"
+
+msgid "view-payslip"
+msgstr "ver-holerite"
+
+msgid "filing-status-view"
+msgstr "ver-status-de-declaração"
+
+msgid "attendance-view"
+msgstr "ver-presença"
+
+msgid "request-attendance-view"
+msgstr "ver-solicitação-de-presença"
+
+msgid "attendance-overtime-view"
+msgstr "ver-hora-extra-de-presença"
+
+msgid "attendance-activity-view"
+msgstr "ver-atividade-de-presença"
+
+msgid "late-come-early-out-view"
+msgstr "ver-atraso-saída-antecipada"
+
+msgid "leave-dashboard"
+msgstr "painel-de-licenças"
+
+msgid "user-request-view"
+msgstr "ver-solicitação-do-usuário"
+
+msgid "type-view"
+msgstr "ver-tipo"
+
+msgid "assign-view"
+msgstr "ver-atribuição"
+
+msgid "request-view"
+msgstr "ver-solicitação"
+
+msgid "holiday-view"
+msgstr "ver-feriado"
+
+msgid "company-leave-view"
+msgstr "ver-licença-da-empresa"
+
+msgid "dashboard-view"
+msgstr "ver-painel"
+
+msgid "objective-list-view"
+msgstr "ver-lista-de-objetivos"
+
+msgid "feedback-view"
+msgstr "ver-feedback"
+
+msgid "period-view"
+msgstr "ver-período"
+
+msgid "question-template-view"
+msgstr "ver-modelo-de-pergunta"
+
+msgid "asset-category-view"
+msgstr "ver-categoria-de-ativo"
+
+msgid "asset-request-allocation-view"
+msgstr "ver-alocação-de-solicitação-de-ativo"
+
+msgid "update-allowance"
+msgstr "atualizar-benefício"
+
+msgid "type-update"
+msgstr "atualizar-tipo"
+
+msgid "type-creation"
+msgstr "criar-tipo"
+
+msgid "asset-batch-view"
+msgstr "ver-lote-de-ativos"
+
+msgid "create-deduction"
+msgstr "criar-dedução"
+
+msgid "create-allowance"
+msgstr "criar-benefício"
+
+msgid "pms"
+msgstr "desempenho"
+
+msgid "department-view"
+msgstr "ver-departamento"
+
+msgid "job-position-view"
+msgstr "ver-cargo"
+
+msgid "job-role-view"
+msgstr "ver-função"
+
+msgid "work-type-view"
+msgstr "ver-tipo-de-trabalho"
+
+msgid "rotating-work-type-view"
+msgstr "ver-tipo-de-trabalho-rotativo"
+
+msgid "employee-type-view"
+msgstr "ver-tipo-de-funcionário"
+
+msgid "employee-shift-view"
+msgstr "ver-turno-do-funcionário"
+
+msgid "employee-shift-schedule-view"
+msgstr "ver-escala-de-turno-do-funcionário"
+
+msgid "rotating-shift-view"
+msgstr "ver-turno-rotativo"
+
+msgid "attendance-settings-view"
+msgstr "ver-configurações-de-presença"
+
+msgid "user-group-view"
+msgstr "ver-grupo-de-usuários"
+
+msgid "company-view"
+msgstr "ver-empresa"
+
+msgid "employee-permission-assign"
+msgstr "atribuir-permissão-ao-funcionário"
+
+msgid "leave-allocation-request-view"
+msgstr "ver-solicitação-de-alocação-de-licença"
+
+msgid "employee-view-update"
+msgstr "atualizar-funcionário"
+
+msgid "employee-bulk-update"
+msgstr "atualização-em-massa-de-funcionários"
+
+msgid "objective-creation"
+msgstr "criar-objetivo"
+
+msgid "feedback-creation"
+msgstr "criar-feedback"
+
+msgid "faq-category-view"
+msgstr "ver-categoria-de-faq"
+
+msgid "faq-view"
+msgstr "ver-faq"
+
+msgid "ticket-view"
+msgstr "ver-chamado"
+
+msgid "ticket-detail"
+msgstr "detalhe-do-chamado"
+
+msgid "ticket-type-view"
+msgstr "ver-tipo-de-chamado"
+
+msgid "tag-view"
+msgstr "ver-tag"
+
+msgid "mail-server-conf"
+msgstr "configuração-do-servidor-de-e-mail"
+
+msgid "multiple-approval-condition"
+msgstr "condição-de-aprovação-múltipla"
+
+msgid "skill-zone-view"
+msgstr "ver-zona-de-habilidades"
+
+msgid "view-mail-templates"
+msgstr "ver-modelos-de-e-mail"
+
+msgid "view-loan"
+msgstr "ver-empréstimo"
+
+msgid "view-reimbursement"
+msgstr "ver-reembolso"
+
+msgid "department-manager-view"
+msgstr "ver-gestor-de-departamento"
+
+msgid "date-settings"
+msgstr "configurações-de-data"
+
+msgid "reporting_manager"
+msgstr "gestor_direto"
+
+msgid "job_role"
+msgstr "função"
+
+msgid "work_type"
+msgstr "tipo_de_trabalho"
+
+msgid "employee-create-personal-info"
+msgstr "criar-funcionário-informações-pessoais"
+
+msgid "offboarding"
+msgstr "desligamento"
+
+msgid "pagination-settings-view"
+msgstr "ver-configurações-de-paginação"
+
+msgid "organisation-chart"
+msgstr "organograma"
+
+msgid "document-request-view"
+msgstr "ver-solicitação-de-documento"
+
+msgid "view-policies"
+msgstr "ver-políticas"
+
+msgid "resignation-requests-view"
+msgstr "ver-pedidos-de-demissão"
+
+msgid "action-type"
+msgstr "tipo-de-ação"
+
+msgid "candidate-update"
+msgstr "atualizar-candidato"
+
+msgid "candidate-reject-reasons"
+msgstr "motivos-de-rejeição-do-candidato"
+
+msgid "employee-tag-view"
+msgstr "ver-tag-do-funcionário"
+
+msgid "grace-settings-view"
+msgstr "ver-configurações-de-tolerância"
+
+msgid "helpdesk-tag-view"
+msgstr "ver-tag-da-central-de-ajuda"
+
+msgid "feedback-answer-view"
+msgstr "ver-resposta-de-feedback"
+
+msgid "false"
+msgstr "falso"
+
+msgid "candidate-create"
+msgstr "criar-candidato"
+
+msgid "compensatory-leave-settings-view"
+msgstr "ver-configurações-de-licença-compensatória"
+
+msgid "view-compensatory-leave"
+msgstr "ver-licença-compensatória"
+
+msgid "interview-view"
+msgstr "ver-entrevista"
+
+msgid "restrict-view"
+msgstr "restringir-visualização"
+
+msgid "bonus-point-setting"
+msgstr "configuração-de-pontos-de-bônus"
+
+msgid "employee-past-leave-restriction"
+msgstr "restrição-de-licença-passada-do-funcionário"
+
+msgid "track-late-come-early-out"
+msgstr "rastrear-atraso-saída-antecipada"
+
+msgid "enable-biometric-attendance"
+msgstr "habilitar-presença-biométrica"
+
+msgid "skills-view"
+msgstr "ver-habilidades"
+
+msgid "employee-bonus-point"
+msgstr "pontos-de-bônus-do-funcionário"
+
+msgid "mail-automations"
+msgstr "automações-de-e-mail"
+
+msgid "view-time-sheet"
+msgstr "ver-folha-de-horas"
+
+msgid "task-all"
+msgstr "todas-as-tarefas"
+
+msgid "project-view"
+msgstr "ver-projeto"
+
+msgid "project-dashboard-view"
+msgstr "ver-painel-do-projeto"
+
+msgid "check-in-check-out-setting"
+msgstr "configuração-de-check-in-check-out"
+
+msgid "task-view"
+msgstr "ver-tarefa"
+
+msgid "gdrive"
+msgstr "google-drive"
+
+msgid "horilla-theme"
+msgstr "tema-horilla"
+
+msgid "color-settings"
+msgstr "configurações-de-cor"
+
+msgid "recruitment-report"
+msgstr "relatório-de-recrutamento"
+
+msgid "attendance-report"
+msgstr "relatório-de-presença"
+
+msgid "payroll-report"
+msgstr "relatório-da-folha"
+
+msgid "asset-report"
+msgstr "relatório-de-ativos"
+
+msgid "pms-report"
+msgstr "relatório-de-desempenho"
+
+msgid "encashment-settings-view"
+msgstr "Configurações de conversão em dinheiro"
+
+msgid "mail-automations-view"
+msgstr "ver-automações-de-e-mail"
+
+msgid "Overall Leave Chart"
+msgstr "Gráfico geral de licenças"
+
+msgid "Shift Request to Approve"
+msgstr "Solicitação de turno a aprovar"
+
+msgid "Leave Request to Approve"
+msgstr "Solicitação de licença a aprovar"
+
+msgid "Feedbacks to Answer"
+msgstr "Feedbacks a responder"
+
+msgid "Key Result Status"
+msgstr "Status de resultado-chave"
+
+msgid "Company updated"
+msgstr "Empresa atualizada"
+
+msgid "Job role updated."
+msgstr "Função atualizada."
+
+msgid "Rotating work type updated."
+msgstr "Tipo de trabalho rotativo atualizado."
+
+msgid "Rotating work type assigned."
+msgstr "Tipo de trabalho rotativo atribuído."
+
+msgid "Rotating work type assign is {}"
+msgstr "Atribuição de tipo de trabalho rotativo: {}"
+
+msgid "Employee Shift has been created successfully!"
+msgstr "O turno do funcionário foi criado com sucesso!"
+
+msgid "No rotatingshift found matching the query."
+msgstr "Nenhum turno rotativo encontrado correspondente à consulta."
+
+msgid "{employee} assign deleted."
+msgstr "Atribuição de {employee} excluída."
+
+msgid "No shift found matching the query."
+msgstr "Nenhum turno encontrado correspondente à consulta."
+
+msgid "No shift request found matching the query."
+msgstr "Nenhuma solicitação de turno encontrada correspondente à consulta."
+
+msgid "Shift has been approved."
+msgstr "O turno foi aprovado."
+
+msgid "Profile edit accessibility feature has been removed."
+msgstr "O recurso de acessibilidade de edição de perfil foi removido."
+
+msgid "Default pagination updated."
+msgstr "Paginação padrão atualizada."
+
+msgid "New company leave created successfully.."
+msgstr "Nova licença da empresa criada com sucesso.."
+
+msgid "Company leave updated successfully.."
+msgstr "Licença da empresa atualizada com sucesso.."
+
+msgid "Company leave deleted successfully.."
+msgstr "Licença da empresa excluída com sucesso.."
+
+msgid "Company leave not found."
+msgstr "Licença da empresa não encontrada."
+
+msgid "Valid Date End"
+msgstr "Data final de validade"
+
+#, python-format
+msgid "This biometric %(label)s is already mapped with an employee"
+msgstr "O %(label)s biométrico já está mapeado com um funcionário"
+
+msgid "Matrix COSEC Biometric"
+msgstr "Biométrico Matrix COSEC"
+
+msgid "Dahua Biometric"
+msgstr "Biométrico Dahua"
+
+msgid "e-Time Office"
+msgstr "e-Time Office"
+
+msgid "System Direction(In/Out) Device"
+msgstr "Dispositivo de direção do sistema (entrada/saída)"
+
+msgid "Port No"
+msgstr "Nº da porta"
+
+msgid "Request ID"
+msgstr "ID da solicitação"
+
+msgid "API Secret"
+msgstr "Segredo da API"
+
+msgid "The API Secret is required for Anviz Biometric Device."
+msgstr "O segredo da API é necessário para o dispositivo biométrico Anviz."
+
+msgid "Unschedule"
+msgstr "Cancelar agendamento"
+
+msgid "By-Pass-Biometric"
+msgstr "Ignorar biometria"
+
+msgid "Phone"
+msgstr "Telefone"
+
+msgid "Valid End Date"
+msgstr "Data final de validade"
+
+msgid "Not Enrolled"
+msgstr "Não cadastrado"
+
+msgid "Enable Face"
+msgstr "Ativar reconhecimento facial"
+
+msgid "Map Dahua User"
+msgstr "Mapear usuário Dahua"
+
+msgid "Emp Code"
+msgstr "Código do funcionário"
+
+msgid "Biometric device unscheduled successfully"
+msgstr "Agendamento do dispositivo biométrico cancelado com sucesso"
+
+msgid "Connection Successful"
+msgstr "Conexão bem-sucedida"
+
+msgid "Anviz test connection successful."
+msgstr "Conexão de teste Anviz bem-sucedida."
+
+msgid "Matrix test connection successful."
+msgstr "Conexão de teste Matrix bem-sucedida."
+
+msgid "Dahua test connection successful."
+msgstr "Conexão de teste Dahua bem-sucedida."
+
+msgid "Double-check the provided API Url, Username, and Password"
+msgstr "Verifique a URL da API, o nome de usuário e a senha fornecidos"
+
+msgid "Something went wrong when enabling face"
+msgstr "Algo deu errado ao ativar o reconhecimento facial"
+
+msgid "Login Block"
+msgstr "Bloqueio de login"
+
+msgid "Leave Policy"
+msgstr "Política de licenças"
+
+msgid "Deduction excluded"
+msgstr "Dedução excluída"
+
+msgid "Added to Selected Deductions"
+msgstr "Adicionado às deduções selecionadas"
+
+msgid "Select Deductions to Add"
+msgstr "Selecionar deduções para adicionar"
+
+msgid "Take An Action"
+msgstr "Tomar uma ação"
+
+msgid "Bulk Approve Requests"
+msgstr "Aprovar solicitações em massa"
+
+msgid "Block Account"
+msgstr "Bloquear conta"
+
+msgid "Un-Block Account"
+msgstr "Desbloquear conta"
+
+msgid "Date of Joining"
+msgstr "Data de admissão"
+
+msgid "Work Type & Shift"
+msgstr "Tipo de trabalho e turno"
+
+msgid "Mail Log"
+msgstr "Log de e-mails"
+
+msgid "Revoke Profile Edit Access"
+msgstr "Revogar acesso à edição de perfil"
+
+msgid "Work Information"
+msgstr "Informações de trabalho"
+
+msgid "Bulk mail"
+msgstr "E-mail em massa"
+
+msgid "Card"
+msgstr "Cartão"
+
+msgid "Search in : Reporting manager"
+msgstr "Busca em: Gestor direto"
+
+msgid "Children"
+msgstr "Filhos"
+
+msgid "Basic Salary"
+msgstr "Salário-base"
+
+msgid "Branch"
+msgstr "Agência"
+
+msgid "Leave Balance"
+msgstr "Saldo de licenças"
+
+msgid "Leave Allocation Request"
+msgstr "Solicitação de alocação de licença"
+
+msgid "Recruitment stage manager"
+msgstr "Gestor de etapa de recrutamento"
+
+msgid "Onboarding stage manager"
+msgstr "Gestor de etapa de integração"
+
+msgid "Onboarding task manager"
+msgstr "Gestor de tarefas de integração"
+
+msgid "Joining Date"
+msgstr "Data de admissão"
+
+msgid "greater than"
+msgstr "maior que"
+
+msgid "Enable login block :"
+msgstr "Ativar bloqueio de login :"
+
+#, python-format
+msgid "Mail sent to %(employee)s"
+msgstr "E-mail enviado para %(employee)s"
+
+msgid "Organization Chart"
+msgstr "Organograma"
+
+msgid "Assign Leave Type"
+msgstr "Atribuir tipo de licença"
+
+msgid "Delete Leave Balance Type"
+msgstr "Excluir tipo de saldo de licença"
+
+msgid "Amount"
+msgstr "Valor"
+
+msgid "Allocate Deduction"
+msgstr "Alocar dedução"
+
+msgid "Exclude from deduction"
+msgstr "Excluir da dedução"
+
+msgid "Bulk Update Employees"
+msgstr "Atualizar funcionários em massa"
+
+msgid "There are currently no disciplinary actions to consider."
+msgstr "Atualmente, não há nenhuma ação disciplinar a considerar."
+
+msgid "Take An Action."
+msgstr "Tomar uma ação."
+
+msgid "Show"
+msgstr "Mostrar"
+
+msgid "Shift Distribution"
+msgstr "Distribuição de turnos"
+
+msgid "Charts"
+msgstr "Gráficos"
+
+msgid "Candidate on Onboard"
+msgstr "Candidato em integração"
+
+msgid "Shift Information"
+msgstr "Informações de turno"
+
+msgid "Write"
+msgstr "Escrever"
+
+msgid "Back"
+msgstr "Voltar"
+
+msgid "---Choose Job Role---"
+msgstr "---Escolher função---"
+
+msgid "Do you want to un archive this employee?"
+msgstr "Deseja desarquivar este funcionário?"
+
+msgid "Carryforward Leave Days"
+msgstr "Dias de licença transportados"
+
+msgid "Logout"
+msgstr "Sair"
+
+msgid "Reporting Managers"
+msgstr "Gestores diretos"
+
+msgid "Review Ongoing"
+msgstr "Revisão em andamento"
+
+msgid "Gross Pay"
+msgstr "Salário bruto"
+
+msgid "Net Pay"
+msgstr "Salário líquido"
+
+msgid "Encashment Redeem Condition"
+msgstr "Condição de resgate de conversão em dinheiro"
+
+msgid "Set the amount for one bonus points encashment (unit)"
+msgstr "Defina o valor para uma conversão em dinheiro de pontos de bônus (unidade)"
+
+msgid "Leave Unit"
+msgstr "Unidade de licença"
+
+msgid "Set the amount for one leave encashment"
+msgstr "Defina o valor para uma conversão de licença em dinheiro"
+
+msgid "Allowances"
+msgstr "Benefícios"
+
+msgid "Taxable"
+msgstr "Tributável"
+
+msgid "Condition Based"
+msgstr "Baseado em condição"
+
+msgid "Fixed"
+msgstr "Fixo"
+
+msgid "Rate"
+msgstr "Taxa"
+
+msgid "All time allowance."
+msgstr "Benefício permanente."
+
+msgid "Do you want to delete this Allowance?"
+msgstr "Você deseja excluir este benefício?"
+
+msgid "Basic pay not added . Please update in the active contract."
+msgstr "Salário-base não adicionado. Atualize no contrato ativo."
+
+msgid "This employee is not eligible for any allowances."
+msgstr "Este funcionário não é elegível para nenhum benefício."
+
+msgid "Pretax"
+msgstr "Pré-imposto"
+
+msgid "View assets"
+msgstr "Ver ativos"
+
+msgid "Update Attendances Request"
+msgstr "Atualizar solicitação de presença"
+
+msgid "Upload "
+msgstr "Enviar "
+
+msgid "Sl.No"
+msgstr "Nº"
+
+msgid "No Mail have been send."
+msgstr "Nenhum e-mail foi enviado."
+
+msgid "No Payslips have been generated."
+msgstr "Nenhum holerite foi gerado."
+
+msgid "Create asset request"
+msgstr "Criar solicitação de ativo"
+
+msgid "Work type request"
+msgstr "Solicitação de tipo de trabalho"
+
+msgid "Rotating work type"
+msgstr "Tipo de trabalho rotativo"
+
+msgid "Rotate every 1st day of month "
+msgstr "Rotacionar todo dia 1 do mês "
+
+msgid "Rotate every 2nd day of month "
+msgstr "Rotacionar todo dia 2 do mês "
+
+msgid "Rotate every 3rd day of month"
+msgstr "Rotacionar todo dia 3 do mês"
+
+msgid "Rotate every "
+msgstr "Rotacionar todo "
+
+msgid "th day ofmonth "
+msgstr "º dia do mês "
+
+msgid "Rotate every last day of month "
+msgstr "Rotacionar no último dia do mês "
+
+msgid "th day of month "
+msgstr "º dia do mês "
+
+msgid "Update Shift Request"
+msgstr "Atualizar solicitação de turno"
+
+msgid "You cannot delete this document."
+msgstr "Você não pode excluir este documento."
+
+msgid "unblocked"
+msgstr "desbloqueada"
+
+msgid "In-Active"
+msgstr "Inativo"
+
+msgid "Payroll app not installed"
+msgstr "App de folha de pagamento não instalado"
+
+msgid "Tickets"
+msgstr "Chamados"
+
+msgid "My Tickets"
+msgstr "Meus chamados"
+
+msgid "Suggested Tickets"
+msgstr "Chamados sugeridos"
+
+msgid "All Tickets"
+msgstr "Todos os chamados"
+
+msgid "Ticket ID"
+msgstr "ID do chamado"
+
+msgid "Ticket type has been updated successfully!"
+msgstr "O tipo de chamado foi atualizado com sucesso!"
+
+msgid "Ticket type has been created successfully!"
+msgstr "O tipo de chamado foi criado com sucesso!"
+
+msgid "Create Ticket"
+msgstr "Criar chamado"
+
+msgid "Update Ticket"
+msgstr "Atualizar chamado"
+
+msgid "The Ticket created successfully."
+msgstr "Chamado criado com sucesso."
+
+msgid "The Ticket updated successfully."
+msgstr "O chamado foi atualizado com sucesso."
+
+msgid "High"
+msgstr "Alta"
+
+msgid "Low"
+msgstr "Baixa"
+
+msgid "Select ticket type..."
+msgstr "Selecionar tipo de chamado..."
+
+msgid "Ticket type with this title already exists."
+msgstr "Já existe um tipo de chamado com este título."
+
+msgid "Ticket type with this prefix already exists."
+msgstr "Já existe um tipo de chamado com este prefixo."
+
+msgid "Claim"
+msgstr "Reivindicar"
+
+msgid "Are you sure you want to delete\tthis Ticket?"
+msgstr "Tem certeza de que deseja excluir este chamado?"
+
+msgid "Ticket Status"
+msgstr "Status do chamado"
+
+msgid "Tickets by Type"
+msgstr "Chamados por tipo"
+
+msgid "Tickets by Department"
+msgstr "Chamados por departamento"
+
+msgid "Ticket Trend"
+msgstr "Tendência de chamados"
+
+msgid "Recent Tickets"
+msgstr "Chamados recentes"
+
+msgid "Open Tickets"
+msgstr "Chamados abertos"
+
+msgid "No tickets"
+msgstr "Nenhum chamado"
+
+msgid "View Ticket"
+msgstr "Ver chamado"
+
+msgid "Assignees"
+msgstr "Responsáveis"
+
+msgid "Add Tickets"
+msgstr "Adicionar chamados"
+
+msgid "Do you want to archive this ticket?"
+msgstr "Você quer arquivar este chamado?"
+
+msgid "Do you want to un-archive this ticket?"
+msgstr "Deseja desarquivar este chamado?"
+
+msgid "There are no tickets at the moment."
+msgstr "Não há chamados no momento."
+
+msgid "There are no claim requests at the moment."
+msgstr "Não há pedidos de reivindicação no momento."
+
+msgid "Created the ticket "
+msgstr "Chamado criado "
+
+msgid "Ticket Details"
+msgstr "Detalhes do chamado"
+
+msgid "Ticket Info"
+msgstr "Informações do chamado"
+
+msgid "Ticket ID:"
+msgstr "ID do chamado:"
+
+msgid "Till date"
+msgstr "Até a data"
+
+msgid "Ticket Id"
+msgstr "ID do chamado"
+
+msgid "Ticket type"
+msgstr "Tipo de chamado"
+
+msgid "Dead line"
+msgstr "Prazo"
+
+msgid "Un Archive"
+msgstr "Desarquivar"
+
+msgid "Selected Tickets"
+msgstr "Chamados selecionados"
+
+msgid "Select All Tickets"
+msgstr "Selecionar todos os chamados"
+
+msgid "Unselect All Tickets"
+msgstr "Desmarcar todos os chamados"
+
+#, python-format
+msgid "Mail not sent to %(employee)s"
+msgstr "E-mail não enviado para %(employee)s"
+
+msgid "No Ticket found matching the query."
+msgstr "Nenhum chamado encontrado para esta consulta."
+
+msgid "The Ticket un-archived successfully."
+msgstr "O chamado foi desarquivado com sucesso."
+
+msgid "The Ticket archived successfully."
+msgstr "O chamado foi arquivado com sucesso."
+
+msgid "The Ticket status updated successfully."
+msgstr "O status do chamado foi atualizado com sucesso."
+
+msgid "The Ticket \"{}\" has been deleted successfully."
+msgstr "O chamado \"{}\" foi excluído com sucesso."
+
+msgid "The ticket is not in the \"New\" status"
+msgstr "O chamado não está no status \"Novo\""
+
+msgid "You cannot delete this Ticket."
+msgstr "Você não pode excluir este chamado."
+
+msgid "The Ticket tag updated successfully."
+msgstr "A tag do chamado foi atualizada com sucesso."
+
+msgid "Responsibility updated for the Ticket"
+msgstr "Responsabilidade atualizada para o chamado"
+
+msgid "Assinees updated for the Ticket"
+msgstr "Responsáveis atualizados para o chamado"
+
+msgid "The comment needs to be at least 2 characters."
+msgstr "O comentário precisa ter pelo menos 2 caracteres."
+
+msgid "Claim request approved successfully."
+msgstr "Solicitação de reivindicação aprovada com sucesso."
+
+msgid "Claim request rejected successfully."
+msgstr "Solicitação de reivindicação rejeitada com sucesso."
+
+#, python-format
+msgid "Your claim request is rejected for Ticket-%(ticket)s"
+msgstr "Sua solicitação de reivindicação foi rejeitada para o Chamado-%(ticket)s"
+
+msgid "Ticket type has been deleted successfully!"
+msgstr "O tipo de chamado foi excluído com sucesso!"
+
+msgid "Ticket type can not delete"
+msgstr "Não é possível excluir o tipo de chamado"
+
+msgid "You don't have permission for duplicate action."
+msgstr "Você não tem permissão para duplicar."
+
+msgid "Already Returned"
+msgstr "Já devolvido"
+
+#, python-format
+msgid "Employee is not assigned with leave type %(leave_type)s."
+msgstr "Ao funcionário não foi atribuído o tipo de licença %(leave_type)s."
+
+#, python-format
+msgid "%(employee)s don't have enough leave days to approve the request.."
+msgstr "%(employee)s não tem dias de licença suficientes para aprovar a solicitação.."
+
+msgid "If 'based_on' is 'shift_id', 'shift_id' is required."
+msgstr "Se 'baseado em' for 'turno', o campo 'turno' é obrigatório."
+
+msgid "This leave type is not encashable"
+msgstr "Este tipo de licença não é conversível em dinheiro"
+
+msgid "You Don't have work information filled or your employee detail neither entered "
+msgstr "Você não tem informações de trabalho preenchidas ou os dados do funcionário não foram inseridos "
+
+msgid "TicketType not found"
+msgstr "Tipo de chamado não encontrado"
+
+msgid "Ticket not found"
+msgstr "Chamado não encontrado"
+
+msgid "ClaimRequest not found"
+msgstr "Solicitação de reivindicação não encontrada"
+
+msgid "Offboarding not found"
+msgstr "Desligamento não encontrado"
+
+msgid "ResignationLetter not found"
+msgstr "Carta de pedido de demissão não encontrada"
+
+msgid "TimeSheet not found"
+msgstr "Folha de horas não encontrada"
+
+msgid "Yesterday"
+msgstr "Ontem"
+
+msgid "Horilla Bot"
+msgstr "Horilla Bot"
+
+msgid "Why this change?"
+msgstr "Por que esta mudança?"
+
+msgid "Notification"
+msgstr "Notificação"
+
+msgid "Payroll Settings"
+msgstr "Configurações da folha de pagamento"
+
+msgid "Expiry Date"
+msgstr "Data de validade"
+
+msgid "Meetings"
+msgstr "Reuniões"
+
+#, python-format
+msgid "Update which companies %(name)s gets this role's permissions in. Other members of this role are not affected."
+msgstr "Atualize em quais empresas %(name)s obtém as permissões desta função. Outros membros desta função não são afetados."
+
+msgid "Update employees or companies for this role. Unchecking an employee removes them from the role; the selected companies apply to everyone selected."
+msgstr "Atualize funcionários ou empresas para esta função. Desmarcar um funcionário o remove da função; as empresas selecionadas se aplicam a todos os selecionados."
+
+msgid "Search company"
+msgstr "Pesquisar empresa"
+
+msgid "No description provided for this role."
+msgstr "Nenhuma descrição fornecida para este cargo."
+
+msgid "Resume"
+msgstr "Currículo"
+
+msgid "Are you sure you want to delete this assigned leave request?"
+msgstr "Tem certeza de que deseja excluir esta solicitação de licença atribuída?"
+
+msgid "Stars"
+msgstr "Estrelas"
+
+msgid "Do you want to delete this Key result?"
+msgstr "Você quer excluir este resultado-chave?"
+
+msgid "Are you sure you want to delete this leave type?"
+msgstr "Tem certeza de que deseja excluir este tipo de licença?"
+
+msgid "INTERVIEW : Today at"
+msgstr "ENTREVISTA : Hoje às"
+
+msgid "with"
+msgstr "com"
+
+msgid "Managers"
+msgstr "Gerentes"
+
+msgid "Are you sure you want to delete this stage?"
+msgstr "Tem certeza que deseja excluir esta etapa?"
+
+msgid "Do you want to un archive this task?"
+msgstr "Você quer desarquivar esta tarefa?"
+
+msgid "Time sheet"
+msgstr "Folha de horas"
+
+msgid "Reallocate Shift"
+msgstr "Realocar turno"
+
+msgid "By enabling this compensatory leave feature will available on Leave."
+msgstr "Ao habilitar este recurso, a licença compensatória ficará disponível em Licenças."
+
+msgid "Offer Acceptance Rate = ( Onboarding candidates / Total Hired Candidates ) * 100"
+msgstr "Taxa de Aceitação de Oferta = ( Candidatos em Integração / Total de Candidatos Contratados ) * 100"
+
+msgid "Candidate Offer Letter Status"
+msgstr "Status da carta de oferta do candidato"
+
+msgid "Joinings Per Month"
+msgstr "Admissões por mês"
+
+msgid "Current Hiring Pipeline"
+msgstr "Fluxo de Contratação Atual"
+
+msgid "Candidates Per Stage"
+msgstr "Candidatos por Etapa"
+
+msgid "Total employee objectives"
+msgstr "Total de objetivos dos funcionários"
+
+msgid "Total key results"
+msgstr "Total de resultados-chave"
+
+msgid "Total feedbacks"
+msgstr "Total de feedbacks"
+
+msgid "Key result status"
+msgstr "Status do resultado-chave"
+
+msgid "No key results are available."
+msgstr "Nenhum resultado-chave está disponível."
+
+msgid "Objectives At-Risk"
+msgstr "Objetivos em risco"
+
+msgid "Set up rotating shift patterns for employees."
+msgstr "Configure padrões de turno rotativo para os funcionários."
+
+msgid "Configure day-wise schedules linked to each shift."
+msgstr "Configure jornadas diárias vinculadas a cada turno."
+
+msgid "Create and manage shift definitions used across the organization."
+msgstr "Crie e gerencie definições de turno usadas em toda a organização."
+
+msgid "Strongly Disagree"
+msgstr "Discordo totalmente"
+
+msgid "Disagree"
+msgstr "Discordo"
+
+msgid "Agree"
+msgstr "Concordo"
+
+msgid "Good"
+msgstr "Bom"
+
+msgid "Subordinates"
+msgstr "Subordinados"
+
+msgid "Delete Confirmation"
+msgstr "Confirmar exclusão"
+
+msgid "would require managing the following related objects:"
+msgstr "exigiria gerenciar os seguintes objetos relacionados:"
+
+msgid "Edit Ticket"
+msgstr "Editar Chamado"
+
+msgid "Total Strength"
+msgstr "Efetivo Total"
+
+msgid "Shift Requests to Approve"
+msgstr "Solicitações de Turno para Aprovar"
+
+msgid "Search Employee"
+msgstr "Pesquisar funcionário"
+
+msgid "Go To Home"
+msgstr "Ir para o início"
+
+msgid "This leave type will be used for assigning compensatory leaves."
+msgstr "Este tipo de licença será usado para atribuir licenças compensatórias."
+
+msgid "'s leave request"
+msgstr "'s pedido de licença"
+
+msgid "Encashable"
+msgstr "Convertível em dinheiro"
+
+msgid "Reset Period"
+msgstr "Período de redefinição"
+
+msgid "Reset Month"
+msgstr "Mês de redefinição"
+
+msgid "Carryforward Type"
+msgstr "Tipo de Saldo Transportado"
+
+msgid "The date on which carryforward leave resets to 0. After this reset, the date will be updated to the next expiration period."
+msgstr "A data em que a licença transportada é redefinida para 0. Depois desta redefinição, a data será atualizada para o próximo período de expiração."
+
+msgid "Do you need to reset leaves based on conditions?"
+msgstr "Você precisa redefinir as licenças com base em condições?"
+
+msgid "The conditions for carrying forward the balance of leave."
+msgstr "As condições para transportar o saldo de licença."
+
+msgid "Carryforward Max"
+msgstr "Máx. de Saldo Transportado"
+
+msgid "The maximum number of leave that can be carried forward."
+msgstr "O número máximo de licenças que podem ser transportadas para o período seguinte."
+
+msgid "The count of carryforward expire period"
+msgstr "A contagem do período de expiração do saldo transportado"
+
+msgid "Carryforward Expire Period"
+msgstr "Período de expiração do saldo transportado"
+
+msgid "The time period for the expiration of carryforward leave."
+msgstr "O período de tempo para a expiração da licença transportada."
+
+msgid "Carryforward Expire Date"
+msgstr "Data de expiração do saldo transportado"
+
+msgid "Do you need to encash pending leave days?"
+msgstr "Precisa converter em dinheiro os dias de licença pendentes?"
+
+msgid "Joining and Offboarding Chart"
+msgstr "Gráfico de Admissões e Desligamentos"
+
+msgid "stage"
+msgstr "etapa"
+
+msgid "By enabling this normal users can request for their resignation progress"
+msgstr "Ao habilitar, usuários comuns podem solicitar o andamento do seu pedido de demissão"
+
+msgid "Key Results"
+msgstr "Resultados-chave"
+
+msgid "key result"
+msgstr "resultado-chave"
+
+msgid "Employee Onboarding"
+msgstr "Integração de Funcionário"
+
+msgid "DOB"
+msgstr "Data de nasc."
+
+msgid "Welcome Aboard"
+msgstr "Bem-vindo(a) a bordo"
+
+msgid "Welcome Aboard!"
+msgstr "Bem-vindo(a) a bordo!"
+
+msgid "Basic pay"
+msgstr "Salário-base"
+
+msgid "Loss of Pay"
+msgstr "Desconto por Faltas"
+
+msgid "Do you want to send the payslip by mail?"
+msgstr "Você deseja enviar o holerite por e-mail?"
+
+msgid "Basic Pay"
+msgstr "Salário-base"
+
+msgid "Default Notice Period"
+msgstr "Aviso prévio padrão"
+
+msgid " Set initial notice period (in days)"
+msgstr " Definir o aviso prévio inicial (em dias)"
+
+msgid "No tax filing status has been recorded."
+msgstr "Nenhum status de declaração de impostos foi registrado."
+
+msgid " - Open Recruitments"
+msgstr " - Recrutamentos abertos"
+
+msgid "Open Job Listings"
+msgstr "Vagas abertas"
+
+msgid "Search by title, role or company"
+msgstr "Pesquisar por título, cargo ou empresa"
+
+msgctxt "job application"
+msgid "Apply"
+msgstr "Candidatar-se"
+
+msgid "Application Tracking"
+msgstr "Acompanhamento de candidatura"
+
+msgid "By enabling the feature candidates can track their recruitment progress"
+msgstr "Ao habilitar o recurso, os candidatos podem acompanhar o progresso do seu recrutamento"
+
+msgid "By enabling the feature candidates can view their recruitment overall rating"
+msgstr "Ao habilitar o recurso, os candidatos podem ver a classificação geral do seu recrutamento"
+
+msgid "In Time"
+msgstr "Hora de entrada"
+
+msgid "Out Time"
+msgstr "Hora de saída"
+
+msgid "Available Leave Reports"
+msgstr "Relatórios de Licença Disponíveis"
+
+msgid "Carryforward Days"
+msgstr "Dias de Saldo Transportado"
+
+msgid "Reset Date"
+msgstr "Data de redefinição"
+
+msgid "Expired Date"
+msgstr "Data de expiração"
+
+msgid "Payroll Reports"
+msgstr "Relatórios da Folha de Pagamento"
+
+msgid "Allowance & Deduction"
+msgstr "Benefício e Dedução"
+
+msgid "Allowance & Deduction Reports"
+msgstr "Relatórios de Benefícios e Deduções"
+
+msgid "Onboarding Reports"
+msgstr "Relatórios de Integração"
+
+msgid "Source"
+msgstr "Origem"
+
+msgid "Stage Type"
+msgstr "Tipo de etapa"
+
+msgid "Stage Manager"
+msgstr "Gestor da Etapa"
+
+msgid "Change"
+msgstr "Variação"
+
+msgid "Requests from colleagues asking you to cover or take over their shifts."
+msgstr "Solicitações de colegas pedindo que você cubra ou assuma os turnos deles."
+
+msgid "Submit and manage your shift change requests for approval."
+msgstr "Envie e gerencie suas solicitações de troca de turno para aprovação."
+
+msgid "No Comments have been added for this Shift request"
+msgstr "Nenhum comentário foi adicionado para esta solicitação de turno"
+
+msgid "Personal Timesheet of"
+msgstr "Folha de horas pessoal de"
+
+msgid "Tours"
+msgstr "Tours"
+
+msgid "Tour step"
+msgstr "Etapa do tour"
+
+msgid "Tour steps"
+msgstr "Etapas do tour"
+
+msgid "Tour progress"
+msgstr "Progresso do tour"
+
+msgid "Manage Tours"
+msgstr "Gerenciar tours"
+
+msgid "Tour Steps"
+msgstr "Etapas do tour"
+
+msgid "Create Tour"
+msgstr "Criar Tour"
+
+msgid "Tour updated"
+msgstr "Tour atualizado"
+
+msgid "Tour created"
+msgstr "Tour criado"
+
+msgid "Stage updated"
+msgstr "Etapa atualizada"
+
+msgid "library outline"
+msgstr "ícone de biblioteca"
+
+msgid "arrow back circle outline"
+msgstr "ícone de seta para trás em círculo"
+
+msgid "Item"
+msgstr "Item"
+
+msgid "Taken Leaves"
+msgstr "Licenças utilizadas"
+
+msgid "All Leave Balances"
+msgstr "Todos os saldos de licença"
+
+msgid "Assign Leaves"
+msgstr "Atribuir Licenças"
+
+msgid "Available Leave Updated Successfully"
+msgstr "Saldo de licenças atualizado com sucesso"
+
+msgid "Available Leave Created Successfully"
+msgstr "Saldo de licenças criado com sucesso"
+
+msgid "My Compensatory Leave Requests"
+msgstr "Minhas solicitações de licença compensatória"
+
+msgid "Compensatory Leave Updated"
+msgstr "Licença compensatória atualizada"
+
+msgid "Compensatory Leave Created"
+msgstr "Licença compensatória criada."
+
+msgid "Leave Allocation Requests"
+msgstr "Solicitações de Alocação de Licença"
+
+msgid "Create Leave Allocation Request"
+msgstr "Criar solicitação de alocação de licença"
+
+msgid "Leave allocation request updated"
+msgstr "Solicitação de alocação de licença atualizada"
+
+msgid "New leave allocation request created"
+msgstr "Nova solicitação de alocação de licença criada"
+
+msgid "Bulk Allocate Leave"
+msgstr "Alocação de Licença em Massa"
+
+msgid "Leave request is updated successfully"
+msgstr "Solicitação de licença atualizada com sucesso"
+
+msgid "Leave request created successfully"
+msgstr "Solicitação de licença criada com sucesso"
+
+msgid "Clashed Due To"
+msgstr "Em conflito devido a"
+
+msgid "Carry Forward"
+msgstr "Saldo transportado"
+
+msgid "Exclude company Leaves"
+msgstr "Excluir licenças da empresa"
+
+msgid "Reset Based"
+msgstr "Redefinição baseada em"
+
+msgid "Maximum Carryforward"
+msgstr "Saldo transportado máximo"
+
+msgid "Leave type assign is successfull"
+msgstr "Tipo de licença atribuído com sucesso."
+
+msgid "My Leave requests"
+msgstr "Minhas solicitações de licença"
+
+msgid "Leave request updated successfully"
+msgstr "Solicitação de licença atualizada com sucesso"
+
+msgid "You don't have enough leave days to make the request"
+msgstr "Você não tem dias de licença suficientes para fazer a solicitação"
+
+msgid "There is already a leave request for this date range"
+msgstr "Já existe uma solicitação de licença para este período"
+
+msgid "Restricted Leave Periods"
+msgstr "Períodos de licença restritos"
+
+msgid "Update Restricted Day"
+msgstr "Atualizar Dia Restrito"
+
+msgid "Select leave type..."
+msgstr "Selecionar tipo de licença..."
+
+msgid "Grade"
+msgstr "Nível"
+
+msgid "No Carry Forward"
+msgstr "Sem transporte de saldo"
+
+msgid "Carry Forward with Expire"
+msgstr "Transportar saldo com expiração"
+
+msgid "CarryForward Expired Date"
+msgstr "Data de expiração do saldo transportado"
+
+msgid "Does not have sufficient leave balance for the requested dates."
+msgstr "Não há saldo de licença suficiente para as datas solicitadas."
+
+msgid "If no job positions are specifically selected, the system will consider all job positions under the selected department."
+msgstr "Se nenhum cargo for selecionado especificamente, o sistema considerará todos os cargos do departamento selecionado."
+
+msgid "Choose leave types to exclude from restriction."
+msgstr "Escolha os tipos de licença a excluir da restrição."
+
+msgid "This leave type is restricted to employees with grade: {grade}."
+msgstr "Este tipo de licença é restrito a funcionários com nível: {grade}."
+
+msgid "Leave Balances"
+msgstr "Saldos de licença"
+
+msgid "Available Days Less Than or Equal"
+msgstr "Dias Disponíveis Menor ou Igual"
+
+msgid "Carryforward Days Greater or Equal"
+msgstr "Dias de Saldo Transportado Maior ou Igual"
+
+msgid "Carryforward Days Less Than or Equal"
+msgstr "Dias de Saldo Transportado Menor ou Igual"
+
+msgid "Export Leave Balances"
+msgstr "Exportar saldos de licença"
+
+msgid "Import Leave Balances"
+msgstr "Importar saldos de licença"
+
+msgid "Requested days More Than "
+msgstr "Dias solicitados mais que "
+
+msgid "Clashed Leave Requests"
+msgstr "Solicitações de Licença em Conflito"
+
+msgid "Carryforward Expire period"
+msgstr "Período de expiração do saldo transportado"
+
+msgid "resetting the leaves based on conditions or not"
+msgstr "redefinindo as licenças com base em condições ou não"
+
+msgid "Carry Forward Type"
+msgstr "Tipo de transporte de saldo"
+
+msgid "No employees have taken leave today."
+msgstr "Nenhum funcionário está de licença hoje."
+
+msgid "My leave allocation request"
+msgstr "Minha solicitação de alocação de licença"
+
+msgid "Leave allocation requests"
+msgstr "Solicitações de alocação de licença"
+
+msgid "Selected Leaves"
+msgstr "Licenças Selecionadas"
+
+msgid "Select All Leaves"
+msgstr "Selecionar todas as licenças"
+
+msgid "Unselect All Leaves"
+msgstr "Desmarcar todas as licenças"
+
+msgid "Export Leaves"
+msgstr "Exportar Licenças"
+
+msgid "Leave balance type not found."
+msgstr "Tipo de saldo de licença não encontrado."
+
+msgid "Available Leaves"
+msgstr "Licenças disponíveis"
+
+msgid "Forecasted available days added to this Available Days (Carryforward Max. + Forcasted Days)"
+msgstr "Previsão de dias disponíveis adicionados a estes dias disponíveis (saldo transportado máx. + dias previstos)"
+
+msgid "Pending Leaves Requests"
+msgstr "Solicitações de licença pendentes"
+
+msgid "Export Requests"
+msgstr "Exportar solicitações"
+
+msgid "No clashed requests available for cancelled or rejected leaves."
+msgstr "Nenhuma solicitação em conflito disponível para licenças canceladas ou rejeitadas."
+
+msgid "No clashed requests found"
+msgstr "Nenhuma solicitação em conflito encontrada"
+
+msgid "Leave Description"
+msgstr "Descrição da Licença"
+
+msgid "No leave types have been created yet."
+msgstr "Nenhum tipo de licença foi criado ainda."
+
+msgid "There are no leave types to view"
+msgstr "Não há tipos de licença para visualizar"
+
+msgid "Carryforward Expire"
+msgstr "Expiração do saldo transportado"
+
+msgid "By enabling this only admins and managers can create leave requests for the past dates"
+msgstr "Ao habilitar, somente administradores e gerentes podem criar solicitações de licença para datas passadas"
+
+msgid "Leave type deleted successfully.."
+msgstr "Tipo de licença excluído com sucesso.."
+
+msgid "You cannot approve your own leave request."
+msgstr "Você não pode aprovar sua própria solicitação de licença."
+
+msgid "Leave types assigned successfully."
+msgstr "Tipos de licença atribuídos com sucesso."
+
+msgid "Available leaves updated successfully..."
+msgstr "Licenças disponíveis atualizadas com sucesso..."
+
+msgid "Assigned leave successfully deleted."
+msgstr "Licença atribuída excluída com sucesso."
+
+msgid "{} assigned leaves deleted successfully "
+msgstr "{} licenças atribuídas foram excluídas com sucesso "
+
+msgid "This badge id does not exist."
+msgstr "Este ID de crachá não existe."
+
+msgid "{} Leave restricted days deleted successfully"
+msgstr "{} dias de licença restritos excluídos com sucesso"
+
+msgid "Total leaves available"
+msgstr "Total de licenças disponíveis"
+
+msgid "Oops!! No leaves available for you this month..."
+msgstr "Ops! Não há licenças disponíveis para você este mês..."
+
+msgid "Leave allocation request deleted successfully.."
+msgstr "Solicitação de alocação de licença excluída com sucesso.."
+
+msgid "{}'s leave request cannot be deleted."
+msgstr "Não foi possível excluir a solicitação de licença de {}."
+
+msgid "Compensatory Leave updated."
+msgstr "Licença compensatória atualizada."
+
+msgid "Compensatory leave request approved."
+msgstr "Pedido de licença compensatória aprovado."
+
+msgid "The compensatory leave request is not in the 'requested' status."
+msgstr "A solicitação de licença compensatória não está com o status \"solicitado\"."
+
+msgid "Compensatory leave request not found."
+msgstr "Solicitação de licença compensatória não encontrada."
+
+msgid "Offboarding saved"
+msgstr "Desligamento salvo"
+
+msgid "Notice Period"
+msgstr "Aviso prévio"
+
+msgid "Resignations"
+msgstr "Pedidos de demissão"
+
+msgid "Create Resignation Letter"
+msgstr "Criar carta de pedido de demissão"
+
+msgid "Resignation updated successfully"
+msgstr "Pedido de demissão atualizado com sucesso."
+
+msgid "Resignation created successfully"
+msgstr "Pedido de demissão criado com sucesso."
+
+msgid "Notice Period Starts"
+msgstr "Início do Aviso Prévio"
+
+msgid "Notice Period Ends"
+msgstr "Fim do aviso prévio"
+
+msgid "Notice period"
+msgstr "Aviso prévio"
+
+msgid "FnF Settlement"
+msgstr "Acerto final"
+
+msgid "Notice period ended"
+msgstr "Aviso prévio encerrado"
+
+msgid "A rejected resignation letter cannot be modified."
+msgstr "Uma carta de pedido de demissão rejeitada não pode ser modificada."
+
+msgid "Todo"
+msgstr "A fazer"
+
+msgid "Stuck"
+msgstr "Bloqueado"
+
+msgid "Resignation Letters"
+msgstr "Cartas de pedido de demissão"
+
+msgid "Offboarding Rules"
+msgstr "Regras de desligamento"
+
+msgid "Default days between resignation and last working day"
+msgstr "Dias padrão entre o pedido de demissão e o último dia de trabalho"
+
+msgid "checkmark"
+msgstr "ícone de marca de verificação"
+
+msgid "Planned to resign"
+msgstr "Pedido de demissão planejado"
+
+msgid "Notice period end"
+msgstr "Fim do aviso prévio"
+
+msgid "Offboarding Pipeline"
+msgstr "Fluxo de Desligamento"
+
+msgid "Resignation Status"
+msgstr "Status do Pedido de Demissão"
+
+msgid "Notice Period Tracker"
+msgstr "Acompanhamento do Aviso Prévio"
+
+msgid "No resignations"
+msgstr "Nenhum pedido de demissão"
+
+msgid "No Assets Due for Return from Offboarding Employees."
+msgstr "Nenhum ativo pendente de devolução de funcionários em desligamento."
+
+msgid "No feedbacks for Offboarding Employees."
+msgstr "Nenhum feedback para funcionários em desligamento."
+
+msgid "No Pending Tasks for Offboarding Employees."
+msgstr "Nenhuma tarefa pendente para os funcionários em desligamento."
+
+msgid "There is no offboardings at this moment."
+msgstr "Não há desligamentos neste momento."
+
+msgid "list outline"
+msgstr "ícone de lista"
+
+msgid "grid outline"
+msgstr "ícone de grade"
+
+msgid "Do you want to delete this letter"
+msgstr "Você quer excluir esta carta"
+
+msgid "No resignation has been created yet."
+msgstr "Nenhum pedido de demissão foi criado ainda."
+
+msgid "Set initial notice period (in days)"
+msgstr "Definir o aviso prévio inicial (em dias)"
+
+msgid "Set the default number of days an employee must serve between resignation and their last working day."
+msgstr "Define o número padrão de dias que um funcionário deve cumprir entre o pedido de demissão e seu último dia de trabalho."
+
+msgid "Are you sure want to delete this stage?"
+msgstr "Tem certeza que deseja excluir esta etapa?"
+
+msgid "Offboarding deleted"
+msgstr "Desligamento excluído"
+
+msgid "Stage saved"
+msgstr "Etapa salva"
+
+msgid "Offboarding employee deleted"
+msgstr "Funcionário em desligamento excluído"
+
+msgid "Stage deleted"
+msgstr "Etapa excluída"
+
+msgid "Resignation letter not found"
+msgstr "Carta de pedido de demissão não encontrada"
+
+msgid "Resignation letter deleted"
+msgstr "Carta de pedido de demissão excluída"
+
+msgid "A rejected resignation letter cannot be modified. Only deletion is allowed."
+msgstr "Uma carta de pedido de demissão rejeitada não pode ser modificada. Somente a exclusão é permitida."
+
+#, python-format
+msgid "%(name)s's resignation letter is already rejected and cannot be modified."
+msgstr "A carta de pedido de demissão de %(name)s já foi rejeitada e não pode ser modificada."
+
+#, python-format
+msgid "Resignation request has been %(get_status_display)s"
+msgstr "O pedido de demissão foi %(get_status_display)s"
+
+msgid "Resignation Request setting has been {} successfully."
+msgstr "A configuração de pedido de demissão foi {} com sucesso."
+
+msgid "Date of joining"
+msgstr "Data de admissão"
+
+msgid "Probation ends"
+msgstr "Fim do período de experiência"
+
+msgid "Joining Set"
+msgstr "Data de admissão definida"
+
+msgid "Joining Not-Set"
+msgstr "Data de admissão não definida"
+
+msgid "stages"
+msgstr "etapas"
+
+msgid "Stage Updated"
+msgstr "Etapa atualizada"
+
+msgid "Stage Title"
+msgstr "Título da Etapa"
+
+msgid "Experience should be a postive integier"
+msgstr "A experiência deve ser um número inteiro positivo"
+
+msgid "No of children should be a postive integier"
+msgstr "O número de filhos deve ser um número inteiro positivo"
+
+msgid "Stage Managers"
+msgstr "Gestores de Etapa"
+
+msgid "Onboarding Stage"
+msgstr "Etapa de integração"
+
+msgid "Onboarding Stages"
+msgstr "Etapas de integração"
+
+msgid "Candidate Onboarding Stage"
+msgstr "Etapa de integração do candidato"
+
+msgid "View candidates"
+msgstr "Visualizar candidatos"
+
+msgid "Joining From"
+msgstr "Admissão de"
+
+msgid "Joining Till"
+msgstr "Admissão até"
+
+msgid "Probation From"
+msgstr "Período de experiência de"
+
+msgid "Probation Till"
+msgstr "Período de experiência até"
+
+msgid "Export Candidates"
+msgstr "Exportar Candidatos"
+
+msgid "Offer letter status :"
+msgstr "Status da carta de oferta :"
+
+msgid "At present, There are no Candidates onboarding."
+msgstr "No momento, não há candidatos em integração."
+
+msgid "Onboarding Dashboard"
+msgstr "Painel de Integração"
+
+msgid "Start Date From"
+msgstr "Data de início a partir de"
+
+msgid "Till End Date"
+msgstr "Até a data de término"
+
+msgid "Do you want to delete this stage?"
+msgstr "Você quer apagar esta etapa?"
+
+msgid "Bulk Stage Change"
+msgstr "Alterar Etapa em Massa"
+
+msgid "Candidates stage updated successfully."
+msgstr "Etapa de candidatos atualizada com sucesso."
+
+msgid "Candidate task stage updated successfully."
+msgstr "Etapa da tarefa do candidato atualizada com sucesso."
+
+msgid "At present, There are no closed recruitments."
+msgstr "No momento, não há recrutamentos encerrados."
+
+msgid "At present, There is no ongoing recruitment."
+msgstr "No momento, não há recrutamento em andamento."
+
+msgid "Onboarding portal stage"
+msgstr "Etapa do portal de integração"
+
+msgid "New stage created successfully.."
+msgstr "Nova etapa criada com sucesso.."
+
+msgid "Stage is updated successfully.."
+msgstr "Etapa atualizada com sucesso.."
+
+msgid "The stage deleted successfully..."
+msgstr "A etapa foi excluída com sucesso..."
+
+msgid "Stage not found."
+msgstr "Etapa não encontrada."
+
+msgid "There are candidates in this stage..."
+msgstr "Há candidatos nesta etapa..."
+
+#, python-format
+msgid "%(recruitment)s has no stage.."
+msgstr "%(recruitment)s não tem etapa.."
+
+#, python-format
+msgid "Mail not sent to %(candidate_name)s"
+msgstr "E-mail não enviado para %(candidate_name)s"
+
+msgid "Onboarding portal not found."
+msgstr "Portal de integração não encontrado."
+
+msgid "Candidate onboarding stage updated"
+msgstr "Etapa de integração do candidato atualizada"
+
+msgid "Missing date of joining."
+msgstr "Data de admissão ausente."
+
+msgid "{candidate}'s Date of joining updated successfully"
+msgstr "Data de admissão de {candidate} atualizada com sucesso"
+
+msgid "Stage sequence updated"
+msgstr "Sequência de etapas atualizada"
+
+msgid "Probation end date updated"
+msgstr "Data de fim do período de experiência atualizada"
+
+msgid "Expired⚠️"
+msgstr "Expirado⚠️"
+
+msgid "Mail not sent"
+msgstr "E-mail não enviado"
+
+msgid "One Time deduction"
+msgstr "Dedução única"
+
+msgid "Deduction Eligibility"
+msgstr "Elegibilidade de dedução"
+
+msgid "One Time Allowance"
+msgstr "Benefício único"
+
+msgid "Allowance Eligibility"
+msgstr "Elegibilidade do benefício"
+
+msgid "Allowance updated."
+msgstr "Benefício atualizado."
+
+msgid "Allowance created."
+msgstr "Benefício criado."
+
+msgid "Not Fixed"
+msgstr "Não fixo"
+
+msgid "Asset fine added"
+msgstr "Multa de ativo adicionada"
+
+msgid "Create Deduction"
+msgstr "Criar dedução"
+
+msgid "Create Filing Status"
+msgstr "Criar status de declaração"
+
+msgid "Update Filing Status"
+msgstr "Atualizar status de declaração"
+
+msgid "Filing Status Updated Successfully"
+msgstr "Status de declaração atualizado com sucesso."
+
+msgid "Filing StatusCreated Successfully"
+msgstr "Status de declaração criado com sucesso"
+
+msgid "The tax bracket has been updated successfully."
+msgstr "A faixa de imposto foi atualizada com sucesso."
+
+msgid "The tax bracket was created successfully."
+msgstr "A faixa de imposto foi criada com sucesso."
+
+msgid "Installment Start Date"
+msgstr "Data de início da parcela"
+
+msgid "Total Installments"
+msgstr "Total de parcelas"
+
+msgid "Payslip creation date"
+msgstr "Data de criação do holerite"
+
+msgid "Create Auto Payslip Generate"
+msgstr "Criar Geração Automática de Holerite"
+
+msgid "Bonus Encashments"
+msgstr "Conversões de bônus em dinheiro"
+
+msgid "Leave Encashments"
+msgstr "Conversões de licença em dinheiro"
+
+msgid "Available days to encash"
+msgstr "Dias disponíveis para converter em dinheiro"
+
+msgid "Carryforward to encash"
+msgstr "Saldo transportado a converter em dinheiro"
+
+msgid "Bonus to encash"
+msgstr "Bônus a converter em dinheiro"
+
+msgid "Leave Encashment"
+msgstr "Conversão de licença em dinheiro"
+
+msgid "Bonus Encashment"
+msgstr "Conversão de bônus em dinheiro"
+
+msgid "Deduction created"
+msgstr "Dedução criada"
+
+msgid "Duplicate Deduction"
+msgstr "Duplicar dedução"
+
+msgid "Deduction duplicated successfully"
+msgstr "Dedução duplicada com sucesso"
+
+msgid "Fine Amount"
+msgstr "Valor da multa"
+
+msgid "Fine Date"
+msgstr "Data da multa"
+
+msgid "Not enough carryforward days to redeem"
+msgstr "Não há dias de saldo transportado suficientes para resgatar"
+
+msgid "Taxable Gross Pay"
+msgstr "Salário bruto tributável"
+
+msgid "Filing Statuses"
+msgstr "Status de declaração"
+
+msgid "Notice period in total days."
+msgstr "Aviso prévio em dias totais."
+
+msgid "Exclude the allowance"
+msgstr "Excluir o benefício"
+
+msgid "Has max limit for allowance"
+msgstr "Tem limite máximo de benefício"
+
+msgid "Rate must be specified for allowances based on basic pay."
+msgstr "A taxa deve ser especificada para benefícios com base no salário-base."
+
+msgid "If condition based, all fields (field, value, condition) must be filled."
+msgstr "Se baseado em condição, todos os campos (campo, valor, condição) devem ser preenchidos."
+
+msgid "If based on is attendance,                         then per attendance fixed amount must be filled."
+msgstr "Se baseado em presença, o valor fixo por presença deve ser preenchido."
+
+msgid "If based on is shift, then shift must be filled."
+msgstr "Se baseado em turno, o turno deve ser preenchido."
+
+msgid "The amount per children must be filled."
+msgstr "O valor por filho deve ser preenchido."
+
+msgid "Employee rate"
+msgstr "Taxa do funcionário"
+
+msgid "Employee rate must be specified for deductions that are not fixed amount"
+msgstr "A taxa do funcionário deve ser especificada para deduções que não são valores fixos"
+
+msgid " Don't choose taxable gross pay when pretax is enabled."
+msgstr " Não escolha o salário bruto tributável quando a pré-tributação está habilitada."
+
+msgid " Don't choose net pay when the tax is enabled."
+msgstr " Não escolha o salário líquido quando o imposto está habilitado."
+
+msgid "If condition based, all fields                             (field, value, condition) must be filled."
+msgstr "Se baseado em condição, todos os campos (campo, valor, condição) devem ser preenchidos."
+
+msgid "Penalty / Fine"
+msgstr "Penalidade / Multa"
+
+msgid "installment Amount"
+msgstr "Valor da parcela"
+
+msgid "Total installments"
+msgstr "Total de parcelas"
+
+msgid "Bonus Point Encashment"
+msgstr "Conversão de pontos de bônus em dinheiro"
+
+msgid "Available Days to encash"
+msgstr "Dias disponíveis para converter em dinheiro"
+
+msgid "Carry Forward Days to encash"
+msgstr "Dias de saldo transportado para converter em dinheiro"
+
+msgid "Carry forward days"
+msgstr "Dias de saldo transportado"
+
+msgid "Bonus points to encash"
+msgstr "Pontos de bônus para converter em dinheiro"
+
+msgid "The employee don't have that much leaves                                         to encash in CFD / Available days"
+msgstr "O funcionário não tem tantas licenças para converter em dinheiro em CFD / Dias disponíveis"
+
+msgid "Notice period in days"
+msgstr "Aviso prévio em dias"
+
+msgid "This tax bracket already exists"
+msgstr "Esta faixa de imposto já existe"
+
+msgid "Configure leave and bonus point encashment rules"
+msgstr "Configurar regras de conversão em dinheiro de licenças e pontos de bônus"
+
+msgid "Leave Unit Amount"
+msgstr "Valor unitário da licença"
+
+msgid "Monetary value credited per leave day encashed"
+msgstr "Valor monetário creditado por dia de licença convertido em dinheiro"
+
+msgid "Amount Per Attendance"
+msgstr "Valor por presença"
+
+msgid "Amount Per"
+msgstr "Valor por"
+
+msgid "Amount Per One Hour"
+msgstr "Valor por hora"
+
+msgid "Configure deductions for your company."
+msgstr "Configure as deduções da sua empresa."
+
+msgid "Start Date Till"
+msgstr "Data inicial até"
+
+msgid "End Date Till"
+msgstr "Data final até"
+
+msgid "Gross Pay Less Than or Equal"
+msgstr "Salário bruto menor ou igual"
+
+msgid "Gross Pay Greater or Equal"
+msgstr "Salário bruto maior ou igual"
+
+msgid "Net Pay Less Than or Equal"
+msgstr "Salário líquido menor ou igual"
+
+msgid "Net Pay Greater or Equal"
+msgstr "Salário líquido maior ou igual"
+
+msgid "Export Payslips"
+msgstr "Exportar holerites"
+
+msgid "Remove this deduction from the salary structure?"
+msgstr "Remover esta dedução da estrutura salarial?"
+
+msgid "No deductions added"
+msgstr "Nenhuma dedução adicionada"
+
+msgid "There are currently no allowances to consider."
+msgstr "Atualmente, não há benefícios a considerar."
+
+msgid "Number"
+msgstr "Número"
+
+msgid " Update"
+msgstr " Atualizar"
+
+msgid "Deduct From Basic Pay"
+msgstr "Deduzir do salário-base"
+
+msgid "Gross, deductions & net — last 6 months"
+msgstr "Bruto, deduções e líquido — últimos 6 meses"
+
+msgid "There are currently no loans to consider."
+msgstr "Atualmente, não há empréstimos a considerar."
+
+msgid "Select All Payslips"
+msgstr "Selecionar todos os holerites"
+
+msgid "payslips"
+msgstr "holerites"
+
+msgid "Bank Acc./Cheque No."
+msgstr "Conta bancária/Nº do cheque"
+
+msgid "Employee Net Pay"
+msgstr "Salário líquido do funcionário"
+
+msgid "Actual Basic Pay"
+msgstr "Salário-base real"
+
+msgid "Updated Basic Pay"
+msgstr "Salário-base atualizado"
+
+msgid "The payslip is calculated based on the updated basic pay"
+msgstr "O holerite é calculado com base no salário-base atualizado"
+
+msgid "Some deductions will update basic pay before payslip calculation starts, eg: LOP is Deduducted from basic pay if `Deduct leave from basic pay` field is enabled on the contract, and also with the update compensation deduction through"
+msgstr "Algumas deduções atualizarão o salário-base antes do início do cálculo do holerite, ex.: LOP é deduzido do salário-base se o campo `Deduct leave from basic pay` estiver ativado no contrato, e também com a dedução de compensação atualizada através de"
+
+msgid "Total Gross Pay"
+msgstr "Salário bruto total"
+
+msgid "Some Deduction will update the total gross pay using the deductions that are enabled update compensation"
+msgstr "Algumas deduções atualizarão o salário bruto total usando as deduções que têm a compensação de atualização ativada"
+
+msgid "Basic Pay Deductions"
+msgstr "Deduções do salário-base"
+
+msgid "Gross Pay Deductions"
+msgstr "Deduções do salário bruto"
+
+msgid "Net Pay Deductions"
+msgstr "Deduções do salário líquido"
+
+msgid "Some deductions are not included in the total deductions because they are given as updated compensations. These deductions may be applied before the main calculation begins, such as from the basic pay or gross pay, while others are deducted after calculating the net pay."
+msgstr "Algumas deduções não estão incluídas no total de deduções porque são concedidas como compensações atualizadas. Essas deduções podem ser aplicadas antes do início do cálculo principal, por exemplo, a partir do salário-base ou do salário bruto, enquanto outras são deduzidas após o cálculo do salário líquido."
+
+msgid "Total Net Payable"
+msgstr "Total líquido a pagar"
+
+msgid "Mail Not Sent"
+msgstr "E-mail não enviado"
+
+msgid "No payslips have been generated."
+msgstr "Nenhum holerite foi gerado."
+
+msgid "carryforward to encash"
+msgstr "saldo transferido para converter em dinheiro"
+
+msgid "Allowance on"
+msgstr "Benefício em"
+
+msgid "Requested for"
+msgstr "Solicitado para"
+
+msgid "Bonus points to encash."
+msgstr "Pontos de bônus para converter em dinheiro."
+
+msgid "Requested for total"
+msgstr "Solicitado para o total"
+
+msgid "days to encash."
+msgstr "dias para converter em dinheiro."
+
+msgid "Tax Bracket"
+msgstr "Faixa de imposto"
+
+msgid "Are you sure to delete this Tax bracket ?"
+msgstr "Tem certeza que deseja excluir esta faixa de imposto?"
+
+msgid "Allowance deleted successfully"
+msgstr "Benefício excluído com sucesso"
+
+msgid "Allowance not found"
+msgstr "Benefício não encontrado"
+
+msgid "Deduction removed from the salary structure"
+msgstr "Dedução removida da estrutura salarial"
+
+msgid "When this payslip is run, the payslip start date will be updated to match the employee contract start date."
+msgstr "Quando este holerite for executado, a data de início do holerite será atualizada para coincidir com a data de início do contrato do funcionário."
+
+msgid "Mail processing"
+msgstr "Processamento de e-mail"
+
+msgid "No active contract found for  {} during this payslip period"
+msgstr "Nenhum contrato ativo encontrado para {} durante este período do holerite"
+
+msgid "Filing status not found"
+msgstr "Status de declaração não encontrado"
+
+msgid "Filing status is in use by tax brackets. Remove them first."
+msgstr "O status de declaração é usado por faixas de imposto. Remova-as primeiro."
+
+msgid "This filing status was not found."
+msgstr "Este status de declaração não foi encontrado."
+
+msgid "An error occurred while trying to delete the filing status."
+msgstr "Ocorreu um erro ao tentar excluir o status de declaração."
+
+msgid "Tax bracket not found"
+msgstr "Faixa de imposto não encontrada"
+
+msgid "Tax bracket successfully deleted."
+msgstr "Faixa de imposto excluída com sucesso."
+
+msgid "The employee filing status has been updated successfully."
+msgstr "O status de declaração do funcionário foi atualizado com sucesso."
+
+msgid "You selected the wrong option for filing status."
+msgstr "Você selecionou a opção errada para o status de declaração."
+
+msgid "Payroll settings updated."
+msgstr "Configurações da folha de pagamento atualizadas."
+
+msgid "No payslips generated for this month."
+msgstr "Nenhum holerite gerado para este mês."
+
+msgid "No contracts ending this month"
+msgstr "Nenhum contrato terminando este mês"
+
+msgid "Auto payslip generate activated successfully."
+msgstr "Geração automática de holerite ativada com sucesso."
+
+msgid "Auto payslip generate deactivated successfully."
+msgstr "Geração automática de holerite desativada com sucesso."
+
+msgid "Employee Key Results"
+msgstr "Resultados-chave dos funcionários"
+
+msgid "Behind"
+msgstr "Atrasado"
+
+msgid "On Track"
+msgstr "No prazo"
+
+msgid "Feedbacks"
+msgstr "Feedbacks"
+
+msgid "Create Key result"
+msgstr "Criar resultado-chave"
+
+msgid "Update Key result"
+msgstr "Atualizar resultado-chave"
+
+msgid "MoM"
+msgstr "Ata"
+
+msgid "Answerable employees"
+msgstr "Funcionários responsáveis"
+
+msgid "Minutes of Meeting"
+msgstr "Ata da reunião"
+
+msgid "Your Key Result updated."
+msgstr "Seu resultado-chave foi atualizado."
+
+msgid "Key result assigned sucessfully."
+msgstr "Resultado-chave atribuído com sucesso."
+
+msgid "You got a Key Result!"
+msgstr "Você recebeu um resultado-chave!"
+
+msgid "Are you sure you want to delete\tthis Key result?"
+msgstr "Tem certeza que deseja excluir este resultado-chave?"
+
+msgid "Update Period"
+msgstr "Atualizar período"
+
+msgid "Key result"
+msgstr "Resultado-chave"
+
+msgid "Question template is required when answer employees are choosed"
+msgstr "O modelo de pergunta é obrigatório quando funcionários respondentes são escolhidos"
+
+msgid "Include all keyresults"
+msgstr "Incluir todos os resultados-chave"
+
+msgid "Include all keyresults assigned to the employee."
+msgstr "Inclua todos os resultados-chave atribuídos ao funcionário."
+
+msgid "The key result progress type is in percentage, so the target value cannot exceed 100."
+msgstr "O tipo de progresso do resultado-chave é percentual, portanto o valor alvo não pode exceder 100."
+
+msgid "Employees for whom the feedback requester is the reporting manager"
+msgstr "Funcionários para quem o solicitante do feedback é o gestor direto"
+
+msgid "Completing"
+msgstr "Concluindo"
+
+msgid "Do you want to delete the bonus point setting?"
+msgstr "Deseja excluir a configuração de pontos de bônus?"
+
+msgid "Are you sure want to remove this key result?"
+msgstr "Tem certeza que deseja remover este resultado-chave?"
+
+msgid "Key results"
+msgstr "Resultados-chave"
+
+msgid "Answered employees: "
+msgstr "Funcionários que responderam: "
+
+msgid "Employees not answered yet: "
+msgstr "Funcionários que ainda não responderam: "
+
+msgid "Bulk Feedback"
+msgstr "Feedback em massa"
+
+msgid "Feedbacks to review"
+msgstr "Feedbacks para revisar"
+
+msgid "Create At"
+msgstr "Criado em"
+
+msgid "There are no anonymous feedbacks available."
+msgstr "Não há feedbacks anônimos disponíveis."
+
+msgid "Start Date Range"
+msgstr "Intervalo de data de início"
+
+msgid "Review Cycle"
+msgstr "Ciclo de avaliação"
+
+msgid "Minutes of Meeting (MoM)"
+msgstr "Ata da reunião (MoM)"
+
+msgid "Create Key Result"
+msgstr "Criar resultado-chave"
+
+msgid "Self Objective"
+msgstr "Objetivo próprio"
+
+msgid "All Objective"
+msgstr "Todos os objetivos"
+
+msgid "Add Key Results"
+msgstr "Adicionar resultados-chave"
+
+msgid "Key Results Type"
+msgstr "Tipo de resultados-chave"
+
+msgid "Update Key Results"
+msgstr "Atualizar resultados-chave"
+
+msgid "No valid key result assigned!"
+msgstr "Nenhum resultado-chave válido foi atribuído!"
+
+msgid "Are you sure want to remove this manager?"
+msgstr "Tem certeza que deseja remover este gestor?"
+
+#, python-format
+msgid "Key result %(key_result)s created successfully"
+msgstr "Resultado-chave %(key_result)s criado com sucesso"
+
+#, python-format
+msgid "Key result %(key_result)s updated successfully"
+msgstr "Resultado-chave %(key_result)s atualizado com sucesso"
+
+#, python-format
+msgid "Objective %(objective)s status updated"
+msgstr "Status do objetivo %(objective)s atualizado"
+
+msgid "Error occurred during current value updation"
+msgstr "Ocorreu um erro durante a atualização do valor atual"
+
+msgid "Key result created"
+msgstr "Resultado-chave criado"
+
+msgid "Key results created"
+msgstr "Resultados-chave criados"
+
+msgid "Key result updated"
+msgstr "Resultado-chave atualizado"
+
+msgid "This template is using in a feedback"
+msgstr "Este modelo está sendo usado em um feedback"
+
+msgid "The question template is deleted successfully !."
+msgstr "O modelo de pergunta foi excluído com sucesso!."
+
+#, python-format
+msgid "%(employee)s's %(objective)s deleted"
+msgstr "%(objective)s de %(employee)s excluído"
+
+msgid "Key result Updated sucessfully."
+msgstr "Resultado-chave atualizado com sucesso."
+
+msgid "Key result status changed to {}."
+msgstr "Status do resultado-chave alterado para {}."
+
+msgid "Minutes of Meeting (MoM) have been created successfully"
+msgstr "A ata da reunião (MoM) foi criada com sucesso"
+
+msgid "Create Project Stage"
+msgstr "Criar etapa do projeto"
+
+msgid "Update Project Stage"
+msgstr "Atualizar etapa do projeto"
+
+msgid "New project stage created"
+msgstr "Nova etapa de projeto criada"
+
+msgid "To Do"
+msgstr "A fazer"
+
+msgid "New timesheet created"
+msgstr "Nova folha de horas criada"
+
+msgid "Project stage not found"
+msgstr "Etapa do projeto não encontrada"
+
+msgid "End Till"
+msgstr "Término até"
+
+msgid "Project Stage"
+msgstr "Etapa do projeto"
+
+msgid "Project Stages"
+msgstr "Etapas do projeto"
+
+msgid "Stage Name"
+msgstr "Nome da etapa"
+
+msgid "Are you sure you want to delete this timesheet?"
+msgstr "Tem certeza de que deseja excluir esta folha de horas?"
+
+msgid "Do you want to un archive this project?"
+msgstr "Deseja desarquivar este projeto?"
+
+msgid " Time sheet"
+msgstr " Folha de horas"
+
+msgid " Are you sure you want to delete this stage?"
+msgstr " Tem certeza que deseja excluir esta etapa?"
+
+msgid "There are currently no available timesheets; please create a new one."
+msgstr "Atualmente não há folhas de horas disponíveis; por favor, crie uma nova."
+
+msgid "Timesheet Details"
+msgstr "Detalhes da Folha de Horas"
+
+msgid "The task has been deleted successfully."
+msgstr "A tarefa foi excluída com sucesso."
+
+msgid "Timesheet created"
+msgstr "Folha de horas criada"
+
+msgid "Timesheet not found"
+msgstr "Folha de horas não encontrada"
+
+msgid "Timesheet updated"
+msgstr "Folha de horas atualizada"
+
+msgid "Task stage has been successfully updated."
+msgstr "A etapa da tarefa foi atualizada com sucesso."
+
+msgid "Stage deleted successfully"
+msgstr "Etapa excluída com sucesso"
+
+msgid "Can't Delete. This stage contain some tasks"
+msgstr "Não é possível excluir. Esta etapa contém algumas tarefas"
+
+msgid "The project stage sequence has been successfully updated."
+msgstr "A sequência de etapas do projeto foi atualizada com sucesso."
+
+msgid "Time sheet created"
+msgstr "Folha de horas criada"
+
+msgid "Time sheet updated"
+msgstr "Folha de horas atualizada"
+
+msgid "Timesheet not found."
+msgstr "Folha de horas não encontrada."
+
+msgid "The timesheet has been deleted successfully."
+msgstr "A folha de horas foi excluída com sucesso."
+
+msgid "Timesheet doesn't exist."
+msgstr "A folha de horas não existe."
+
+msgid "Date joining"
+msgstr "Data de admissão"
+
+msgid "Interview Time"
+msgstr "Horário da entrevista"
+
+msgid "Survey Questions"
+msgstr "Perguntas do questionário"
+
+msgid "Update Survey Questions"
+msgstr "Atualizar perguntas do questionário"
+
+msgid "Survey question updated."
+msgstr "Pergunta do questionário atualizada."
+
+msgid "New survey question created."
+msgstr "Nova pergunta do questionário criada."
+
+msgid "Duplicate Survey Questions"
+msgstr "Duplicar perguntas do questionário"
+
+msgid " Survey Template"
+msgstr " Modelo de questionário"
+
+msgid "Total Hires"
+msgstr "Total de contratações"
+
+msgid "Stage added"
+msgstr "Etapa adicionada"
+
+msgid "Joined"
+msgstr "Admitido"
+
+msgid "Referral"
+msgstr "Indicação"
+
+msgid "Interview time cannot be in the past."
+msgstr "O horário da entrevista não pode estar no passado."
+
+msgid "Survey Template"
+msgstr "Modelo de questionário"
+
+msgid "To close the recruitment, If closed then not visible on pipeline view."
+msgstr "Para fechar o recrutamento. Se fechado, não ficará visível na visualização do fluxo."
+
+msgid "Resume not mandatory for candidate creation"
+msgstr "Currículo não obrigatório para criação de candidatos"
+
+msgid "Optional Resume"
+msgstr "Currículo opcional"
+
+msgid "Recruitment Pipeline"
+msgstr "Fluxo de recrutamento"
+
+msgid "Recruitment Survey"
+msgstr "Questionário de recrutamento"
+
+msgid "Allow candidates to track their recruitment pipeline status"
+msgstr "Permitir que os candidatos acompanhem o status do fluxo de recrutamento"
+
+msgid "Candidate in Onboarding "
+msgstr "Candidato em integração "
+
+msgid " Remove"
+msgstr " Remover"
+
+msgid "Interviewers"
+msgstr "Entrevistadores"
+
+msgid "There are no ratings to display at the moment."
+msgstr "Não há avaliações a exibir no momento."
+
+msgid "This candidate does not have a resume on file."
+msgstr "Este candidato não tem um currículo anexado."
+
+msgid "No survey templates have been established yet."
+msgstr "Nenhum modelo de questionário foi criado ainda."
+
+msgid "Define the recruitment pipeline stages."
+msgstr "Defina as etapas do fluxo de recrutamento."
+
+msgid "Survey Question"
+msgstr "Pergunta do questionário"
+
+msgid "Move"
+msgstr "Mover"
+
+msgid " Resume"
+msgstr " Currículo"
+
+msgid " Actions"
+msgstr " Ações"
+
+msgid "candidates"
+msgstr "candidatos"
+
+msgid "At present, there is no closed recruitment."
+msgstr "No momento, não há recrutamento encerrado."
+
+msgid "At present, there is no ongoing recruitment."
+msgstr "No momento, não há recrutamento em andamento."
+
+msgid "We're hiring! Join our team and be part of a vibrant workplace where your talents make a difference. Here are the open Recruitments...."
+msgstr "Estamos contratando! Participe da nossa equipe e faça parte de um ambiente de trabalho vibrante onde os seus talentos fazem a diferença. Aqui estão as vagas abertas...."
+
+msgid "No recruitment stages are currently available."
+msgstr "Não há etapas de recrutamento disponíveis no momento."
+
+#, python-format
+msgid "%(name)s's Survey"
+msgstr "Questionário de %(name)s"
+
+msgid "Survey Filter"
+msgstr "Filtro de questionário"
+
+msgid "Create survey questions"
+msgstr "Criar perguntas do questionário"
+
+msgid "Submit Survey"
+msgstr "Enviar questionário"
+
+msgid "Stage added."
+msgstr "Etapa adicionada."
+
+msgid "Stage updated."
+msgstr "Etapa atualizada."
+
+msgid "Candidate stage updated"
+msgstr "Etapa do candidato atualizada"
+
+msgid "Something went wrong, Try again."
+msgstr "Algo deu errado, tente novamente."
+
+msgid "Stage manager removed successfully."
+msgstr "Gestor de etapa removido com sucesso."
+
+msgid "Stage deleted successfully."
+msgstr "Etapa excluída com sucesso."
+
+msgid "Application saved."
+msgstr "Candidatura salva."
+
+msgid "Couldn’t delete the recruitment post from LinkedIn."
+msgstr "Não foi possível excluir a vaga de recrutamento no LinkedIn."
+
+msgid "You cannot delete this stage while it's in use for {}"
+msgstr "Você não pode excluir esta etapa enquanto ela estiver em uso para {}"
+
+msgid "Stage Does not exists.."
+msgstr "A etapa não existe.."
+
+msgid "Openings"
+msgstr "Vagas"
+
+msgid "Missing Survey Template Title"
+msgstr "Título do modelo de questionário ausente"
+
+msgid "No Survey Template found matching the query."
+msgstr "Nenhum modelo de questionário encontrado correspondente à consulta."
+
+msgid "New survey question updated."
+msgstr "Nova pergunta do questionário atualizada."
+
+msgid "Pipeline cache expired."
+msgstr "O cache do fluxo expirou."
+
+msgid "Leave status"
+msgstr "Status da licença"
+
+msgid "All roles"
+msgstr "Todas as funções"
+
+msgid "All leave types"
+msgstr "Todos os tipos de licença"
+
+msgid "Hires vs all exits (offboarding / resignation / inactive fallback), period turnover rate, and first-year exit proxy — no voluntary split."
+msgstr "Contratações vs todas as saídas (desligamento / pedido de demissão / inativo como alternativa), taxa de rotatividade do período e aproximação de saídas no primeiro ano — sem divisão voluntária."
+
+msgid "Unscheduled absence vs calendar expected days (holidays/company leaves subtracted; approved leave excluded from absence)."
+msgstr "Ausência não programada vs dias previstos do calendário (feriados/folgas da empresa subtraídos; licenças aprovadas excluídas da ausência)."
+
+msgid "Leave Planning (Used vs Entitlement)"
+msgstr "Planejamento de licenças (usadas vs direito)"
+
+msgid "Planner ratio of period-approved leave days to the current entitlement snapshot — not an employee consumption nudge."
+msgstr "Proporção do planejador de dias de licença aprovados no período em relação ao instantâneo de direito atual — não é um incentivo ao consumo do funcionário."
+
+msgid "Open Leave Balance (Days)"
+msgstr "Saldo de licenças em aberto (dias)"
+
+msgid "Open leave balances in days (available + carry forward) by type/dept — not a currency liability."
+msgstr "Saldos de licença abertos em dias (disponíveis + acumulados) por tipo/departamento — não é um passivo monetário."
+
+msgid "Gross, net, deductions by department. Employer cost shown as gross proxy until contribution components exist."
+msgstr "Bruto, líquido, deduções por departamento. O custo do empregador é mostrado como aproximação do bruto até que existam componentes de contribuição."
+
+msgid "Allowance and deduction component mix from payslip heads (falls back to unsplit gross with an explicit hint)."
+msgstr "Combinação de componentes de benefícios e deduções das rubricas do holerite (recorre ao bruto não dividido com uma indicação explícita)."
+
+msgid "Calendar-aware unscheduled absence for the selected period (holidays/company leave subtracted; approved leave excluded)."
+msgstr "Ausência não programada considerando o calendário para o período selecionado (feriados/folgas da empresa subtraídos; licenças aprovadas excluídas)."
+
+msgid "Share"
+msgstr "Participação"
+
+msgid "Deductions (unsplit)"
+msgstr "Deduções (não divididas)"
+
+msgid "Deductions total"
+msgstr "Total de deduções"
+
+msgid "Deduction components"
+msgstr "Componentes de dedução"
+
+msgid "Top Deductions"
+msgstr "Principais deduções"
+
+msgid "Claims still in 'requested'"
+msgstr "Solicitações ainda em «solicitado»"
+
+msgid "Claims"
+msgstr "Solicitações"
+
+msgid "Total claimed"
+msgstr "Total solicitado"
+
+msgid "Claim Amount by Status"
+msgstr "Valor solicitado por status"
+
+msgid "After subtracting approved leave"
+msgstr "Após subtrair as licenças aprovadas"
+
+msgid "Approved Leave Days"
+msgstr "Dias de licença aprovados"
+
+msgid "Approved leave in period"
+msgstr "Licenças aprovadas no período"
+
+msgid "Employees with leave"
+msgstr "Funcionários com licença"
+
+msgid "Liability by Leave Type"
+msgstr "Passivo por tipo de licença"
+
+msgid "Expected − present − approved leave"
+msgstr "Previstos − presentes − licenças aprovadas"
+
+msgid "Approved leave days"
+msgstr "Dias de licença aprovados"
+
+msgid "Open leave balance"
+msgstr "Saldo de licenças aberto"
+
+msgid "Top roles shown in table"
+msgstr "Principais funções mostradas na tabela"
+
+msgid "Offboarding / resignation / inactive fallback"
+msgstr "Desligamento / pedido de demissão / inativo como alternativa"
+
+msgid "Bridge steps"
+msgstr "Etapas da ponte"
+
+msgid "Time & Leave"
+msgstr "Tempo e licenças"
+
+msgid "Open Leave dashboard"
+msgstr "Abrir painel de licenças"
+
+msgid "Overdue Tickets"
+msgstr "Chamados Atrasados"
+
+msgid "leave(s)"
+msgstr "licença(s)"
+
+msgid "All caught up!"
+msgstr "Tudo em dia!"
+
+msgid "Mark as read"
+msgstr "Marcar como lido"
+
+msgid "All\tSettings"
+msgstr "Todas\tConfigurações"

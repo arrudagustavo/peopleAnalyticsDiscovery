@@ -10,7 +10,7 @@ Decisões (detalhes no relatório da fase):
   disparam essas regras. Nenhum desses saves manda e-mail ou notificação (só as views mandam).
 - Datas com auto_now_add (abertura do chamado, data da alocação) são corrigidas depois com
   .update(), o mesmo que o gerador de demonstração do upstream faz.
-- Não gera holerites: folha está fora do escopo.
+- Não gera holerites: ficam no módulo folha.py, que usa estes contratos.
 """
 
 import unicodedata
