@@ -17,7 +17,7 @@ import os
 import sys
 import time
 
-MODULOS = ["nucleo", "presenca_licencas", "recrutamento_ciclo", "desempenho_ativos_chamados"]
+MODULOS = ["nucleo", "presenca_licencas", "recrutamento_ciclo", "desempenho_ativos_chamados", "folha"]
 
 
 def main():
