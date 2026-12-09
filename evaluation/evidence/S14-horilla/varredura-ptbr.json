@@ -1,0 +1,1246 @@
+{
+ "rotas": 1899,
+ "status": {
+  "204": 951,
+  "200": 864,
+  "302": 16,
+  "500": 60,
+  "404": 2,
+  "405": 4,
+  "400": 2
+ },
+ "achados": [
+  {
+   "texto": "None",
+   "paginas": 42,
+   "exemplo": [
+    "/asset/asset-allocation-detail-view/1/",
+    "/asset/asset-allocation-detail-view/2/",
+    "/asset/asset-allocation-detail-view/3/"
+   ]
+  },
+  {
+   "texto": "[title] None",
+   "paginas": 19,
+   "exemplo": [
+    "/asset/asset-category-list/",
+    "/asset/asset-history-list/",
+    "/asset/asset-list/1/"
+   ]
+  },
+  {
+   "texto": "[title] Card",
+   "paginas": 14,
+   "exemplo": [
+    "/employee/employees-nav/",
+    "/helpdesk/all-tickets-nav/",
+    "/helpdesk/my-tickets-nav/"
+   ]
+  },
+  {
+   "texto": "Performance",
+   "paginas": 8,
+   "exemplo": [
+    "/attendance/hour-account-nav/",
+    "/department-list/",
+    "/employee/employees-list/"
+   ]
+  },
+  {
+   "texto": "[aria-label] trash outline",
+   "paginas": 8,
+   "exemplo": [
+    "/pms/all-objectives-view-tab/",
+    "/pms/list-objective-templates-view/",
+    "/pms/performance-settings-period-list/"
+   ]
+  },
+  {
+   "texto": "[aria-label] create outline",
+   "paginas": 7,
+   "exemplo": [
+    "/asset/dashboard-allocated-asset/",
+    "/asset/list-asset-allocation/",
+    "/pms/performance-settings-period-list/"
+   ]
+  },
+  {
+   "texto": "Assistente - (Performance)",
+   "paginas": 7,
+   "exemplo": [
+    "/attendance/hour-account-nav/",
+    "/holiday-creation/",
+    "/job-role-list/"
+   ]
+  },
+  {
+   "texto": "Activities",
+   "paginas": 6,
+   "exemplo": [
+    "/attendance/attendances-tab-detail-view/1/",
+    "/attendance/attendances-tab-detail-view/2/",
+    "/attendance/attendances-tab-detail-view/3/"
+   ]
+  },
+  {
+   "texto": "Analista - (Performance)",
+   "paginas": 6,
+   "exemplo": [
+    "/attendance/hour-account-nav/",
+    "/holiday-creation/",
+    "/job-role-list/"
+   ]
+  },
+  {
+   "texto": "Coordenador(a) - (Performance)",
+   "paginas": 5,
+   "exemplo": [
+    "/attendance/hour-account-nav/",
+    "/employee/employees-card/",
+    "/holiday-creation/"
+   ]
+  },
+  {
+   "texto": "Especialista - (Performance)",
+   "paginas": 4,
+   "exemplo": [
+    "/attendance/hour-account-nav/",
+    "/holiday-creation/",
+    "/job-role-list/"
+   ]
+  },
+  {
+   "texto": "Estagiário(a) - (Performance)",
+   "paginas": 4,
+   "exemplo": [
+    "/attendance/hour-account-nav/",
+    "/holiday-creation/",
+    "/job-role-list/"
+   ]
+  },
+  {
+   "texto": "Edit",
+   "paginas": 4,
+   "exemplo": [
+    "/offboarding/get-offboarding-kanban-stage/1/",
+    "/onboarding/candidate-card-cbv/1/",
+    "/onboarding/candidate-card-cbv/2/"
+   ]
+  },
+  {
+   "texto": "Loan",
+   "paginas": 4,
+   "exemplo": [
+    "/payroll/allowance-detail-view/1/",
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/"
+   ]
+  },
+  {
+   "texto": "Salary advance",
+   "paginas": 4,
+   "exemplo": [
+    "/payroll/allowance-detail-view/2/",
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/"
+   ]
+  },
+  {
+   "texto": "Reimbursement",
+   "paginas": 4,
+   "exemplo": [
+    "/payroll/allowance-detail-view/3/",
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/"
+   ]
+  },
+  {
+   "texto": "Loan repayment",
+   "paginas": 4,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/deduction-detail-view/1/"
+   ]
+  },
+  {
+   "texto": "Salary advance repayment",
+   "paginas": 4,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/deduction-detail-view/2/"
+   ]
+  },
+  {
+   "texto": "Open",
+   "paginas": 4,
+   "exemplo": [
+    "/recruitment/list-recruitment/",
+    "/recruitment/recruitment-detail-view/1/",
+    "/recruitment/recruitment-detail-view/2/"
+   ]
+  },
+  {
+   "texto": "October",
+   "paginas": 3,
+   "exemplo": [
+    "/attendance/hour-account-detail-view/1/",
+    "/attendance/hour-account-detail-view/2/",
+    "/attendance/hour-account-detail-view/3/"
+   ]
+  },
+  {
+   "texto": "Yes",
+   "paginas": 3,
+   "exemplo": [
+    "/employee/employees-nav/",
+    "/leave/leave-type-navbar/",
+    "/recruitment/nav-recruitment/"
+   ]
+  },
+  {
+   "texto": "yes",
+   "paginas": 3,
+   "exemplo": [
+    "/leave/leave-type-detail-view/1/",
+    "/leave/leave-type-detail-view/2/",
+    "/leave/leave-type-detail-view/3/"
+   ]
+  },
+  {
+   "texto": "LOAN_REPAYMENT",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "SALARY_ADVANCE",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "SALARY_ADVANCE_REPAYMENT",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "REIMBURSEMENT",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "Arrears",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "ARREARS",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "Attendance penalty",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "ATTENDANCE_PENALTY",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "Leave encashment",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "LEAVE_ENCASHMENT",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "Recovery",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "RECOVERY",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "Bonus point encashment",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "BONUS_POINT_ENCASHMENT",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "[title] Loan",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "[title] Loan repayment",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "[title] Salary advance",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "[title] Salary advance repayment",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "[title] Reimbursement",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "[title] Arrears",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "[title] Attendance penalty",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "[title] Leave encashment",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "[title] Recovery",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "[title] Bonus point encashment",
+   "paginas": 3,
+   "exemplo": [
+    "/payroll/contracts-detail-view/2/",
+    "/payroll/contracts-detail-view/3/",
+    "/payroll/payroll-settings-always-applied-tab/"
+   ]
+  },
+  {
+   "texto": "Dec 03, 2026",
+   "paginas": 3,
+   "exemplo": [
+    "/pms/ekr-history/1/",
+    "/pms/ekr-history/2/",
+    "/pms/ekr-history/3/"
+   ]
+  },
+  {
+   "texto": "Progress type",
+   "paginas": 3,
+   "exemplo": [
+    "/pms/ekr-history/1/",
+    "/pms/ekr-history/2/",
+    "/pms/ekr-history/3/"
+   ]
+  },
+  {
+   "texto": "Progress percentage",
+   "paginas": 3,
+   "exemplo": [
+    "/pms/ekr-history/1/",
+    "/pms/ekr-history/2/",
+    "/pms/ekr-history/3/"
+   ]
+  },
+  {
+   "texto": "schedule",
+   "paginas": 3,
+   "exemplo": [
+    "/recruitment/interview-detail-view/1/",
+    "/recruitment/interview-detail-view/2/",
+    "/recruitment/interview-list-view/"
+   ]
+  },
+  {
+   "texto": "[title] Performance",
+   "paginas": 2,
+   "exemplo": [
+    "/department-list/",
+    "/employee/employees-list/"
+   ]
+  },
+  {
+   "texto": "admin",
+   "paginas": 2,
+   "exemplo": [
+    "/employee/employee-profile/1/",
+    "/employee/profile/employee/employee-view/1/"
+   ]
+  },
+  {
+   "texto": "admin@example.test",
+   "paginas": 2,
+   "exemplo": [
+    "/employee/employee-profile/1/",
+    "/employee/profile/employee/employee-view/1/"
+   ]
+  },
+  {
+   "texto": "Gênero: female",
+   "paginas": 2,
+   "exemplo": [
+    "/leave/leave-type-detail-view/3/",
+    "/leave/leave-type-list/"
+   ]
+  },
+  {
+   "texto": "[title] Assistente - (Performance)",
+   "paginas": 2,
+   "exemplo": [
+    "/onboarding/onboarding-candidates-list/",
+    "/recruitment/candidate-on-onboard-dashboard/"
+   ]
+  },
+  {
+   "texto": "[title] Analista - (Performance)",
+   "paginas": 2,
+   "exemplo": [
+    "/onboarding/onboarding-candidates-list/",
+    "/recruitment/list-candidate/"
+   ]
+  },
+  {
+   "texto": "Dec 31, 2026",
+   "paginas": 2,
+   "exemplo": [
+    "/pms/all-feedback-tab/",
+    "/pms/feedback-list-page/"
+   ]
+  },
+  {
+   "texto": "[title] Dec 31, 2026",
+   "paginas": 2,
+   "exemplo": [
+    "/pms/all-feedback-tab/",
+    "/pms/feedback-list-page/"
+   ]
+  },
+  {
+   "texto": "Behind",
+   "paginas": 2,
+   "exemplo": [
+    "/pms/individual-key-result-tab-list/2/",
+    "/pms/key-result-view/"
+   ]
+  },
+  {
+   "texto": "[title] Behind",
+   "paginas": 2,
+   "exemplo": [
+    "/pms/individual-key-result-tab-list/2/",
+    "/pms/key-result-view/"
+   ]
+  },
+  {
+   "texto": "Assignees",
+   "paginas": 2,
+   "exemplo": [
+    "/pms/objective-creation/",
+    "/pms/objective-template-creation/"
+   ]
+  },
+  {
+   "texto": "female",
+   "paginas": 2,
+   "exemplo": [
+    "/recruitment/candidate-detail/2/",
+    "/recruitment/candidate-detail/3/"
+   ]
+  },
+  {
+   "texto": "Not-Available",
+   "paginas": 1,
+   "exemplo": [
+    "/asset/asset-renewal-nav/"
+   ]
+  },
+  {
+   "texto": "Api Expires",
+   "paginas": 1,
+   "exemplo": [
+    "/biometric/biometric-device-add/"
+   ]
+  },
+  {
+   "texto": "[placeholder] Api Expires",
+   "paginas": 1,
+   "exemplo": [
+    "/biometric/biometric-device-add/"
+   ]
+  },
+  {
+   "texto": "Admin Local",
+   "paginas": 1,
+   "exemplo": [
+    "/employee/allocation-view/1/"
+   ]
+  },
+  {
+   "texto": "Requested",
+   "paginas": 1,
+   "exemplo": [
+    "/employee/document-request-nav-cbv/"
+   ]
+  },
+  {
+   "texto": "Approved",
+   "paginas": 1,
+   "exemplo": [
+    "/employee/document-request-nav-cbv/"
+   ]
+  },
+  {
+   "texto": "Rejected",
+   "paginas": 1,
+   "exemplo": [
+    "/employee/document-request-nav-cbv/"
+   ]
+  },
+  {
+   "texto": "Owner :",
+   "paginas": 1,
+   "exemplo": [
+    "/helpdesk/all-tickets-card/"
+   ]
+  },
+  {
+   "texto": "Priority :",
+   "paginas": 1,
+   "exemplo": [
+    "/helpdesk/all-tickets-card/"
+   ]
+  },
+  {
+   "texto": "Requested Days",
+   "paginas": 1,
+   "exemplo": [
+    "/leave/dashboard-total-leave-request/"
+   ]
+  },
+  {
+   "texto": "[placeholder] [invalid name]",
+   "paginas": 1,
+   "exemplo": [
+    "/leave/leave-requests-nav/"
+   ]
+  },
+  {
+   "texto": "Pagamento : paid",
+   "paginas": 1,
+   "exemplo": [
+    "/leave/leave-type-card-view/"
+   ]
+  },
+  {
+   "texto": "Gênero: male",
+   "paginas": 1,
+   "exemplo": [
+    "/leave/leave-type-list/"
+   ]
+  },
+  {
+   "texto": "Reminder",
+   "paginas": 1,
+   "exemplo": [
+    "/offboarding/dashboard-asset-table-cbv/"
+   ]
+  },
+  {
+   "texto": "managing records",
+   "paginas": 1,
+   "exemplo": [
+    "/offboarding/get-offboarding-kanban-stage/1/"
+   ]
+  },
+  {
+   "texto": "Un-Archive",
+   "paginas": 1,
+   "exemplo": [
+    "/offboarding/get-offboarding-kanban-stage/1/"
+   ]
+  },
+  {
+   "texto": "Performance / Assistente - (Performance)",
+   "paginas": 1,
+   "exemplo": [
+    "/offboarding/offboarding-individual-view/3/"
+   ]
+  },
+  {
+   "texto": "Not Started",
+   "paginas": 1,
+   "exemplo": [
+    "/pms/key-result-view/"
+   ]
+  },
+  {
+   "texto": "At Risk",
+   "paginas": 1,
+   "exemplo": [
+    "/pms/key-result-view/"
+   ]
+  },
+  {
+   "texto": "[title] Not Started",
+   "paginas": 1,
+   "exemplo": [
+    "/pms/key-result-view/"
+   ]
+  },
+  {
+   "texto": "[title] At Risk",
+   "paginas": 1,
+   "exemplo": [
+    "/pms/key-result-view/"
+   ]
+  },
+  {
+   "texto": "male",
+   "paginas": 1,
+   "exemplo": [
+    "/recruitment/candidate-detail/1/"
+   ]
+  },
+  {
+   "texto": "[placeholder] Candidate Rating Rating",
+   "paginas": 1,
+   "exemplo": [
+    "/recruitment/cbv-pipeline-nav/"
+   ]
+  },
+  {
+   "texto": "today",
+   "paginas": 1,
+   "exemplo": [
+    "/recruitment/interview-list-view/"
+   ]
+  },
+  {
+   "texto": "Closed",
+   "paginas": 1,
+   "exemplo": [
+    "/recruitment/list-recruitment/"
+   ]
+  },
+  {
+   "texto": "[title] Open",
+   "paginas": 1,
+   "exemplo": [
+    "/recruitment/list-recruitment/"
+   ]
+  },
+  {
+   "texto": "[title] Closed",
+   "paginas": 1,
+   "exemplo": [
+    "/recruitment/list-recruitment/"
+   ]
+  },
+  {
+   "texto": "[placeholder] Hired date",
+   "paginas": 1,
+   "exemplo": [
+    "/recruitment/nav-candidate/"
+   ]
+  },
+  {
+   "texto": "[placeholder] [Invalid Name]",
+   "paginas": 1,
+   "exemplo": [
+    "/report/audit/nav/"
+   ]
+  },
+  {
+   "texto": "Save Applied Filter",
+   "paginas": 1,
+   "exemplo": [
+    "/saved-filter/"
+   ]
+  },
+  {
+   "texto": "[placeholder] Saved filter title",
+   "paginas": 1,
+   "exemplo": [
+    "/saved-filter/"
+   ]
+  },
+  {
+   "texto": "[placeholder] Choose a color",
+   "paginas": 1,
+   "exemplo": [
+    "/saved-filter/"
+   ]
+  },
+  {
+   "texto": "automations-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "mail-automations",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "disciplinary-actions-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "disciplinary-actions",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "allowances-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "view-allowance",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "onboarding-hired-candidates-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "candidates-view",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "helpdesk-overview",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "multiple-approval-condition-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "multiple-approval-condition",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "contracts-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "attendance-tracking",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "deductions-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "view-deduction",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "offboarding-process",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "restrict-view",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "employee-directory",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "loan-advance-salary-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "view-loan",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "scheduled-interviews-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "holidays-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "payroll-overview",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "timesheets-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "asset-management",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "performance-management",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "leave-management",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "project-management",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "asset-history",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "Holerite individual",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "my-attendances-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "objectives-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "employee-profile",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] automations-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] mail-automations",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] disciplinary-actions-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] disciplinary-actions",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] allowances-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] view-allowance",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] onboarding-hired-candidates-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] candidates-view",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] helpdesk-overview",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] multiple-approval-condition-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] multiple-approval-condition",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] contracts-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] attendance-tracking",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] deductions-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] view-deduction",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] offboarding-process",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] restrict-view",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] employee-directory",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] loan-advance-salary-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] view-loan",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] scheduled-interviews-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] holidays-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] payroll-overview",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] timesheets-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] asset-management",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] performance-management",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] leave-management",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] project-management",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] asset-history",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] Holerite individual",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] my-attendances-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] objectives-tour",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  },
+  {
+   "texto": "[title] employee-profile",
+   "paginas": 1,
+   "exemplo": [
+    "/tour-list/"
+   ]
+  }
+ ]
+}
