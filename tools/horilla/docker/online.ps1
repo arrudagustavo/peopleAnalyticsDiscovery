@@ -87,6 +87,12 @@ switch ($Action) {
         Invoke-Run 'up'
 
         Write-Host '==> abrindo o tunel'
+        # Um cloudflared que este script nao controla (de um "up" antigo, por exemplo) seguraria
+        # o log e serviria um link velho, que a Cloudflare ja apagou.
+        $soltos = @(Get-Process cloudflared -ErrorAction SilentlyContinue | Where-Object { $_.Id -ne (Get-ServicePid 'tunnel') })
+        if ($soltos) {
+            throw ("Ja existe um cloudflared rodando fora do controle deste script (PID {0}). {1}" -f (($soltos | ForEach-Object Id) -join ', '), $AdminHint)
+        }
         $origem = "http://$($env:HORILLA_BIND)"
         if ($env:CLOUDFLARE_TUNNEL_TOKEN) {
             if (-not $env:HORILLA_PUBLIC_HOST) { throw 'Com CLOUDFLARE_TUNNEL_TOKEN, defina tambem HORILLA_PUBLIC_HOST no .env.' }
@@ -102,6 +108,7 @@ switch ($Action) {
             $sw = [System.Diagnostics.Stopwatch]::StartNew()
             while (-not $url -and $sw.Elapsed.TotalSeconds -lt 60) {
                 Start-Sleep -Milliseconds 500
+                if (-not (Get-ServicePid 'tunnel')) { throw "O cloudflared parou antes de entregar o link. Veja $log" }
                 if (Test-Path $log) {
                     $m = Select-String -LiteralPath $log -Pattern 'https://[a-z0-9-]+\.trycloudflare\.com' | Select-Object -First 1
                     if ($m) { $url = $m.Matches[0].Value }
@@ -110,14 +117,18 @@ switch ($Action) {
             if (-not $url) { throw "O tunel nao entregou o link em 60 s. Veja $log" }
         }
         Set-Content -LiteralPath $urlFile -Value $url
-        # O link novo leva alguns segundos para resolver no DNS: so anuncia quando responde.
-        $sw = [System.Diagnostics.Stopwatch]::StartNew()
-        $ok = $false
-        while (-not $ok -and $sw.Elapsed.TotalSeconds -lt 120) {
-            try { $ok = (Invoke-WebRequest -Uri "$url/login/" -UseBasicParsing -TimeoutSec 10).StatusCode -eq 200 }
-            catch { Start-Sleep -Seconds 3 }
+        # O link novo leva alguns segundos para existir no DNS: so anuncia quando responde.
+        if ($env:CLOUDFLARE_TUNNEL_TOKEN) {
+            $ok = $false
+            $sw = [System.Diagnostics.Stopwatch]::StartNew()
+            while (-not $ok -and $sw.Elapsed.TotalSeconds -lt 120) {
+                try { $ok = (Invoke-WebRequest -Uri "$url/login/" -UseBasicParsing -TimeoutSec 10).StatusCode -eq 200 }
+                catch { Start-Sleep -Seconds 3 }
+            }
+        } else {
+            $ok = Test-PublicLink $url 120
         }
-        if (-not $ok) { Write-Warning "O link ainda nao respondeu em 120 s; tente abrir em alguns minutos." }
+        if (-not $ok) { Write-Warning "O link ainda nao respondeu em 120 s; tente abrir em alguns minutos. Se nesta maquina ele nao abrir e em outra sim, rode: ipconfig /flushdns" }
         Write-Host ''
         Write-Host "Horilla online em $url" -ForegroundColor Green
         Write-Host "Login de avaliacao: usuario e senha em HORILLA_EVAL_USER e HORILLA_EVAL_PASSWORD (docker\.env)."

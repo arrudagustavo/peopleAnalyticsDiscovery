@@ -185,9 +185,42 @@ CHECKLIST_DESLIGAMENTO = [
     ("Rescisão", "Homologar a rescisão"),
 ]
 
+# Folha de pagamento (seção "folha"). Regras com sabor brasileiro, mas APROXIMADAS e FICTÍCIAS:
+# servem só para dar números aos painéis, não têm valor legal e não seguem nenhuma convenção real.
+# Os valores dos holerites não saem daqui: o carregador de cada ferramenta usa o cálculo dela.
+FOLHA_COMPETENCIAS = 6  # meses fechados antes de --hoje
+FOLHA_INSS_FAIXAS = [(1621.00, 7.5), (2902.84, 9.0), (4354.27, 12.0), (8475.55, 14.0)]  # aproximada; a última faixa é o teto
+FOLHA_IRRF_FAIXAS = [(2428.80, 0.0), (2826.65, 7.5), (3751.05, 15.0), (4664.68, 22.5), (None, 27.5)]  # mensal, aproximada
+FOLHA_IRRF_ISENCAO_ATE = 5000.00  # regra de 2026, simplificada: isento até este rendimento mensal
+FOLHA_IRRF_DEDUCAO_DEPENDENTE = 189.59
+FOLHA_PROVENTOS = [
+    {"id": "vale_refeicao", "nome": "Vale-refeição", "calculo": "fixo", "valor": 880.0, "tributavel": False,
+     "aplica_a": {"contratos": ["CLT", "Estágio"]}},
+    {"id": "gratificacao_funcao", "nome": "Gratificação de função", "calculo": "percentual_salario", "percentual": 20.0,
+     "tributavel": True, "base_inss": True, "aplica_a": {"contratos": ["CLT"], "cargos_nivel": ["coordenador", "diretor"]}},
+    {"id": "home_office_remoto", "nome": "Auxílio home office (remoto)", "calculo": "fixo", "valor": 150.0, "tributavel": False,
+     "aplica_a": {"contratos": ["CLT", "Estágio"], "modalidades": ["Remoto"]}},
+    {"id": "home_office_hibrido", "nome": "Auxílio home office (híbrido)", "calculo": "fixo", "valor": 80.0, "tributavel": False,
+     "aplica_a": {"contratos": ["CLT", "Estágio"], "modalidades": ["Híbrido"]}},
+    {"id": "auxilio_transporte_estagio", "nome": "Auxílio-transporte (estágio)", "calculo": "fixo", "valor": 220.0,
+     "tributavel": False, "aplica_a": {"contratos": ["Estágio"]}},
+]
+FOLHA_DESCONTOS_FIXOS = [
+    {"id": "vale_transporte", "nome": "Vale-transporte", "calculo": "percentual_salario", "percentual": 6.0, "teto": 264.0,
+     "aplica_a": {"contratos": ["CLT"], "modalidades": ["Presencial"]}},
+    {"id": "plano_saude", "nome": "Plano de saúde (coparticipação)", "calculo": "fixo", "valor": 89.90,
+     "aplica_a": {"contratos": ["CLT"]}},
+]
+TIPOS_REEMBOLSO = [
+    ("Reembolso de quilometragem", 60, 420), ("Reembolso de despesa de viagem", 150, 1800),
+    ("Reembolso de curso", 300, 1500), ("Reembolso de exame médico", 80, 350),
+    ("Reembolso de material de escritório", 40, 260),
+]
+
 
 class Gerador:
     def __init__(self, seed, hoje, n_ativos):
+        self.seed = seed
         self.rng = random.Random(seed)
         self.fk = Faker("pt_BR")
         self.fk.seed_instance(seed)
@@ -727,6 +760,153 @@ class Gerador:
                           "descricao": "Chamado fictício, criado para testes do discovery."})
         return lista
 
+    def folha(self):
+        """Regras e eventos da folha, aproximados e fictícios (sem valor legal).
+
+        Usa um RNG próprio, derivado da seed, e não toca em self.rng nem no Faker: assim esta
+        seção não muda nenhuma outra do arquivo. Só define regras e eventos; os valores de cada
+        holerite saem do cálculo da própria ferramenta, no carregador.
+        """
+        rng = random.Random(f"{self.seed}-folha")
+        h = self.hoje
+
+        def pesada(pares):
+            r, acc = rng.random(), 0.0
+            for valor, peso in pares:
+                acc += peso
+                if r <= acc:
+                    return valor
+            return pares[-1][0]
+
+        def dia(ini, fim):
+            return ini + timedelta(days=rng.randint(0, max(0, (fim - ini).days)))
+
+        def mes_seguinte(d, dia_do_mes=10):
+            return date(d.year + (d.month == 12), d.month % 12 + 1, dia_do_mes)
+
+        def entrada(p):
+            return date.fromisoformat(p.get("readmissao") or p["admissao"])
+
+        # Competências: os meses fechados antes de --hoje, do mais antigo ao mais recente
+        comps, ano, mes = [], h.year, h.month
+        for _ in range(FOLHA_COMPETENCIAS):
+            ano, mes = (ano - 1, 12) if mes == 1 else (ano, mes - 1)
+            ini = date(ano, mes, 1)
+            comps.insert(0, {"mes": f"{ano}-{mes:02d}", "inicio": ini.isoformat(),
+                             "fim": (mes_seguinte(ini, 1) - timedelta(days=1)).isoformat()})
+        ini_janela, fim_janela = date.fromisoformat(comps[0]["inicio"]), date.fromisoformat(comps[-1]["fim"])
+        ini_ultimo = date.fromisoformat(comps[-1]["inicio"])
+
+        # Quem tem holerite: ativos CLT ou estágio. PJ fica fora da folha (emite nota fiscal).
+        na_folha = [p for p in self.pessoas if p["ativo"] and p["tipo_contrato"] in ("CLT", "Estágio")]
+        clt_antigos = [p for p in na_folha if p["tipo_contrato"] == "CLT" and entrada(p) <= ini_janela - timedelta(days=60)]
+
+        inss_base = ["salario", "gratificacao_funcao"]
+        descontos = [
+            {"id": "inss", "nome": "INSS", "calculo": "progressivo", "base": inss_base, "reduz_base_irrf": True,
+             "faixas": [{"ate": t, "aliquota": a} for t, a in FOLHA_INSS_FAIXAS], "aplica_a": {"contratos": ["CLT"]}},
+            {"id": "irrf", "nome": "IRRF", "calculo": "tabela_progressiva_mensal",
+             "faixas": [{"ate": t, "aliquota": a} for t, a in FOLHA_IRRF_FAIXAS],
+             "isencao_ate": FOLHA_IRRF_ISENCAO_ATE, "deducao_por_dependente": FOLHA_IRRF_DEDUCAO_DEPENDENTE,
+             "dependentes": "filhos", "aplica_a": {"contratos": ["CLT"]}},
+        ] + FOLHA_DESCONTOS_FIXOS
+        encargos = [
+            {"id": "fgts", "nome": "FGTS", "percentual": 8.0, "base": inss_base, "aplica_a": {"contratos": ["CLT"]}},
+            {"id": "inss_patronal", "nome": "INSS patronal", "percentual": 20.0, "base": inss_base, "aplica_a": {"contratos": ["CLT"]}},
+        ]
+
+        # PLR: uma parcela, em percentual do salário, para CLT admitidos antes do ano corrente
+        mes_plr = date.fromisoformat(comps[2]["inicio"])
+        plr = {"nome": "PLR (1ª parcela)", "data": mes_plr.replace(day=20).isoformat(), "percentual_salario": 60.0,
+               "tributavel": False, "colaboradores": [p["id"] for p in na_folha
+                                                      if p["tipo_contrato"] == "CLT" and entrada(p) < date(h.year, 1, 1)]}
+
+        # Empréstimos consignados (10) e adiantamentos salariais (5)
+        emprestimos = []
+        for i, p in enumerate(rng.sample(clt_antigos, 15)):
+            sal = p["salario"]
+            if i < 10:
+                # 4 concedidos no último mês fechado, para o painel do mês ter o que mostrar
+                conc = dia(ini_ultimo, fim_janela - timedelta(days=5)) if i < 4 else dia(ini_janela, ini_ultimo - timedelta(days=1))
+                valor = round(sal * rng.uniform(0.8, 3.0) / 50) * 50
+                parcelas = rng.choice([6, 10, 12, 18, 24])
+                parcelas = max(parcelas, -(-valor // (sal * 0.3)))  # parcela de no máximo 30% do salário
+                tipo, titulo = "emprestimo", "Empréstimo consignado"
+            else:
+                conc = dia(ini_janela, fim_janela).replace(day=20)
+                valor, parcelas = round(sal * 0.4 / 50) * 50, 1
+                tipo, titulo = "adiantamento", "Adiantamento salarial"
+            emprestimos.append({"id": f"E{i + 1:03d}", "colaborador": p["id"], "tipo": tipo, "titulo": titulo,
+                                "valor": float(valor), "parcelas": int(parcelas), "concedido_em": conc.isoformat(),
+                                "primeira_parcela": mes_seguinte(conc).isoformat()})
+
+        # Reembolsos: 12 nas últimas semanas (a maioria pendente) e 28 ao longo do semestre
+        reembolsos = []
+        for i in range(40):
+            p = rng.choice(na_folha)
+            titulo, lo, hi = rng.choice(TIPOS_REEMBOLSO)
+            d = dia(h - timedelta(days=30), h - timedelta(days=1)) if i < 12 else dia(ini_janela, h - timedelta(days=31))
+            d = max(d, entrada(p))
+            if (h - d).days <= 20:
+                status = pesada([("pendente", 0.7), ("aprovado", 0.2), ("rejeitado", 0.1)])
+            else:
+                status = pesada([("aprovado", 0.8), ("rejeitado", 0.2)])
+            reembolsos.append({"id": f"R{i + 1:03d}", "colaborador": p["id"], "titulo": titulo, "data": d.isoformat(),
+                               "valor": round(rng.uniform(lo, hi), 2), "status": status,
+                               "descricao": "Reembolso fictício, criado para testes do discovery."})
+
+        # Diferenças a pagar (7) e devoluções a descontar (3), cada uma num mês da janela
+        ajustes = []
+        for i, p in enumerate(rng.sample(clt_antigos, 10)):
+            comp = date.fromisoformat(rng.choice(comps)["inicio"])
+            if i < 7:
+                tipo, titulo, valor = "diferenca", rng.choice(["Diferença de horas extras do mês anterior",
+                                                               "Diferença salarial retroativa", "Diferença de comissão"]), rng.uniform(150, 900)
+            else:
+                tipo, titulo, valor = "devolucao", rng.choice(["Devolução de pagamento a maior",
+                                                               "Devolução de adiantamento de viagem"]), rng.uniform(100, 400)
+            ajustes.append({"id": f"J{i + 1:03d}", "colaborador": p["id"], "tipo": tipo, "titulo": titulo,
+                            "valor": round(valor, 2), "data": comp.replace(day=25).isoformat()})
+
+        # Abono pecuniário (venda de 10 dias de férias): pedidos do último mês, ainda não aprovados
+        abonos = []
+        for i, p in enumerate(rng.sample([x for x in clt_antigos if entrada(x) <= h - timedelta(days=400)], 6)):
+            abonos.append({"id": f"A{i + 1:03d}", "colaborador": p["id"], "dias": 10,
+                           "data": dia(ini_ultimo, fim_janela).isoformat(), "status": "pendente" if i < 4 else "rejeitado",
+                           "valor_esperado": round(p["salario"] / 30 * 10 * 4 / 3, 2)})
+
+        # Rodadas: uma por mês, paga; o último mês ficou dividido em grupos, em etapas diferentes
+        dir_id = {d["nome"]: d["id"] for d in self.diretorias}
+        rodadas = []
+        for c in comps[:-1]:
+            nome = f"Folha {c['mes'][5:]}/{c['mes'][:4]}"
+            rodadas.append({"competencia": c["mes"], "nome": nome, "diretorias": "todas", "status": "paga"})
+        ult = f"{comps[-1]['mes'][5:]}/{comps[-1]['mes'][:4]}"
+        for nomes, status in [(["Operações", "Comercial"], "paga"), (["Pessoas", "Financeiro"], "paga"),
+                              (["Tecnologia"], "aprovada"), (["Marketing"], "em_revisao")]:
+            rodadas.append({"competencia": comps[-1]["mes"], "nome": f"Folha {ult} – {' e '.join(nomes)}",
+                            "diretorias": [dir_id[n] for n in nomes], "status": status, "sem_admitidos_no_mes": True})
+        rodadas.append({"competencia": comps[-1]["mes"], "nome": f"Folha {ult} – admitidos no mês", "diretorias": "todas",
+                        "status": "rascunho", "so_admitidos_no_mes": True})
+
+        return {
+            "aviso": "Regras aproximadas e fictícias, só para teste. Não têm valor legal.",
+            "moeda": {"simbolo": "R$", "posicao": "prefixo"},
+            "dia_pagamento": 5,
+            "competencias": comps,
+            "elegibilidade": {"CLT": "holerite completo", "Estágio": "bolsa-auxílio, sem INSS, IRRF nem FGTS",
+                              "PJ": "sem holerite: emite nota fiscal, fora da folha"},
+            "proventos": FOLHA_PROVENTOS,
+            "descontos": descontos,
+            "encargos_empresa": encargos,
+            "plr": plr,
+            "emprestimos": emprestimos,
+            "reembolsos": reembolsos,
+            "ajustes": ajustes,
+            "abono_pecuniario": abonos,
+            "rodadas": rodadas,
+        }
+
     def gerar(self):
         self.estrutura()
         self.quadro()
@@ -766,6 +946,7 @@ class Gerador:
             "ativos": self.ativos_patrimonio(),
             "chamados": self.chamados(),
             "anuncios": [{"titulo": t, "texto": x} for t, x in ANUNCIOS],
+            "folha": self.folha(),
             "casos_de_borda": self.bordas,
         }
         return dados
@@ -790,6 +971,8 @@ def main():
     print("contratos: " + str(dict(Counter(p['tipo_contrato'] for p in ativos))) + " | níveis: " + str(dict(Counter(p['nivel'] for p in ativos))))
     for k in ("eventos", "licencas", "presenca", "vagas", "candidatos", "onboarding", "offboarding", "objetivos", "feedbacks", "ativos", "chamados", "feriados", "casos_de_borda"):
         print(f"{k}: {len(dados[k])}")
+    fo = dados["folha"]
+    print("folha: " + ", ".join(f"{k} {len(fo[k])}" for k in ("competencias", "emprestimos", "reembolsos", "ajustes", "abono_pecuniario", "rodadas")))
 
 
 if __name__ == "__main__":

@@ -45,6 +45,18 @@ if _custom_static.is_dir():
 # sem o cookie do seletor de idioma, todo mundo começa em inglês, inclusive no login.
 LANGUAGE_CODE = os.environ.get("HORILLA_LANGUAGE_CODE", "pt-br")
 
+# Spike S14: textos montados no código do upstream sem gettext, que o catálogo não alcança.
+# O app próprio tools/horilla/custom/ptbr_ajustes ajusta isso na inicialização, sem
+# editar upstream/ (detalhes em custom/ptbr_ajustes/apps.py).
+import sys  # noqa: E402
+
+_custom_dir = str(Path(__file__).resolve().parent.parent / "custom")
+if _custom_dir not in sys.path:
+    sys.path.append(_custom_dir)
+# append na mesma lista, não uma lista nova: horilla_api/__init__.py acrescenta
+# "geofencing" na lista de horilla.settings durante a carga dos apps.
+INSTALLED_APPS.append("ptbr_ajustes.apps.PtbrAjustesConfig")
+
 # SQLite com o web e o run_scheduler ao mesmo tempo: com o modo padrão (DEFERRED),
 # uma transação que lê e depois escreve recebe "database is locked" na hora, sem
 # esperar o timeout, e o run_scheduler morre (visto no primeiro boot, docs/runbook-horilla.md).

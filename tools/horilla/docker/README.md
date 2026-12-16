@@ -93,6 +93,8 @@ Para compartilhar, mande o link, o usuário e a senha. A senha fica no `.env`; n
 - **Para voltar ao modo local:** `online.ps1 down`. Para ver o estado e o link: `online.ps1 status`.
 - **Se alguém bagunçar os dados**, rode o `load-data.ps1` ou volte um backup de `runtime/db/backups/`. Tudo é fictício.
 - **Se o login travar** por senhas erradas: espere 10 min.
+- **Use sempre um PowerShell comum, nunca "Executar como administrador".** O que sobe como administrador só pode ser parado como administrador. O `down` e o `up` param com uma mensagem dizendo qual PID sobrou, em vez de deixar um Horilla antigo segurando a porta 8001 e servindo um link velho. Para sair dessa situação, num PowerShell como administrador, rode `Stop-Process -Id <PID> -Force`, ou reinicie o computador.
+- **Se o link abre em outro computador e não neste**, rode `ipconfig /flushdns`. O `up` testa o link novo direto nos servidores da Cloudflare, sem consultar o DNS do computador, e limpa o cache no fim. Ainda assim, um teste feito antes de o link existir deixa o "não existe" guardado por alguns minutos.
 
 ## Arquivos
 
